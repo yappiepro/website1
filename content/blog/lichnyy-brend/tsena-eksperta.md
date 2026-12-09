@@ -7,7 +7,7 @@ h1: Как обоснованно повышать цены на свои усл
 keywords: как повысить цены на услуги, ценообразование эксперта, стоимость услуг эксперта, как поднять цены, ценность эксперта, цена консультации, как обосновать цену, личный бренд и цена, повышение стоимости услуг
 date: 2026-04-24
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/tsena-eksperta
+canonical: https://artemselifanov.ru/blog/tsena-eksperta/
 og_image: /images/blog/lichnyy-brend/tsena-eksperta-og.svg
 ---
 
@@ -323,8 +323,8 @@ og_image: /images/blog/lichnyy-brend/tsena-eksperta-og.svg
 
 7. **Исследование «Как клиенты выбирают консультантов», BCG, 2024** — о факторах выбора при покупке экспертных услуг. [bcg.com](https://bcg.com)
 
-8. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta)
+8. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta/](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/)
 
-9. Артём Селифанов. **Как стать экспертом в нише: путь от специалиста к признанному авторитету.** [artemselifanov.ru/blog/ekspert-v-niche](https://artemselifanov.ru/blog/ekspert-v-niche)
+9. Артём Селифанов. **Как стать экспертом в нише: путь от специалиста к признанному авторитету.** [artemselifanov.ru/blog/ekspert-v-niche/](https://artemselifanov.ru/blog/ekspert-v-niche/)
 
-10. Артём Селифанов. **Личный бренд в соцсетях: с чего начать.** [artemselifanov.ru/blog/lichnyy-brend-v-socsetyah](https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah)
+10. Артём Селифанов. **Личный бренд в соцсетях: с чего начать.** [artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/](https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/)

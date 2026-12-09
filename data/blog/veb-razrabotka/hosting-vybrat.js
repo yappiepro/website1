@@ -282,8 +282,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/ci-cd">CI/CD: что такое непрерывная интеграция и зачем нужна →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/veb-server">← Что такое веб-сервер и как он работает</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/ci-cd/">CI/CD: что такое непрерывная интеграция и зачем нужна →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/veb-server/">← Что такое веб-сервер и как он работает</a></p>
 </div>
 `,
 }

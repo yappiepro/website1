@@ -142,6 +142,6 @@ export default {
     <ol><li><strong>HubSpot: Website Conversion Rate Statistics, 2025</strong> — данные о влиянии скорости загрузки и UX на конверсию сайта. <a href="https://hubspot.com" target="_blank" rel="noopener noreferrer">hubspot.com</a></li></ol>
     <ol><li>Брайан Дин. <strong>SEO That Works</strong> — исследования о ранжировании контента и стратегии кластерного SEO. Backlinko. <a href="https://backlinko.com" target="_blank" rel="noopener noreferrer">backlinko.com</a></li></ol>
     <ol><li><strong>Исследование Яндекса: как пользователи выбирают специалистов онлайн, 2024</strong> — данные о роли сайта при принятии решения о покупке. <a href="https://yandex.ru/company/researches" target="_blank" rel="noopener noreferrer">yandex.ru/company/researches</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>YAPPIE — разработка сайтов, веб-приложений и чат-ботов с AI для бизнеса.</strong> <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>YAPPIE — разработка сайтов, веб-приложений и чат-ботов с AI для бизнеса.</strong> <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie/</a></li></ol>
   `
 }

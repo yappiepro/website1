@@ -9,7 +9,7 @@
         <!-- Центральная зона: меню -->
         <div class="hidden md:flex items-center gap-6 flex-1 justify-center">
           <a href="/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Главная</a>
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
           <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Связаться</a>
         </div>
         
@@ -224,7 +224,7 @@ useSeoMeta({
   ogTitle: 'Публичная оферта',
   ogDescription: 'Публичная оферта на оказание услуг по продвижению личного бренда',
   ogType: 'article',
-  ogUrl: 'https://artemselifanov.ru/offer',
+  ogUrl: 'https://artemselifanov.ru/offer/',
   twitterCard: 'summary',
   twitterTitle: 'Публичная оферта',
   twitterDescription: 'Публичная оферта на оказание услуг по продвижению личного бренда'

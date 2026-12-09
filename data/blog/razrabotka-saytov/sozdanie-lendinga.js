@@ -145,7 +145,7 @@ export default {
 
 <p>Короткое, запоминающееся имя. Зона .ru для России. Регистрация на ваше имя — не на подрядчика.</p>
 
-<p>Подробная инструкция — в нашей статье <a href="/blog/kak-vybrat-domen-i-hosting">«Домен и хостинг: как выбрать, зарегистрировать и подключить»</a>.</p>
+<p>Подробная инструкция — в нашей статье <a href="/blog/kak-vybrat-domen-i-hosting/">«Домен и хостинг: как выбрать, зарегистрировать и подключить»</a>.</p>
 
 <h3>Этап 7. Верстка лендинга</h3>
 
@@ -276,8 +276,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sozdanie-sayta-na-tilde">Создание сайта на Тильде: пошаговое руководство →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/kak-vybrat-domen-i-hosting">← Домен и хостинг: как выбрать, зарегистрировать и подключить</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sozdanie-sayta-na-tilde/">Создание сайта на Тильде: пошаговое руководство →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/kak-vybrat-domen-i-hosting/">← Домен и хостинг: как выбрать, зарегистрировать и подключить</a></p>
 </div>
 `,
 }

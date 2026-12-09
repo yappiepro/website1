@@ -173,8 +173,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/testirovaniye-mobilnogo-prilozheniya">Тестирование мобильного приложения перед запуском →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/stoimost-razrabotki-prilozheniya">← Сколько стоит разработка мобильного приложения</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/testirovaniye-mobilnogo-prilozheniya/">Тестирование мобильного приложения перед запуском →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/stoimost-razrabotki-prilozheniya/">← Сколько стоит разработка мобильного приложения</a></p>
 </div>
 `,
 }

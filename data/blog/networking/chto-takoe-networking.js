@@ -135,8 +135,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-  <p><strong>Читать далее:</strong> <a href="/blog/kak-razvit-set-kontaktov">Как заводить полезные знакомства: принципы нетворкинга →</a></p>
-  <p><strong>Назад:</strong> <a href="/blog">← Все статьи блога</a></p>
+  <p><strong>Читать далее:</strong> <a href="/blog/kak-razvit-set-kontaktov/">Как заводить полезные знакомства: принципы нетворкинга →</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/">← Все статьи блога</a></p>
 </div>
   `,
 }

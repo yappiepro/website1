@@ -139,6 +139,6 @@ export default {
   <li><a href="https://hbr.org/2006/01/closing-the-gap-the-art-of-selling-services" target="_blank" rel="noopener">Harvard Business Review — The Art of Selling Services</a></li>
 </ul>
 
-<p><strong>Читать далее:</strong> <a href="/blog/kak-sozdat-onlayn-kurs">Как создать онлайн-курс: от идеи до первых продаж →</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/kak-sozdat-onlayn-kurs/">Как создать онлайн-курс: от идеи до первых продаж →</a></p>
   `,
 }

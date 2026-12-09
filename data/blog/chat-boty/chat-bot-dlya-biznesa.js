@@ -162,8 +162,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-  <p><strong>Назад:</strong> <a href="/blog/chto-takoe-chat-bot">← Что такое чат-бот и как он работает</a></p>
-  <p><strong>Все статьи:</strong> <a href="/blog">← Вернуться к списку статей</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/chto-takoe-chat-bot/">← Что такое чат-бот и как он работает</a></p>
+  <p><strong>Все статьи:</strong> <a href="/blog/">← Вернуться к списку статей</a></p>
 </div>
   `,
 }

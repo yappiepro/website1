@@ -83,7 +83,7 @@ export default {
     
     <h3>DeepSeek</h3>
     
-    <p>Китайская open-source модель, которая показывает результаты уровня GPT-4o при полностью бесплатном использовании. Подробнее о DeepSeek — в <a href="/blog/deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt">отдельной статье</a>.</p>
+    <p>Китайская open-source модель, которая показывает результаты уровня GPT-4o при полностью бесплатном использовании. Подробнее о DeepSeek — в <a href="/blog/deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt/">отдельной статье</a>.</p>
     
     <p><strong>Сильные стороны:</strong></p>
     <ul>

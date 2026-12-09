@@ -255,8 +255,8 @@ export default {
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/ii-agenty-dlya-biznesa">ИИ-агенты для бизнеса: что это и как применять →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/prompt-inzhiniring">← Промпт-инжиниринг: как правильно писать запросы к ИИ</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/ii-agenty-dlya-biznesa/">ИИ-агенты для бизнеса: что это и как применять →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/prompt-inzhiniring/">← Промпт-инжиниринг: как правильно писать запросы к ИИ</a></p>
     </div>
   `,
 }

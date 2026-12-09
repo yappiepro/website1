@@ -8,7 +8,7 @@
         <div class="h-14 md:h-16 flex items-center">
           <!-- Левая зона: Логотип -->
           <NuxtLink
-            to="/blog"
+            to="/blog/"
             class="group text-sm font-semibold tracking-tight text-gray-900 transition-all duration-300 shrink-0"
           >
             Блог
@@ -24,17 +24,17 @@
               >Главная</NuxtLink
             >
             <NuxtLink
-              to="/networking"
+              to="/networking/"
               class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
               >Нескучный Нетворкинг</NuxtLink
             >
             <NuxtLink
-              to="/business"
+              to="/business/"
               class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
               >Бизнес Сетка</NuxtLink
             >
             <NuxtLink
-              to="/yappie"
+              to="/yappie/"
               class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
               >Веб-разработка</NuxtLink
             >
@@ -106,7 +106,7 @@
 
           <!-- Фильтры блога -->
           <NuxtLink
-            to="/blog#razrabotka-saytov"
+            to="/blog/#razrabotka-saytov"
             class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20"
             @click="isMenuOpen = false"
           >
@@ -125,7 +125,7 @@
             </div>
           </NuxtLink>
           <NuxtLink
-            to="/blog#sozdanie-saytov"
+            to="/blog/#sozdanie-saytov"
             class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20"
             @click="isMenuOpen = false"
           >
@@ -144,7 +144,7 @@
             </div>
           </NuxtLink>
           <NuxtLink
-            to="/blog#mobilnye-prilozheniya"
+            to="/blog/#mobilnye-prilozheniya"
             class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20"
             @click="isMenuOpen = false"
           >
@@ -163,7 +163,7 @@
             </div>
           </NuxtLink>
           <NuxtLink
-            to="/blog#veb-razrabotka"
+            to="/blog/#veb-razrabotka"
             class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20"
             @click="isMenuOpen = false"
           >
@@ -182,7 +182,7 @@
             </div>
           </NuxtLink>
           <NuxtLink
-            to="/blog#iskusstvennyy-intellekt"
+            to="/blog/#iskusstvennyy-intellekt"
             class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20"
             @click="isMenuOpen = false"
           >
@@ -242,10 +242,10 @@
               <Breadcrumbs
                 :items="[
                   { label: 'Главная', href: '/' },
-                  { label: 'Блог', href: '/blog' },
+                  { label: 'Блог', href: '/blog/' },
                   {
                     label: article?.category || 'Статья',
-                    href: article?.cluster ? `/blog?cluster=${article.cluster}` : undefined,
+                    href: article?.cluster ? `/blog/?cluster=${article.cluster}` : undefined,
                   },
                 ]"
               />
@@ -293,7 +293,7 @@
               <NuxtLink
                 v-for="related in relatedArticles"
                 :key="related.slug"
-                :to="`/blog/${related.slug}`"
+                :to="`/blog/${related.slug}/`"
                 class="group p-4 bg-gray-50 hover:bg-gray-100 rounded-xl transition-all border border-gray-200 hover:border-violet-300"
               >
                 <span class="text-xs font-medium text-violet-600 mb-2 block">
@@ -328,7 +328,7 @@
               <NuxtLink
                 v-for="post in popularArticles"
                 :key="post.slug"
-                :to="`/blog/${post.slug}`"
+                :to="`/blog/${post.slug}/`"
                 class="group p-2 rounded-xl hover:bg-gray-50 transition-all"
               >
                 <h4
@@ -378,6 +378,7 @@ import { loadArticleBySlug } from '~/data/blog-loaders.js'
 import { articles } from '~/data/blog.js'
 import ArticleTableOfContents from '~/components/blog/ArticleTableOfContents.vue'
 import Footer from '~/components/layout/Footer.vue'
+import { breadcrumbSchema, jsonLd, personSchema, siteUrl } from '~/utils/seo'
 
 const route = useRoute()
 
@@ -516,7 +517,6 @@ if (!article) {
 }
 
 // SEO для статьи
-const siteUrl = 'https://artemselifanov.ru'
 const imageUrl = article.image
   ? article.image.startsWith('http')
     ? article.image
@@ -542,9 +542,45 @@ useSeoMeta({
   twitterImage: imageUrl,
 })
 
-useHead({
-  link: [{ rel: 'canonical', href: `https://artemselifanov.ru/blog/${article.slug}/` }],
-})
+const canonicalUrl = `${siteUrl}/blog/${article.slug}/`
+
+useHead(() => ({
+  link: [{ rel: 'canonical', href: canonicalUrl }],
+  script: [
+    {
+      key: 'article-schema',
+      type: 'application/ld+json',
+      children: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Article',
+        '@id': `${canonicalUrl}#article`,
+        headline: article.title,
+        description: article.description,
+        image: [imageUrl],
+        datePublished: article.date,
+        dateModified: article.date,
+        author: { ...personSchema, url: `${siteUrl}/` },
+        publisher: { '@id': `${siteUrl}/#organization` },
+        mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },
+        inLanguage: 'ru-RU',
+      }),
+    },
+    {
+      key: 'article-breadcrumbs-schema',
+      type: 'application/ld+json',
+      children: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Блог', href: `${siteUrl}/blog/` },
+          ...(article.cluster
+            ? [{ label: article.category || article.cluster, href: `${siteUrl}/blog/cluster/${article.cluster}/` }]
+            : []),
+          { label: article.title },
+        ])
+      ),
+    },
+  ],
+}))
 </script>
 
 <style>

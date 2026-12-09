@@ -119,7 +119,7 @@ export default {
 </ul>
 
 <div class="article-nav">
-  <p><strong>Назад:</strong> <a href="/blog">← Все статьи блога</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/">← Все статьи блога</a></p>
 </div>
   `,
 }

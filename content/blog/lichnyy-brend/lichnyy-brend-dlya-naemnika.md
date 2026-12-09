@@ -7,7 +7,7 @@ h1: Личный бренд для наёмного сотрудника: зач
 keywords: личный бренд для наёмного сотрудника, личный бренд в карьере, продвижение специалиста, карьера и личный бренд, как стать заметным специалистом, личный бренд для карьерного роста, профессиональная репутация, продвижение в найме
 date: 2026-04-24
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/lichnyy-brend-dlya-naemnika
+canonical: https://artemselifanov.ru/blog/lichnyy-brend-dlya-naemnika/
 og_image: /images/blog/lichnyy-brend/lichnyy-brend-dlya-naemnika-og.svg
 ---
 
@@ -351,8 +351,8 @@ og_image: /images/blog/lichnyy-brend/lichnyy-brend-dlya-naemnika-og.svg
 
 7. **SuperJob: исследование рынка труда и роль онлайн-репутации специалиста, 2025.** [superjob.ru/research](https://superjob.ru/research)
 
-8. Артём Селифанов. **Как стать экспертом в нише: путь от специалиста к признанному авторитету.** [artemselifanov.ru/blog/ekspert-v-niche](https://artemselifanov.ru/blog/ekspert-v-niche)
+8. Артём Селифанов. **Как стать экспертом в нише: путь от специалиста к признанному авторитету.** [artemselifanov.ru/blog/ekspert-v-niche/](https://artemselifanov.ru/blog/ekspert-v-niche/)
 
-9. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta)
+9. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta/](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/)
 
-10. Артём Селифанов. **Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.** [artemselifanov.ru/business](https://artemselifanov.ru/business)
+10. Артём Селифанов. **Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.** [artemselifanov.ru/business/](https://artemselifanov.ru/business/)

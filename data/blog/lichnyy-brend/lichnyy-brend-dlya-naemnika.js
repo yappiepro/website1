@@ -157,8 +157,8 @@ export default {
     <ol><li>Дори Кларк. <strong>Stand Out: How to Find Your Breakthrough Idea and Build a Following Around It</strong> — практическое руководство по экспертному позиционированию для профессионалов в найме.</li></ol>
     <ol><li>Уильям Арруда. <strong>Digital YOU: Real Personal Branding in the Virtual Age</strong> — современный взгляд на личный бренд в цифровую эпоху. Berrett-Koehler Publishers, 2019.</li></ol>
     <ol><li><strong>SuperJob: исследование рынка труда и роль онлайн-репутации специалиста, 2025.</strong> <a href="https://superjob.ru/research" target="_blank" rel="noopener noreferrer">superjob.ru/research</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Как стать экспертом в нише: путь от специалиста к признанному авторитету.</strong> <a href="https://artemselifanov.ru/blog/ekspert-v-niche" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/ekspert-v-niche</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.</strong> <a href="https://artemselifanov.ru/business" target="_blank" rel="noopener noreferrer">artemselifanov.ru/business</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Как стать экспертом в нише: путь от специалиста к признанному авторитету.</strong> <a href="https://artemselifanov.ru/blog/ekspert-v-niche/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/ekspert-v-niche/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.</strong> <a href="https://artemselifanov.ru/business/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/business/</a></li></ol>
   `
 }

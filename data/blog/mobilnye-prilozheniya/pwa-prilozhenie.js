@@ -209,8 +209,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/publikatsiya-v-app-store">Как опубликовать приложение в App Store и Google Play →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/testirovaniye-mobilnogo-prilozheniya">← Тестирование мобильного приложения перед запуском</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/publikatsiya-v-app-store/">Как опубликовать приложение в App Store и Google Play →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/testirovaniye-mobilnogo-prilozheniya/">← Тестирование мобильного приложения перед запуском</a></p>
 </div>
 `,
 }

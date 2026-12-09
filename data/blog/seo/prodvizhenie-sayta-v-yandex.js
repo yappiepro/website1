@@ -220,13 +220,13 @@ export default {
 
 <ul>
   <li><a href="https://yandex.ru/support/webmaster/" target="_blank" rel="noopener">Яндекс.Вебмастер — справка</a></li>
-  <li><a href="https://business.yandex.ru" target="_blank" rel="noopener">Яндекс.Бизнес — официальный сайт</a></li>
+  <li><a href="https://business/.yandex.ru" target="_blank" rel="noopener">Яндекс.Бизнес — официальный сайт</a></li>
   <li><a href="https://yandex.ru/blog/webmaster" target="_blank" rel="noopener">Блог Яндекса для вебмастеров</a></li>
   <li><a href="https://ashmanov.com" target="_blank" rel="noopener">Коммерческие факторы Яндекса — исследование Ashmanov</a></li>
 </ul>
 
-<p><strong>Читать далее:</strong> <a href="/blog/seo-dlya-biznesa">SEO для бизнеса: как продвигать сайт в Яндексе и Google →</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/seo-dlya-biznesa/">SEO для бизнеса: как продвигать сайт в Яндексе и Google →</a></p>
 
-<p><strong>Назад:</strong> <a href="/blog/seo-dlya-biznesa">← SEO для бизнеса: как продвигать сайт в Яндексе и Google</a></p>
+<p><strong>Назад:</strong> <a href="/blog/seo-dlya-biznesa/">← SEO для бизнеса: как продвигать сайт в Яндексе и Google</a></p>
   `,
 }

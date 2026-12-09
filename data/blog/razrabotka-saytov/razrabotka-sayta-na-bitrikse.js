@@ -278,8 +278,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/kak-vybrat-domen-i-hosting">Как выбрать домен и хостинг для сайта →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/razrabotka-sayta-dlya-biznesa">← Разработка сайта для бизнеса: какой тип выбрать</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/kak-vybrat-domen-i-hosting/">Как выбрать домен и хостинг для сайта →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/razrabotka-sayta-dlya-biznesa/">← Разработка сайта для бизнеса: какой тип выбрать</a></p>
 </div>
 `,
 }

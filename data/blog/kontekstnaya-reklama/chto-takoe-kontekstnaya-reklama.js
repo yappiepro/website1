@@ -177,6 +177,6 @@ export default {
 </a>
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
-<p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/yandex-direct-dlya-biznesa">Яндекс.Директ для бизнеса: как настроить и запустить рекламу →</a></p>
+<p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/yandex-direct-dlya-biznesa/">Яндекс.Директ для бизнеса: как настроить и запустить рекламу →</a></p>
 `,
 }

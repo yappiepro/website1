@@ -267,8 +267,8 @@ export default {
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/kontent-marketing-dlya-privlecheniya-klientov">Контент-маркетинг для привлечения клиентов: каналы, форматы и результаты →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/chto-takoe-kontent-marketing">← Что такое контент-маркетинг и как он работает</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/kontent-marketing-dlya-privlecheniya-klientov/">Контент-маркетинг для привлечения клиентов: каналы, форматы и результаты →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/chto-takoe-kontent-marketing/">← Что такое контент-маркетинг и как он работает</a></p>
     </div>
   `,
 }

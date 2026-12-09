@@ -159,8 +159,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-  <p><strong>Читать далее:</strong> <a href="/blog/chat-bot-vkontakte">Чат-бот ВКонтакте: как создать и использовать для бизнеса →</a></p>
-  <p><strong>Назад:</strong> <a href="/blog/chat-bot-dlya-biznesa">← Чат-бот для бизнеса: сценарии, стоимость и как заказать</a></p>
+  <p><strong>Читать далее:</strong> <a href="/blog/chat-bot-vkontakte/">Чат-бот ВКонтакте: как создать и использовать для бизнеса →</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/chat-bot-dlya-biznesa/">← Чат-бот для бизнеса: сценарии, стоимость и как заказать</a></p>
 </div>
   `,
 }

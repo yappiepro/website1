@@ -392,12 +392,12 @@ export default {
 <li><a href="https://support.google.com/googleplay/android-developer/" target="_blank" rel="noopener noreferrer">Google Play Console — справка</a></li>
 <li><a href="https://firebase.google.com/docs" target="_blank" rel="noopener noreferrer">Firebase — документация</a></li>
 <li><a href="https://help.figma.com" target="_blank" rel="noopener noreferrer">Figma — документация</a></li>
-<li><a href="https://developer.apple.com/testflight/" target="_blank" rel="noopener noreferrer">TestFlight — бета-тестирование iOS</a></li>
+<li><a href="https://developer.apple.com/test/flight/" target="_blank" rel="noopener noreferrer">TestFlight — бета-тестирование iOS</a></li>
 </ol>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta">ИИ для создания сайта: обзор инструментов 2025 года →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/sozdanie-sayta-html-css">← Создание сайта на HTML и CSS: основы и первые шаги</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta/">ИИ для создания сайта: обзор инструментов 2025 года →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/sozdanie-sayta-html-css/">← Создание сайта на HTML и CSS: основы и первые шаги</a></p>
 </div>
 `,
 }

@@ -322,8 +322,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/skolko-stoit-razrabotka-sayta">Сколько стоит разработка сайта в 2026 году →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/tehnicheskoe-zadanie-na-razrabotku-sayta">← Техническое задание на разработку сайта</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/skolko-stoit-razrabotka-sayta/">Сколько стоит разработка сайта в 2026 году →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/tehnicheskoe-zadanie-na-razrabotku-sayta/">← Техническое задание на разработку сайта</a></p>
 </div>
 `,
 }

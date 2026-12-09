@@ -189,14 +189,14 @@ export default {
 
 <ul>
 <li><a href="https://aunimeda.com/kg/blog/flutter-vs-react-native-bishkek-2026" target="_blank">AuniMedA — Flutter vs React Native в 2026 году</a></li>
-<li><a href="https://mypl.pro/blog/react-native-vs-flutter-v-2026-chto-vybrat-dlya-mobil-nogo-prilozheniya" target="_blank">MyPL — React Native vs Flutter в 2026</a></li>
+<li><a href="https://mypl.pro/blog/react-native/-vs-flutter-v-2026-chto-vybrat-dlya-mobil-nogo-prilozheniya" target="_blank">MyPL — React Native vs Flutter в 2026</a></li>
 <li><a href="https://fueler.io/blog/flutter-vs-react-native-in-performance-cost-scalability-compared-with-real-examples" target="_blank">Fueler — Flutter vs React Native: Performance, Cost & Scalability</a></li>
 <li><a href="https://www.thedroidsonroids.com/blog/flutter-vs-react-native-comparison" target="_blank">TheDroidsOnRoids — Flutter vs React Native: Complete 2026 Comparison</a></li>
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/mvp-mobilnogo-prilozheniya">MVP мобильного приложения: что это и как запустить →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/flutter-razrabotka">← Flutter: что такое и почему лучший выбор для кроссплатформы</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/mvp-mobilnogo-prilozheniya/">MVP мобильного приложения: что это и как запустить →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/flutter-razrabotka/">← Flutter: что такое и почему лучший выбор для кроссплатформы</a></p>
 </div>
 `,
 }

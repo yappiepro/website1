@@ -354,14 +354,14 @@ export default {
 <ul>
 <li><a href="https://getresult.io/blog/sajt-vizitka" target="_blank">GetResult — Сайт-визитка: что это, структура и как создать в 2026 году</a></li>
 <li><a href="https://www.calltouch.ru/blog/sajt-vizitka/" target="_blank">Calltouch — Что такое сайт-визитка и для чего он нужен</a></li>
-<li><a href="https://wezom.com.ua/blog/skolko-stoit-sozdat-sajt" target="_blank">Wezom — Сколько стоит создание сайта в 2026 году</a></li>
+<li><a href="https://wezom.com.ua/blog/skolko-stoit-sozdat-sajt/" target="_blank">Wezom — Сколько стоит создание сайта в 2026 году</a></li>
 <li><a href="https://pagespeed.web.dev/" target="_blank">Google PageSpeed Insights</a></li>
 <li><a href="https://webmaster.yandex.ru/" target="_blank">Яндекс.Вебмастер</a></li>
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sayt-dlya-usluug">Сайт для услуг: структура, контент и как не потерять клиента →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/odnostranichnyy-sayt">← Одностраничный сайт vs многостраничный: что выбрать</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sayt-dlya-usluug/">Сайт для услуг: структура, контент и как не потерять клиента →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/odnostranichnyy-sayt/">← Одностраничный сайт vs многостраничный: что выбрать</a></p>
 </div>
 `,
 }

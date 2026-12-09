@@ -108,10 +108,10 @@ const props = defineProps({
     type: Array,
     default: () => [
       { href: '/', label: 'Главная', iconComponent: Home, showLabel: false },
-      { href: '/networking', label: 'Нетворкинг', iconComponent: Users, showLabel: false },
-      { href: '/business', label: 'Бизнес', iconComponent: Briefcase, showLabel: false },
-      { href: '/yappie', label: 'Веб', iconComponent: Globe, showLabel: false },
-      { href: '/blog', label: 'Блог', iconComponent: BookOpen, showLabel: false }
+      { href: '/networking/', label: 'Нетворкинг', iconComponent: Users, showLabel: false },
+      { href: '/business/', label: 'Бизнес', iconComponent: Briefcase, showLabel: false },
+      { href: '/yappie/', label: 'Веб', iconComponent: Globe, showLabel: false },
+      { href: '/blog/', label: 'Блог', iconComponent: BookOpen, showLabel: false }
     ]
   },
   // Тема: 'light' | 'dark'

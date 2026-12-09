@@ -182,8 +182,8 @@ export default {
   <li><a href="https://www.amyporterfield.com" target="_blank" rel="noopener">Amy Porterfield — Online Marketing Made Easy (подкаст о запусках)</a></li>
 </ul>
 
-<p><strong>Читать далее:</strong> <a href="/blog/konsalting-s-nulya">Консалтинг с нуля: как стать консультантом и найти первых клиентов →</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/konsalting-s-nulya/">Консалтинг с нуля: как стать консультантом и найти первых клиентов →</a></p>
 
-<p><strong>Назад:</strong> <a href="/blog/kak-prodat-svoi-uslugi">← Как продавать свои услуги: стратегия для эксперта и фрилансера</a></p>
+<p><strong>Назад:</strong> <a href="/blog/kak-prodat-svoi-uslugi/">← Как продавать свои услуги: стратегия для эксперта и фрилансера</a></p>
   `,
 }

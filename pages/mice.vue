@@ -771,7 +771,8 @@ useHead({
     { name: 'description', content: 'Бизнес-миссии в Карелию под ключ. Прямой доступ к предприятиям, власти и инвестпроектам. 6 лет опыта, 40+ организованных миссий. Программа и расчёт за 24 часа.' },
     { property: 'og:title', content: 'Бизнес-миссии в Карелию | MICE Karelia' },
     { property: 'og:description', content: 'Бизнес-миссии в Карелию под ключ. Прямой доступ к предприятиям, власти и инвестпроектам. 6 лет опыта, 40+ организованных миссий.' },
-  ]
+  ],
+  link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/mice/' }],
 })
 
 const isMenuOpen = ref(false)
@@ -880,7 +881,7 @@ const pricingPlans = [
 ]
 
 const environments = [
-  { category: 'Деловая часть', places: 'Космос Петрозаводск / Питер Инн', desc: 'Конференц-залы на 10–200 человек, переговорные комнаты, высокоскоростной Wi-Fi, трансфер из аэропорта', icon: 'fa-solid:briefcase', image: '/images/why%20Karelia/business-hotel.webp' },
+  { category: 'Деловая часть', places: 'Космос Петрозаводск / Питер Инн', desc: 'Конференц-залы на 10–200 человек, переговорные комнаты, высокоскоростной Wi-Fi, трансфер из аэропорта', icon: 'fa-solid:briefcase', image: '/images/why%20Karelia/business/-hotel.webp' },
   { category: 'Нетворкинг', places: 'Карьяла Парк / Ладожский Фьорд', desc: 'Выездные стратсессии, закрытые форматы для команд, командообразование на природе', icon: 'fa-solid:users', image: '/images/why%20Karelia/networking.webp' },
   { category: 'Уникальный опыт', places: 'Глэмпинг 4 Стихии / Рускеала', desc: 'Гастро-ужины с карельской кухней, неформальные встречи у воды, премиальный глэмпинг', icon: 'fa-solid:mountain-sun', image: '/images/why%20Karelia/glamping.webp' },
 ]

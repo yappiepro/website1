@@ -9,7 +9,7 @@
         <!-- Центральная зона: меню -->
         <div class="hidden md:flex items-center gap-6 flex-1 justify-center">
           <a href="/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Главная</a>
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
           <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Связаться</a>
         </div>
         
@@ -158,7 +158,7 @@
             <h2 class="text-2xl font-bold text-gray-900 mb-4">9. Актуализация политики</h2>
             <div class="space-y-3 text-gray-700">
               <p>9.1 Оператор вправе вносить изменения в настоящую Политику. Действующая редакция публикуется на сайте 
-              artemselifanov.ru/privacy.</p>
+              artemselifanov.ru/privacy/.</p>
               <p>9.2 Продолжение использования сайта после изменений означает согласие с новой редакцией.</p>
             </div>
           </section>
@@ -194,7 +194,7 @@ useSeoMeta({
   ogTitle: 'Политика конфиденциальности',
   ogDescription: 'Политика обработки персональных данных на сайте artemselifanov.ru',
   ogType: 'article',
-  ogUrl: 'https://artemselifanov.ru/privacy',
+  ogUrl: 'https://artemselifanov.ru/privacy/',
   twitterCard: 'summary',
   twitterTitle: 'Политика конфиденциальности',
   twitterDescription: 'Политика обработки персональных данных'

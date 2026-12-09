@@ -8,7 +8,7 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         <div class="h-14 md:h-16 flex items-center">
           <!-- Левая зона: Логотип (виден только без скролла) -->
-          <NuxtLink to="/blog" :class="[
+          <NuxtLink to="/blog/" :class="[
             'group text-sm font-semibold tracking-tight text-gray-900 transition-all duration-300 shrink-0',
             scrolled ? 'hidden' : 'block'
           ]">
@@ -18,9 +18,9 @@
           <!-- Центральная зона: Десктопное меню -->
           <nav class="hidden md:flex items-center gap-1 flex-1 justify-center transition-all duration-300">
             <NuxtLink to="/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Главная</NuxtLink>
-            <NuxtLink to="/networking" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</NuxtLink>
-            <NuxtLink to="/business" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</NuxtLink>
-            <NuxtLink to="/yappie" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</NuxtLink>
+            <NuxtLink to="/networking/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</NuxtLink>
+            <NuxtLink to="/business/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</NuxtLink>
+            <NuxtLink to="/yappie/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</NuxtLink>
           </nav>
 
           <!-- Правая зона: CTA кнопка -->
@@ -258,7 +258,7 @@
               :key="article.slug"
               class="group"
             >
-              <NuxtLink :to="`/blog/${article.slug}`" class="block">
+              <NuxtLink :to="`/blog/${article.slug}/`" class="block">
                 <div class="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-violet-300 hover:shadow-lg transition-all duration-300">
                   <div class="flex items-center gap-3 mb-4">
                     <span
@@ -293,6 +293,33 @@
           </TransitionGroup>
         </div>
 
+        <!-- Приоритетные коммерческие материалы для перелинковки -->
+        <section class="mt-12 rounded-2xl border border-violet-100 bg-violet-50/60 p-5 sm:p-6" aria-labelledby="business-guides-title">
+          <h2 id="business-guides-title" class="text-xl font-bold text-gray-900 mb-4">
+            Практические руководства для бизнеса
+          </h2>
+          <div class="grid gap-3 sm:grid-cols-3">
+            <NuxtLink
+              to="/blog/razrabotka-internet-magazina/"
+              class="rounded-xl bg-white p-4 text-sm font-semibold text-gray-800 hover:text-violet-700 hover:shadow-sm transition-all"
+            >
+              Разработка интернет-магазина
+            </NuxtLink>
+            <NuxtLink
+              to="/blog/razrabotka-sayta-dlya-biznesa/"
+              class="rounded-xl bg-white p-4 text-sm font-semibold text-gray-800 hover:text-violet-700 hover:shadow-sm transition-all"
+            >
+              Сайт для бизнеса
+            </NuxtLink>
+            <NuxtLink
+              to="/blog/sozdanie-sayta-na-tilde/"
+              class="rounded-xl bg-white p-4 text-sm font-semibold text-gray-800 hover:text-violet-700 hover:shadow-sm transition-all"
+            >
+              Создание сайта на Тильде
+            </NuxtLink>
+          </div>
+        </section>
+
         <!-- Сообщение, если ничего не найдено -->
         <div v-if="filteredArticles.length === 0" class="text-center py-12">
           <div class="w-16 h-16 mx-auto mb-4 bg-gray-100 rounded-full flex items-center justify-center">
@@ -325,7 +352,7 @@
             <NuxtLink
               v-for="article in popularArticles.slice(0, 3)"
               :key="article.slug"
-              :to="`/blog/${article.slug}`"
+              :to="`/blog/${article.slug}/`"
               class="group p-2 rounded-xl hover:bg-gray-50 transition-all"
             >
               <h4 class="text-sm font-medium text-gray-900 group-hover:text-violet-600 transition-colors line-clamp-2">
@@ -345,7 +372,7 @@
             <NuxtLink
               v-for="article in freshArticles"
               :key="article.slug"
-              :to="`/blog/${article.slug}`"
+              :to="`/blog/${article.slug}/`"
               class="group p-3 rounded-xl hover:bg-gray-50 transition-all"
             >
               <h4 class="text-sm font-medium text-gray-900 group-hover:text-violet-600 transition-colors line-clamp-2">
@@ -579,7 +606,7 @@ useSeoMeta({
   ogTitle: 'Блог о разработке сайтов и AI для бизнеса',
   ogDescription: 'Статьи о разработке сайтов, создании веб-приложений, мобильной разработке и искусственном интеллекте для бизнеса',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/blog',
+  ogUrl: 'https://artemselifanov.ru/blog/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Блог о разработке сайтов и AI для бизнеса',

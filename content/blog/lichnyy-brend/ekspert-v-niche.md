@@ -7,7 +7,7 @@ h1: Как стать экспертом в нише: путь от специа
 keywords: как стать экспертом в нише, эксперт в нише, экспертность, стать признанным экспертом, авторитет эксперта, путь эксперта, позиционирование эксперта, личный бренд эксперта, нишевание, продвижение эксперта
 date: 2026-04-24
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/ekspert-v-niche
+canonical: https://artemselifanov.ru/blog/ekspert-v-niche/
 og_image: /images/blog/lichnyy-brend/ekspert-v-niche-og.svg
 ---
 
@@ -312,6 +312,6 @@ og_image: /images/blog/lichnyy-brend/ekspert-v-niche-og.svg
 
 8. **Исследование «Как предприниматели выбирают консультантов и экспертов», HeadHunter Research, 2024** — данные о роли репутации и рекомендаций при выборе специалиста.
 
-9. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta)
+9. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta/](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/)
 
-10. Артём Селифанов. **Нескучный Нетворкинг — сообщество для развития личного бренда.** [artemselifanov.ru/networking](https://artemselifanov.ru/networking)
+10. Артём Селифанов. **Нескучный Нетворкинг — сообщество для развития личного бренда.** [artemselifanov.ru/networking/](https://artemselifanov.ru/networking/)

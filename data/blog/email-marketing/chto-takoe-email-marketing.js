@@ -163,6 +163,6 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/kak-sobrat-bazu-podpischikov">Как собрать базу подписчиков и сделать первую рассылку →</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/kak-sobrat-bazu-podpischikov/">Как собрать базу подписчиков и сделать первую рассылку →</a></p>
   </div>`,
 }

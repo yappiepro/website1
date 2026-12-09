@@ -7,7 +7,7 @@ h1: Контент-маркетинг для B2B: особенности, фор
 keywords: контент-маркетинг для B2B, B2B контент, контент стратегия B2B, форматы контента B2B, продвижение B2B, экспертный контент, лидогенерация B2B, контент для бизнеса
 author: Артём Селифанов
 date: 2026-04-25
-canonical: https://artemselifanov.ru/blog/kontent-dlya-b2b
+canonical: https://artemselifanov.ru/blog/kontent-dlya-b2b/
 ---
 
 # Контент-маркетинг для B2B: особенности, форматы и стратегия
@@ -407,11 +407,11 @@ B2B-клиент не покупает после первой статьи. О�
 
 ## Следующий шаг
 
-- [Как писать статьи для блога](https://artemselifanov.ru/blog/kak-pisat-stati) — база для создания SEO-контента, который находят в поиске
-- [Копирайтинг для бизнеса](https://artemselifanov.ru/blog/kopyrayting) — как писать тексты, которые убеждают B2B-клиента
-- [Видеомаркетинг: YouTube и Reels](https://artemselifanov.ru/blog/videomarketing) — как добавить видео в B2B-стратегию
-- [Нескучный Нетворкинг](https://artemselifanov.ru/networking) — сообщество экспертов, которые строят системный личный бренд
-- [Тест на позиционирование](https://artemselifanov.ru/study) — определите, как вас воспринимает B2B-аудитория
+- [Как писать статьи для блога](https://artemselifanov.ru/blog/kak-pisat-stati/) — база для создания SEO-контента, который находят в поиске
+- [Копирайтинг для бизнеса](https://artemselifanov.ru/blog/kopyrayting/) — как писать тексты, которые убеждают B2B-клиента
+- [Видеомаркетинг: YouTube и Reels](https://artemselifanov.ru/blog/videomarketing/) — как добавить видео в B2B-стратегию
+- [Нескучный Нетворкинг](https://artemselifanov.ru/networking/) — сообщество экспертов, которые строят системный личный бренд
+- [Тест на позиционирование](https://artemselifanov.ru/study/) — определите, как вас воспринимает B2B-аудитория
 
 ---
 

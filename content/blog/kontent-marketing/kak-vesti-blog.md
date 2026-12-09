@@ -7,7 +7,7 @@ h1: Как вести корпоративный блог: система, те�
 keywords: как вести корпоративный блог, корпоративный блог, ведение блога для бизнеса, контент-план для блога, редакционная политика, авторы для блога, блог компании, блог эксперта
 author: Артём Селифанов
 date: 2026-04-25
-canonical: https://artemselifanov.ru/blog/kak-vesti-blog
+canonical: https://artemselifanov.ru/blog/kak-vesti-blog/
 ---
 
 # Как вести корпоративный блог: система, темы и авторы
@@ -481,12 +481,12 @@ canonical: https://artemselifanov.ru/blog/kak-vesti-blog
 
 ## Следующий шаг
 
-- [Как писать статьи для блога](https://artemselifanov.ru/blog/kak-pisat-stati) — механика написания каждой отдельной статьи
-- [Копирайтинг для бизнеса](https://artemselifanov.ru/blog/kopyrayting) — как писать тексты, которые убеждают и продают
-- [Контент-маркетинг для B2B](https://artemselifanov.ru/blog/kontent-dlya-b2b) — как встроить блог в B2B-стратегию продвижения
-- [Видеомаркетинг: YouTube и Reels](https://artemselifanov.ru/blog/videomarketing) — как дополнить блог видеоконтентом
-- [Разработка сайтов и веб-приложений](https://artemselifanov.ru/yappie) — если нужна техническая платформа для блога с правильным SEO-фундаментом
-- [Нескучный Нетворкинг](https://artemselifanov.ru/networking) — сообщество, где эксперты строят системный контент-маркетинг
+- [Как писать статьи для блога](https://artemselifanov.ru/blog/kak-pisat-stati/) — механика написания каждой отдельной статьи
+- [Копирайтинг для бизнеса](https://artemselifanov.ru/blog/kopyrayting/) — как писать тексты, которые убеждают и продают
+- [Контент-маркетинг для B2B](https://artemselifanov.ru/blog/kontent-dlya-b2b/) — как встроить блог в B2B-стратегию продвижения
+- [Видеомаркетинг: YouTube и Reels](https://artemselifanov.ru/blog/videomarketing/) — как дополнить блог видеоконтентом
+- [Разработка сайтов и веб-приложений](https://artemselifanov.ru/yappie/) — если нужна техническая платформа для блога с правильным SEO-фундаментом
+- [Нескучный Нетворкинг](https://artemselifanov.ru/networking/) — сообщество, где эксперты строят системный контент-маркетинг
 
 ---
 

@@ -135,7 +135,7 @@ export default {
   <h2 id="istochniki">Источники</h2>
 
   <ul>
-    <li><a href="https://vk.com/business" target="_blank" rel="noopener noreferrer">VK Реклама — официальный кабинет</a></li>
+    <li><a href="https://vk.com/business/" target="_blank" rel="noopener noreferrer">VK Реклама — официальный кабинет</a></li>
     <li><a href="https://senler.ru" target="_blank" rel="noopener noreferrer">Senler — инструменты для ВКонтакте</a></li>
     <li><a href="https://targethunter.ru" target="_blank" rel="noopener noreferrer">TargetHunter — аудитории ВКонтакте</a></li>
   </ul>
@@ -159,7 +159,7 @@ export default {
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
 <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/kontent-dlya-socsetey">Контент для социальных сетей: форматы, идеи и как не выгореть →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/smm-dlya-biznesa">← SMM для бизнеса: что такое и как использовать социальные сети</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/kontent-dlya-socsetey/">Контент для социальных сетей: форматы, идеи и как не выгореть →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/smm-dlya-biznesa/">← SMM для бизнеса: что такое и как использовать социальные сети</a></p>
   </div>`,
 }

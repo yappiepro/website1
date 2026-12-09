@@ -147,8 +147,8 @@ export default {
     <ol><li><strong>Исследование «Ценообразование в сфере услуг», vc.ru, 2024</strong> — данные о ценовых стратегиях российских фрилансеров и экспертов. <a href="https://vc.ru" target="_blank" rel="noopener noreferrer">vc.ru</a></li></ol>
     <ol><li>Роберт Чалдини. <strong>Психология влияния</strong> — о принципах социального доказательства и их влиянии на воспринимаемую ценность. Питер, 2020.</li></ol>
     <ol><li><strong>Исследование «Как клиенты выбирают консультантов», BCG, 2024</strong> — о факторах выбора при покупке экспертных услуг. <a href="https://bcg.com" target="_blank" rel="noopener noreferrer">bcg.com</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Как стать экспертом в нише: путь от специалиста к признанному авторитету.</strong> <a href="https://artemselifanov.ru/blog/ekspert-v-niche" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/ekspert-v-niche</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Личный бренд в соцсетях: с чего начать.</strong> <a href="https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/lichnyy-brend-v-socsetyah</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Как стать экспертом в нише: путь от специалиста к признанному авторитету.</strong> <a href="https://artemselifanov.ru/blog/ekspert-v-niche/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/ekspert-v-niche/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Личный бренд в соцсетях: с чего начать.</strong> <a href="https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/</a></li></ol>
   `
 }

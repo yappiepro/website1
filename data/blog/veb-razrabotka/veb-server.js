@@ -294,8 +294,8 @@ server {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/hosting-vybrat">Как выбрать хостинг для сайта: VPS, shared, облако →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/rest-api-vs-graphql">← REST API vs GraphQL: в чём разница и что выбрать</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/hosting-vybrat/">Как выбрать хостинг для сайта: VPS, shared, облако →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/rest-api-vs-graphql/">← REST API vs GraphQL: в чём разница и что выбрать</a></p>
 </div>
 `,
 }

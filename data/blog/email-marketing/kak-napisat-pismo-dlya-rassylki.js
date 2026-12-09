@@ -179,12 +179,12 @@ export default {
 
   <ul>
     <li><a href="https://www.unisender.com/ru/blog/" target="_blank" rel="noopener noreferrer">Unisender — Как писать письма</a></li>
-    <li><a href="https://sendpulse.com/ru/blog" target="_blank" rel="noopener noreferrer">SendPulse — Email маркетинг</a></li>
+    <li><a href="https://sendpulse.com/ru/blog/" target="_blank" rel="noopener noreferrer">SendPulse — Email маркетинг</a></li>
     <li><a href="https://reallygoodemails.com" target="_blank" rel="noopener noreferrer">Really Good Emails — примеры писем</a></li>
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/chto-takoe-email-marketing">Что такое email-маркетинг и как он работает →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/kak-sobrat-bazu-podpischikov">← Как собрать базу подписчиков для email-рассылки</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/chto-takoe-email-marketing/">Что такое email-маркетинг и как он работает →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/kak-sobrat-bazu-podpischikov/">← Как собрать базу подписчиков для email-рассылки</a></p>
   </div>`,
 }

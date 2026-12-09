@@ -362,7 +362,7 @@ from httpx import AsyncClient
 
 @pytest.mark.asyncio
 async def test_get_user():
-    async with AsyncClient(app=app, base_url="http://test") as client:
+    async with AsyncClient(app=app, base_url="http://test/") as client:
         response = await client.get("/api/v1/users/1")
 
     assert response.status_code == 200
@@ -372,7 +372,7 @@ async def test_get_user():
 
 @pytest.mark.asyncio
 async def test_get_nonexistent_user():
-    async with AsyncClient(app=app, base_url="http://test") as client:
+    async with AsyncClient(app=app, base_url="http://test/") as client:
         response = await client.get("/api/v1/users/9999")
 
     assert response.status_code == 404</code></pre>
@@ -412,8 +412,8 @@ async def test_get_nonexistent_user():
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/ii-v-it">Искусственный интеллект в IT: как ИИ меняет разработку программного обеспечения →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/fullstack-razrabotka">← Fullstack-разработка: кто такой fullstack-разработчик и стоит ли им становиться</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/ii-v-it/">Искусственный интеллект в IT: как ИИ меняет разработку программного обеспечения →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/fullstack-razrabotka/">← Fullstack-разработка: кто такой fullstack-разработчик и стоит ли им становиться</a></p>
     </div>
   `,
 }

@@ -180,12 +180,12 @@ def handle_update(update):
   <li><a href="https://dev.vk.com" target="_blank" rel="noopener">VK для разработчиков — документация MAX Bot API</a></li>
   <li><a href="https://max.ru" target="_blank" rel="noopener">MAX — официальный сайт мессенджера</a></li>
   <li><a href="https://salebot.pro" target="_blank" rel="noopener">Salebot — поддержка MAX</a></li>
-  <li><a href="https://vk.com/business" target="_blank" rel="noopener">VK Business Hub</a></li>
+  <li><a href="https://vk.com/business/" target="_blank" rel="noopener">VK Business Hub</a></li>
 </ul>
 
 <div class="article-nav">
-  <p><strong>Читать далее:</strong> <a href="/blog/chat-bot-dlya-biznesa">Чат-бот для бизнеса: сценарии, стоимость и как заказать →</a></p>
-  <p><strong>Назад:</strong> <a href="/blog/chat-bot-vkontakte">← Чат-бот ВКонтакте: как создать и использовать для бизнеса</a></p>
+  <p><strong>Читать далее:</strong> <a href="/blog/chat-bot-dlya-biznesa/">Чат-бот для бизнеса: сценарии, стоимость и как заказать →</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/chat-bot-vkontakte/">← Чат-бот ВКонтакте: как создать и использовать для бизнеса</a></p>
 </div>
   `,
 }

@@ -296,8 +296,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/kak-vybrat-domen-i-hosting">Как выбрать домен и хостинг для сайта →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/razrabotka-internet-magazina">← Разработка интернет-магазина: с чего начать</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/kak-vybrat-domen-i-hosting/">Как выбрать домен и хостинг для сайта →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/razrabotka-internet-magazina/">← Разработка интернет-магазина: с чего начать</a></p>
 </div>
 `,
 }

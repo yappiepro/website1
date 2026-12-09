@@ -306,8 +306,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sait-vizitka">Сайт-визитка: что это, когда нужен и сколько стоит →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/sayt-na-zakaz-ili-shablone">← Сайт на заказ или шаблон: как выбрать и не пожалеть</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sait-vizitka/">Сайт-визитка: что это, когда нужен и сколько стоит →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/sayt-na-zakaz-ili-shablone/">← Сайт на заказ или шаблон: как выбрать и не пожалеть</a></p>
 </div>
 `,
 }

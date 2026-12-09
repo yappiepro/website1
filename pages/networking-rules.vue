@@ -47,27 +47,27 @@
                 >Главная</a
               >
               <a
-                href="/networking"
+                href="/networking/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Нескучный Нетворкинг</a
               >
               <a
-                href="/business"
+                href="/business/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Бизнес Сетка</a
               >
               <a
-                href="/yappie"
+                href="/yappie/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Веб-разработка</a
               >
               <a
-                href="/blog"
+                href="/blog/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Блог</a
               >
               <a
-                href="/networking-rules"
+                href="/networking-rules/"
                 class="px-4 py-2 text-sm text-gray-900 font-semibold hover:bg-white/50 rounded-lg transition-all"
                 >Правила</a
               >
@@ -687,7 +687,7 @@ import MobileBottomNav from '~/components/layout/MobileBottomNav.vue'
 import BaseMobileMenu from '~/components/layout/BaseMobileMenu.vue'
 
 definePageMeta({
-  path: '/networking-rules',
+  path: '/networking-rules/',
 })
 
 const isMobileMenuOpen = ref(false)
@@ -725,7 +725,7 @@ useSeoMeta({
   ogDescription:
     'Самое активное сообщество: 13 201 подписчик, 1.9 млн просмотров, 106 тыс. реакций. Правила публикации и шаблон поста-знакомства.',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/networking-rules',
+  ogUrl: 'https://artemselifanov.ru/networking-rules/',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Правила сообщества Нескучный Нетворкинг',
   twitterDescription: 'Самое активное сообщество предпринимателей и экспертов.',
@@ -734,9 +734,9 @@ useSeoMeta({
 // Меню
 const mobileMenuItems = [
   { label: 'Главная', href: '/' },
-  { label: 'Нескучный Нетворкинг', href: '/networking' },
-  { label: 'Бизнес Сетка', href: '/business' },
-  { label: 'Веб-разработка', href: '/yappie' },
-  { label: 'Блог', href: '/blog' },
+  { label: 'Нескучный Нетворкинг', href: '/networking/' },
+  { label: 'Бизнес Сетка', href: '/business/' },
+  { label: 'Веб-разработка', href: '/yappie/' },
+  { label: 'Блог', href: '/blog/' },
 ]
 </script>

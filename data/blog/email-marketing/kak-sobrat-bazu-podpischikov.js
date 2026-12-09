@@ -140,7 +140,7 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/kak-napisat-pismo-dlya-rassylki">Как написать письмо для рассылки: структура, текст и дизайн →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/chto-takoe-email-marketing">← Что такое email-маркетинг и как он работает</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/kak-napisat-pismo-dlya-rassylki/">Как написать письмо для рассылки: структура, текст и дизайн →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/chto-takoe-email-marketing/">← Что такое email-маркетинг и как он работает</a></p>
   </div>`,
 }

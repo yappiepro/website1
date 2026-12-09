@@ -173,8 +173,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/bazy-dannyh">Базы данных: SQL vs NoSQL для веб-разработки →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/prototip-sayta">← Прототип сайта: зачем нужен и как сделать</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/bazy-dannyh/">Базы данных: SQL vs NoSQL для веб-разработки →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/prototip-sayta/">← Прототип сайта: зачем нужен и как сделать</a></p>
 </div>
 `,
 }

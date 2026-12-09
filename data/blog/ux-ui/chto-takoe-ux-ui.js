@@ -157,6 +157,6 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/ux-dizayn-dlya-sayta">UX дизайн сайта: как сделать удобный интерфейс для пользователя →</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/ux-dizayn-dlya-sayta/">UX дизайн сайта: как сделать удобный интерфейс для пользователя →</a></p>
   </div>`,
 }

@@ -291,8 +291,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta">ИИ для создания сайта: как нейросети помогают разработчикам →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/sozdanie-sayta-na-tilde">← Создание сайта на Тильде: пошаговое руководство</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta/">ИИ для создания сайта: как нейросети помогают разработчикам →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/sozdanie-sayta-na-tilde/">← Создание сайта на Тильде: пошаговое руководство</a></p>
 </div>
 `,
 }

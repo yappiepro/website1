@@ -33,9 +33,7 @@ const pages = [
   { path: '/mentorship', priority: '0.8', changefreq: 'weekly' },
   { path: '/knowledge', priority: '0.8', changefreq: 'weekly' },
   { path: '/mice', priority: '0.8', changefreq: 'weekly' },
-  { path: '/cookie', priority: '0.3', changefreq: 'monthly' },
-  { path: '/privacy', priority: '0.3', changefreq: 'monthly' },
-  { path: '/offer', priority: '0.3', changefreq: 'monthly' },
+  { path: '/networking-rules', priority: '0.6', changefreq: 'monthly' },
   ...knowledgeRoutes.map((path) => ({ path, priority: '0.7', changefreq: 'weekly' })),
   ...knowledgePostRoutes.map((path) => ({ path, priority: '0.6', changefreq: 'weekly' })),
 ]
@@ -45,7 +43,6 @@ const blogPages = ['/blog', ...blogClusters, ...blogRoutes]
 
 const baseUrl = 'https://artemselifanov.ru'
 const lastmod = new Date().toISOString().split('T')[0]
-
 // GitHub Pages serves prerendered directories at URLs ending in a slash.
 // Emit that final URL directly to avoid one-hop redirects from the sitemap.
 const sitemapPath = (path) => (path === '/' ? '/' : `${path.replace(/\/+$/, '')}/`)

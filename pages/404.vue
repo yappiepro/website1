@@ -10,7 +10,7 @@
           <a href="/#services" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Услуги</a>
           <a href="/#why-us" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Почему мы</a>
           <a href="/#portfolio" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Кейсы</a>
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
           <a href="/#faq" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">FAQ</a>
           <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center px-4 py-2 text-sm font-medium text-white bg-gray-900 hover:bg-gray-800 rounded-lg transition-colors shrink-0">Связаться</a>
         </div>
@@ -57,7 +57,7 @@
         <a href="/#portfolio" @click="isMobileMenuOpen = false" class="p-5 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all border border-gray-100">
           <span class="text-lg font-bold text-gray-900">Кейсы</span>
         </a>
-        <a href="/blog" @click="isMobileMenuOpen = false" class="p-5 bg-violet-50 hover:bg-violet-100 rounded-2xl transition-all border border-violet-200">
+        <a href="/blog/" @click="isMobileMenuOpen = false" class="p-5 bg-violet-50 hover:bg-violet-100 rounded-2xl transition-all border border-violet-200">
           <span class="text-lg font-bold text-violet-700">Блог</span>
         </a>
         <a href="/#faq" @click="isMobileMenuOpen = false" class="p-5 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all border border-gray-100">
@@ -92,7 +92,7 @@
           На главную
         </a>
         <a
-          href="/blog"
+          href="/blog/"
           class="inline-flex items-center justify-center gap-2 px-6 py-3 bg-gray-100 text-gray-700 font-medium rounded-xl hover:bg-gray-200 transition-all duration-200"
         >
           <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
@@ -109,7 +109,7 @@
         </h3>
         <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
           <a
-            href="/blog/razrabotka-sayta-pod-klyuch"
+            href="/blog/razrabotka-sayta-pod-klyuch/"
             class="p-4 bg-gray-50 hover:bg-gray-100 rounded-xl transition-all border border-gray-200 hover:border-violet-300"
           >
             <span class="text-xs font-medium text-violet-600 mb-2 block">Разработка сайтов</span>
@@ -118,7 +118,7 @@
             </h4>
           </a>
           <a
-            href="/blog/skolko-stoit-razrabotka-sayta"
+            href="/blog/skolko-stoit-razrabotka-sayta/"
             class="p-4 bg-gray-50 hover:bg-gray-100 rounded-xl transition-all border border-gray-200 hover:border-violet-300"
           >
             <span class="text-xs font-medium text-violet-600 mb-2 block">Разработка сайтов</span>
@@ -127,7 +127,7 @@
             </h4>
           </a>
           <a
-            href="/blog/kak-sozdat-mobilnoe-prilozhenie"
+            href="/blog/kak-sozdat-mobilnoe-prilozhenie/"
             class="p-4 bg-gray-50 hover:bg-gray-100 rounded-xl transition-all border border-gray-200 hover:border-violet-300"
           >
             <span class="text-xs font-medium text-violet-600 mb-2 block">Мобильные приложения</span>
@@ -136,7 +136,7 @@
             </h4>
           </a>
           <a
-            href="/blog/ii-dlya-biznesa"
+            href="/blog/ii-dlya-biznesa/"
             class="p-4 bg-gray-50 hover:bg-gray-100 rounded-xl transition-all border border-gray-200 hover:border-violet-300"
           >
             <span class="text-xs font-medium text-violet-600 mb-2 block">Искусственный интеллект</span>

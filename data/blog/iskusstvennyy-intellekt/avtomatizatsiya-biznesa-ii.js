@@ -409,8 +409,8 @@ export default {
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta">ИИ для создания сайтов: как нейросети помогают в разработке →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/prompt-inzhiniring">← Промпт-инжиниринг: как правильно писать запросы к ИИ</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta/">ИИ для создания сайтов: как нейросети помогают в разработке →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/prompt-inzhiniring/">← Промпт-инжиниринг: как правильно писать запросы к ИИ</a></p>
     </div>
   `,
 }

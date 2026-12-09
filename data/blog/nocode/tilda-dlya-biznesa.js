@@ -228,7 +228,7 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/nocode-instrumenty">Топ no-code инструментов для бизнеса в 2026 году →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/chto-takoe-nocode">← Что такое no-code и low-code разработка</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/nocode-instrumenty/">Топ no-code инструментов для бизнеса в 2026 году →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/chto-takoe-nocode/">← Что такое no-code и low-code разработка</a></p>
   </div>`,
 }

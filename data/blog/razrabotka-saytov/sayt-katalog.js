@@ -343,8 +343,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sayt-dlya-usluug">Сайт для услуг: структура, контент и как не потерять клиента →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/razrabotka-internet-magazina">← Разработка интернет-магазина: с чего начать</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sayt-dlya-usluug/">Сайт для услуг: структура, контент и как не потерять клиента →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/razrabotka-internet-magazina/">← Разработка интернет-магазина: с чего начать</a></p>
 </div>
 `,
 }

@@ -143,7 +143,7 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/chto-takoe-ux-ui">Что такое UX и UI дизайн: в чём разница и почему это важно →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/ux-dizayn-dlya-sayta">← UX дизайн сайта: как сделать удобный интерфейс и повысить конверсию</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/chto-takoe-ux-ui/">Что такое UX и UI дизайн: в чём разница и почему это важно →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/ux-dizayn-dlya-sayta/">← UX дизайн сайта: как сделать удобный интерфейс и повысить конверсию</a></p>
   </div>`,
 }

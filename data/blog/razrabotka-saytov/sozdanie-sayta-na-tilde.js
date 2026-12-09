@@ -93,7 +93,7 @@ export default {
 <li>Отзывы (/reviews)</li>
 <li>О нас / команда (/about)</li>
 <li>Контакты (/contacts)</li>
-<li>Политика конфиденциальности (/privacy)</li>
+<li>Политика конфиденциальности (/privacy/)</li>
 </ul>
 
 <p>Каждая страница — отдельный URL с уникальным title, description и контентом.</p>
@@ -292,8 +292,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sozdanie-sayta-wordpress">Создание сайта на WordPress: от установки до запуска →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/sozdanie-lendinga">← Создание лендинга: структура, текст и как сделать самому</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sozdanie-sayta-wordpress/">Создание сайта на WordPress: от установки до запуска →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/sozdanie-lendinga/">← Создание лендинга: структура, текст и как сделать самому</a></p>
 </div>
 `,
 }

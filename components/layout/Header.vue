@@ -72,10 +72,10 @@ const props = defineProps({
   menuItems: {
     type: Array,
     default: () => [
-      { href: '/networking', label: 'Нескучный Нетворкинг' },
-      { href: '/business', label: 'Бизнес Сетка' },
-      { href: '/yappie', label: 'Веб-разработка' },
-      { href: '/blog', label: 'Блог' }
+      { href: '/networking/', label: 'Нескучный Нетворкинг' },
+      { href: '/business/', label: 'Бизнес Сетка' },
+      { href: '/yappie/', label: 'Веб-разработка' },
+      { href: '/blog/', label: 'Блог' }
     ]
   },
   ctaLink: {

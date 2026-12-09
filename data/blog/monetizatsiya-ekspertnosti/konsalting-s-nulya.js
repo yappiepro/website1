@@ -127,8 +127,8 @@ export default {
   <li><a href="https://www.winwithoutpitching.com" target="_blank" rel="noopener">Blair Enns — Win Without Pitching (о продажах в консалтинге)</a></li>
 </ul>
 
-<p><strong>Читать далее:</strong> <a href="/blog/kak-prodat-svoi-uslugi">Как продавать свои услуги: стратегия для эксперта и фрилансера →</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/kak-prodat-svoi-uslugi/">Как продавать свои услуги: стратегия для эксперта и фрилансера →</a></p>
 
-<p><strong>Назад:</strong> <a href="/blog/kak-sozdat-onlayn-kurs">← Как создать онлайн-курс: от идеи до первых продаж</a></p>
+<p><strong>Назад:</strong> <a href="/blog/kak-sozdat-onlayn-kurs/">← Как создать онлайн-курс: от идеи до первых продаж</a></p>
   `,
 }

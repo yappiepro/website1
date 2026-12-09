@@ -13,16 +13,16 @@
           <a href="/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Главная</a
           >
-          <a href="/networking" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/networking/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Нескучный Нетворкинг</a
           >
-          <a href="/business" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/business/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Бизнес Сетка</a
           >
-          <a href="/yappie" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/yappie/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Веб-разработка</a
           >
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Блог</a
           >
           <a
@@ -586,7 +586,7 @@ useSeoMeta({
   ogDescription:
     'Через 60 минут у вас будет конкретный план блога на 14 дней. Без теории — только применимые к вашей ситуации шаги.',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/consultation',
+  ogUrl: 'https://artemselifanov.ru/consultation/',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Консультация по запуску блога | План действий за 60 минут',
   twitterDescription:
@@ -596,10 +596,10 @@ useSeoMeta({
 // Меню
 const mobileMenuItems = [
   { label: 'Главная', href: '/' },
-  { label: 'Нескучный Нетворкинг', href: '/networking' },
-  { label: 'Бизнес Сетка', href: '/business' },
-  { label: 'Веб-разработка', href: '/yappie' },
-  { label: 'Блог', href: '/blog' },
+  { label: 'Нескучный Нетворкинг', href: '/networking/' },
+  { label: 'Бизнес Сетка', href: '/business/' },
+  { label: 'Веб-разработка', href: '/yappie/' },
+  { label: 'Блог', href: '/blog/' },
 ]
 
 // Преимущества

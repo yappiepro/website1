@@ -4,7 +4,7 @@
     <nav class="fixed top-0 left-0 right-0 z-50 bg-white/80 backdrop-blur-2xl border-b border-gray-200">
       <div class="max-w-7xl mx-auto px-6 py-4 flex items-center">
         <!-- Левая зона: Логотип -->
-        <a href="/study" class="text-xl font-semibold text-gray-900 flex items-center gap-2 shrink-0">
+        <a href="/study/" class="text-xl font-semibold text-gray-900 flex items-center gap-2 shrink-0">
           <span class="font-bold text-gray-900 tracking-wider text-2xl">Фокус</span>
         </a>
 
@@ -15,7 +15,7 @@
           <a href="#services" class="text-sm text-gray-600 hover:text-gray-900 transition-all duration-300">Услуги</a>
           <a href="#why-us" class="text-sm text-gray-600 hover:text-gray-900 transition-all duration-300">Почему мы</a>
           <a href="#portfolio" class="text-sm text-gray-600 hover:text-gray-900 transition-all duration-300">Кейсы</a>
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-all duration-300">Блог</a>
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-all duration-300">Блог</a>
           <a href="#faq" class="text-sm text-gray-600 hover:text-gray-900 transition-all duration-300">FAQ</a>
           <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="px-4 py-2 text-xs bg-gray-900 text-white hover:bg-gray-800 shadow-lg shadow-gray-900/20 hover:shadow-gray-900/30 transition-all rounded-md font-medium shrink-0">Связаться</a>
         </div>
@@ -66,7 +66,7 @@
         <a href="#services" class="nav-link">Услуги</a>
         <a href="#why-us" class="nav-link">Почему мы</a>
         <a href="#portfolio" class="nav-link">Кейсы</a>
-        <a href="/blog" class="nav-link">Блог</a>
+        <a href="/blog/" class="nav-link">Блог</a>
         <a href="#faq" class="nav-link">FAQ</a>
         <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="nav-btn">Связаться</a>
       </nav>
@@ -616,9 +616,9 @@ const mobileMenuItems = [
   { href: '#services', label: 'Услуги' },
   { href: '#why-us', label: 'Почему мы' },
   { href: '#portfolio', label: 'Кейсы' },
-  { href: '/blog', label: 'Блог' },
+  { href: '/blog/', label: 'Блог' },
   { href: '#faq', label: 'FAQ' },
-  { href: '/yappie', label: 'Yappie' }
+  { href: '/yappie/', label: 'Yappie' }
 ]
 
 // FAQ данные
@@ -1118,7 +1118,7 @@ useSeoMeta({
   ogTitle: 'Фокус — Тест на позиционирование личного бренда',
   ogDescription: 'Пройдите бесплатный тест на позиционирование личного бренда и получите персональные рекомендации',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/study',
+  ogUrl: 'https://artemselifanov.ru/study/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/study.webp',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Фокус — Тест на позиционирование личного бренда',

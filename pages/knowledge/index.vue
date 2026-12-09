@@ -4,6 +4,7 @@ import { BookOpen, Users, Clock, ArrowRight, Menu, X } from 'lucide-vue-next'
 import { topics } from '~/data/knowledge/topics.js'
 import Footer from '~/components/layout/Footer.vue'
 import BaseMobileMenu from '~/components/layout/BaseMobileMenu.vue'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 // SEO для страницы
 useSeoMeta({
@@ -14,18 +15,28 @@ useSeoMeta({
   ogTitle: 'База знаний Нескучный Нетворкинг — 220+ материалов',
   ogDescription: 'Структурированная база знаний для авторов и экспертов. Найди ответ на свой вопрос.',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/knowledge',
-  ogImage: 'https://artemselifanov.ru/reference/openGraph/knowledge.webp',
+  ogUrl: 'https://artemselifanov.ru/knowledge/',
+  ogImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp',
   twitterCard: 'summary_large_image',
   twitterTitle: 'База знаний Нескучный Нетворкинг',
   twitterDescription: '220+ постов → структурированные маршруты обучения',
-  twitterImage: 'https://artemselifanov.ru/reference/openGraph/knowledge.webp'
+  twitterImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp'
 })
 
 useHead({
-  link: [
-    { rel: 'canonical', href: 'https://artemselifanov.ru/knowledge/' }
-  ]
+  link: [{ rel: 'canonical', href: `${siteUrl}/knowledge/` }],
+  script: [
+    {
+      key: 'knowledge-breadcrumbs-schema',
+      type: 'application/ld+json',
+      children: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'База знаний' },
+        ])
+      ),
+    },
+  ],
 })
 
 const isMobileMenuOpen = ref(false)
@@ -56,19 +67,19 @@ const howToUse = [
 
 // Меню для хедера
 const menuItems = [
-  { href: '/networking', label: 'Нескучный Нетворкинг' },
-  { href: '/business', label: 'Бизнес Сетка' },
-  { href: '/yappie', label: 'Веб-разработка' },
-  { href: '/blog', label: 'Блог' }
+  { href: '/networking/', label: 'Нескучный Нетворкинг' },
+  { href: '/business/', label: 'Бизнес Сетка' },
+  { href: '/yappie/', label: 'Веб-разработка' },
+  { href: '/blog/', label: 'Блог' }
 ]
 
 const mobileMenuItems = [
   { href: '/', label: 'Главная' },
-  { href: '/networking', label: 'Нескучный Нетворкинг' },
-  { href: '/business', label: 'Бизнес Сетка' },
-  { href: '/yappie', label: 'Веб-разработка' },
-  { href: '/blog', label: 'Блог' },
-  { href: '/knowledge', label: 'База знаний' }
+  { href: '/networking/', label: 'Нескучный Нетворкинг' },
+  { href: '/business/', label: 'Бизнес Сетка' },
+  { href: '/yappie/', label: 'Веб-разработка' },
+  { href: '/blog/', label: 'Блог' },
+  { href: '/knowledge/', label: 'База знаний' }
 ]
 </script>
 
@@ -96,10 +107,10 @@ const mobileMenuItems = [
           <div class="hidden md:flex items-center justify-center flex-1">
             <nav class="flex items-center gap-1">
               <a href="/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Главная</a>
-              <a href="/networking" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</a>
-              <a href="/business" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</a>
-              <a href="/yappie" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</a>
-              <a href="/blog" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Блог</a>
+              <a href="/networking/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</a>
+              <a href="/business/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</a>
+              <a href="/yappie/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</a>
+              <a href="/blog/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Блог</a>
             </nav>
           </div>
 
@@ -193,7 +204,7 @@ const mobileMenuItems = [
           <NuxtLink
             v-for="topic in topics"
             :key="topic.slug"
-            :to="`/knowledge/${topic.slug}`"
+            :to="`/knowledge/${topic.slug}/`"
             class="group p-6 border-2 border-black hover:shadow-[6px_6px_0px_0px_rgba(0,0,0,1)] hover:translate-x-[-3px] hover:translate-y-[-3px] transition-all duration-200"
           >
             <div class="flex items-start gap-4 mb-4">
@@ -247,9 +258,9 @@ const mobileMenuItems = [
     <!-- Footer -->
     <Footer
       :communities="[
-        { label: 'Нескучный Нетворкинг', href: '/networking' },
-        { label: 'Бизнес Сетка', href: '/business' },
-        { label: 'База знаний', href: '/knowledge' }
+        { label: 'Нескучный Нетворкинг', href: '/networking/' },
+        { label: 'Бизнес Сетка', href: '/business/' },
+        { label: 'База знаний', href: '/knowledge/' }
       ]"
       :contacts="[
         { label: 'Telegram', href: 'https://t.me/artemselifanov', external: true },

@@ -220,8 +220,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-  <p><strong>Читать далее:</strong> <a href="/blog/skolko-stoit-sozdat-sajt">Сколько стоит создать сайт в 2026 году →</a></p>
-  <p><strong>Назад:</strong> <a href="/blog">← Все статьи блога</a></p>
+  <p><strong>Читать далее:</strong> <a href="/blog/skolko-stoit-sozdat-sajt/">Сколько стоит создать сайт в 2026 году →</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/">← Все статьи блога</a></p>
 </div>
   `,
 }

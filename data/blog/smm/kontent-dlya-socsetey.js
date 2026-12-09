@@ -197,7 +197,7 @@ export default {
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
 <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/smm-dlya-biznesa">SMM для бизнеса: что такое и как использовать социальные сети →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/prodvizhenie-v-vk">← Продвижение во ВКонтакте: как вести страницу бизнеса и привлекать клиентов</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/smm-dlya-biznesa/">SMM для бизнеса: что такое и как использовать социальные сети →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/prodvizhenie-v-vk/">← Продвижение во ВКонтакте: как вести страницу бизнеса и привлекать клиентов</a></p>
   </div>`,
 }

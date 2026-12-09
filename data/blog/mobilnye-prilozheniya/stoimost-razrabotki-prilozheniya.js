@@ -176,8 +176,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/prilozhenie-dlya-malogo-biznesa">Мобильное приложение для малого бизнеса: нужно ли →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/mvp-mobilnogo-prilozheniya">← MVP мобильного приложения: что это и как запустить</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/prilozhenie-dlya-malogo-biznesa/">Мобильное приложение для малого бизнеса: нужно ли →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/mvp-mobilnogo-prilozheniya/">← MVP мобильного приложения: что это и как запустить</a></p>
 </div>
 `,
 }

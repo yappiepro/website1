@@ -150,8 +150,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/besplatnyy-sayt">Бесплатный сайт: реальные варианты и подводные камни →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/sozdanie-sayta-wordpress">← Создание сайта на WordPress: от установки до запуска</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/besplatnyy-sayt/">Бесплатный сайт: реальные варианты и подводные камни →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/sozdanie-sayta-wordpress/">← Создание сайта на WordPress: от установки до запуска</a></p>
 </div>
 `,
 }

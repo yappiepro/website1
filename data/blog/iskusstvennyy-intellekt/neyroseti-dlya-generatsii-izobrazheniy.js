@@ -458,8 +458,8 @@ cinematic color grading, 8K, photorealistic --ar 16:9</code></pre>
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/chatgpt-dlya-biznesa">ChatGPT для бизнеса: как использовать, реальные сценарии и ограничения →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/ii-dlya-biznesa">← ИИ для бизнеса: как компании внедряют искусственный интеллект и что это даёт</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/chatgpt-dlya-biznesa/">ChatGPT для бизнеса: как использовать, реальные сценарии и ограничения →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/ii-dlya-biznesa/">← ИИ для бизнеса: как компании внедряют искусственный интеллект и что это даёт</a></p>
     </div>
   `,
 }

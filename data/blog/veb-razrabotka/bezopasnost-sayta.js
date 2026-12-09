@@ -238,8 +238,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/razrabotka-veb-prilozheniy">Разработка веб-приложений: с чего начать →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/docker-i-devops">← Docker и DevOps: базовое руководство</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/razrabotka-veb-prilozheniy/">Разработка веб-приложений: с чего начать →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/docker-i-devops/">← Docker и DevOps: базовое руководство</a></p>
 </div>
 `,
 }

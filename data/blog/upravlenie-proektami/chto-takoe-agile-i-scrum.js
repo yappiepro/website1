@@ -171,6 +171,6 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/upravlenie-proektami">Управление проектами: инструменты и методологии для бизнеса →</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/upravlenie-proektami/">Управление проектами: инструменты и методологии для бизнеса →</a></p>
   </div>`,
 }

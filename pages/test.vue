@@ -562,10 +562,10 @@ useSeoMeta({
         
         <!-- Центральная зона: меню -->
         <div class="hidden md:flex items-center gap-4 flex-1 justify-center">
-          <a href="/test" class="text-sm text-gray-400 hover:text-white transition-all">
+          <a href="/test/" class="text-sm text-gray-400 hover:text-white transition-all">
             ← Свайпы
           </a>
-          <a href="/blog" class="text-sm text-gray-400 hover:text-white transition-all">
+          <a href="/blog/" class="text-sm text-gray-400 hover:text-white transition-all">
             Демо
           </a>
         </div>

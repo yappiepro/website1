@@ -234,8 +234,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/flutter-razrabotka">Flutter: что такое и почему лучший выбор для кроссплатформы →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/publikatsiya-v-app-store">← Как опубликовать приложение в App Store и Google Play</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/flutter-razrabotka/">Flutter: что такое и почему лучший выбор для кроссплатформы →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/publikatsiya-v-app-store/">← Как опубликовать приложение в App Store и Google Play</a></p>
 </div>
 `,
 }

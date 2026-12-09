@@ -204,8 +204,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sayt-dlya-ip">Нужен ли сайт ИП и самозанятому: зачем и с чего начать →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/besplatnyy-sayt">← Бесплатный сайт: реальные варианты и подводные камни</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sayt-dlya-ip/">Нужен ли сайт ИП и самозанятому: зачем и с чего начать →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/besplatnyy-sayt/">← Бесплатный сайт: реальные варианты и подводные камни</a></p>
 </div>
 `,
 }

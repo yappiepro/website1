@@ -18,7 +18,7 @@
             <p class="text-sm sm:text-base text-gray-200 leading-relaxed">
               Мы используем файлы <strong>cookies</strong> и сервис <strong>Яндекс.Метрика</strong> для анализа посещаемости и улучшения работы сайта.
               Продолжая использовать сайт, вы соглашаетесь с нашей
-              <a href="/cookie" class="text-violet-400 hover:text-violet-300 underline">политикой cookies</a>.
+              <a href="/cookie/" class="text-violet-400 hover:text-violet-300 underline">политикой cookies</a>.
             </p>
           </div>
 

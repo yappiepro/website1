@@ -197,8 +197,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/pwa-prilozhenie">PWA: что такое прогрессивное веб-приложение и когда использовать →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/prilozhenie-dlya-malogo-biznesa">← Мобильное приложение для малого бизнеса</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/pwa-prilozhenie/">PWA: что такое прогрессивное веб-приложение и когда использовать →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/prilozhenie-dlya-malogo-biznesa/">← Мобильное приложение для малого бизнеса</a></p>
 </div>
 `,
 }

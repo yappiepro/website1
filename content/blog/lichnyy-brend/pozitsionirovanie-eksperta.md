@@ -7,7 +7,7 @@ h1: Позиционирование эксперта: как найти ниш�
 keywords: позиционирование эксперта, личный бренд, найти нишу, позиционирование личного бренда, продвижение эксперта, как стать экспертом в нише, нишевание, контент-маркетинг для экспертов
 date: 2026-04-23
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/pozitsionirovanie-eksperta
+canonical: https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/
 og_image: /images/blog/lichnyy-brend/pozitsionirovanie-eksperta-og.svg
 ---
 
@@ -277,6 +277,6 @@ TenChat - российская деловая сеть, аналог LinkedIn. �
 5. Джини Диетрих. **Spin Sucks: Communication and Reputation Management in the Digital Age** - о репутации и контент-маркетинге для экспертов.
 6. **Исследование «Личный бренд эксперта в России», 2024–2025** - опросы предпринимателей о роли личного бренда в привлечении клиентов. Данные: vc.ru, HeadHunter Research.
 7. **Content Marketing Institute: 2025 B2B Content Marketing Report** - [contentmarketinginstitute.com](https://contentmarketinginstitute.com)
-8. Артём Селифанов. **Нескучный Нетворкинг** - авторский подход к развитию личного бренда через контент и сообщество. [artemselifanov.ru/networking](https://artemselifanov.ru/networking)
+8. Артём Селифанов. **Нескучный Нетворкинг** - авторский подход к развитию личного бренда через контент и сообщество. [artemselifanov.ru/networking/](https://artemselifanov.ru/networking/)
 
 ---

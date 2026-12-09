@@ -196,8 +196,8 @@ export default {
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/upakovka-lichnogo-brenda">Упаковка личного бренда: позиционирование, площадки и контент →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/chto-takoe-lichnyy-brend">← Что такое личный бренд и зачем он нужен</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/upakovka-lichnogo-brenda/">Упаковка личного бренда: позиционирование, площадки и контент →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/chto-takoe-lichnyy-brend/">← Что такое личный бренд и зачем он нужен</a></p>
     </div>
   `,
 }

@@ -142,7 +142,7 @@ export default {
     <ol><li><strong>TGStat — аналитика Telegram-каналов и поиск площадок для публикаций.</strong> <a href="https://tgstat.ru" target="_blank" rel="noopener noreferrer">tgstat.ru</a></li></ol>
     <ol><li>Марк Шеффер. <strong>Known: The Handbook for Building and Unleashing Your Personal Brand in the Digital Age</strong> — системный взгляд на построение личного бренда эксперта.</li></ol>
     <ol><li><strong>Исследование «Как предприниматели выбирают консультантов и экспертов», HeadHunter Research, 2024</strong> — данные о роли репутации и рекомендаций при выборе специалиста.</li></ol>
-    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Нескучный Нетворкинг — сообщество для развития личного бренда.</strong> <a href="https://artemselifanov.ru/networking" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Нескучный Нетворкинг — сообщество для развития личного бренда.</strong> <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking/</a></li></ol>
   `
 }

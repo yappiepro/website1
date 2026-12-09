@@ -189,8 +189,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sayt-za-1-den">Как создать сайт за один день: быстрые способы →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/kak-nazvat-sayt">← Как выбрать доменное имя для сайта</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sayt-za-1-den/">Как создать сайт за один день: быстрые способы →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/kak-nazvat-sayt/">← Как выбрать доменное имя для сайта</a></p>
 </div>
 `,
 }

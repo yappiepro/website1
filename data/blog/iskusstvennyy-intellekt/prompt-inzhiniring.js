@@ -295,8 +295,8 @@ export default {
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta">ИИ для создания сайтов: как нейросети помогают в разработке →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/ii-agenty-dlya-biznesa">← ИИ-агенты: что такое и как используются в бизнесе</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta/">ИИ для создания сайтов: как нейросети помогают в разработке →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/ii-agenty-dlya-biznesa/">← ИИ-агенты: что такое и как используются в бизнесе</a></p>
     </div>
   `,
 }

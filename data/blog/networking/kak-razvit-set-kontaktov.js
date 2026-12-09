@@ -135,8 +135,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-  <p><strong>Читать далее:</strong> <a href="/blog/networking-dlya-biznesa">Нетворкинг для бизнеса: как строить связи, которые работают →</a></p>
-  <p><strong>Назад:</strong> <a href="/blog/chto-takoe-networking">← Что такое нетворкинг и зачем он нужен</a></p>
+  <p><strong>Читать далее:</strong> <a href="/blog/networking-dlya-biznesa/">Нетворкинг для бизнеса: как строить связи, которые работают →</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/chto-takoe-networking/">← Что такое нетворкинг и зачем он нужен</a></p>
 </div>
   `,
 }

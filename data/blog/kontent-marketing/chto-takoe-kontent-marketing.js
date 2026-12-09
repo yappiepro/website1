@@ -202,8 +202,8 @@ export default {
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta">ИИ для создания сайтов: как нейросети помогают в разработке →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/upakovka-lichnogo-brenda">← Упаковка личного бренда: позиционирование, площадки и контент</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/ii-dlya-sozdaniya-sayta/">ИИ для создания сайтов: как нейросети помогают в разработке →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/upakovka-lichnogo-brenda/">← Упаковка личного бренда: позиционирование, площадки и контент</a></p>
     </div>
   `,
 }

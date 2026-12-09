@@ -101,7 +101,7 @@ export default {
 
 <p>Короткий, в зоне .ru, на ваше имя. Не на подрядчика!</p>
 
-<p>Подробная инструкция — в статье <a href="/blog/kak-nazvat-sayt">«Как выбрать доменное имя для сайта»</a>.</p>
+<p>Подробная инструкция — в статье <a href="/blog/kak-nazvat-sayt/">«Как выбрать доменное имя для сайта»</a>.</p>
 
 <h3>Шаг 5. Запустите и подключите аналитику</h3>
 
@@ -203,8 +203,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/kak-pereiti-na-novyy-sayt">Как перенести сайт на новый хостинг или платформу →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/sayt-za-1-den">← Как создать сайт за один день: быстрые способы</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/kak-pereiti-na-novyy-sayt/">Как перенести сайт на новый хостинг или платформу →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/sayt-za-1-den/">← Как создать сайт за один день: быстрые способы</a></p>
 </div>
 `,
 }

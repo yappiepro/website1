@@ -43,7 +43,7 @@ export default {
   <li><strong>Скорость загрузки</strong> — Google официально подтвердил: скорость влияет на ранжирование. Медленный сайт теряет позиции и посетителей одновременно.</li>
   <li><strong>Мобильная версия</strong> — больше половины поисковых запросов идут с мобильных. Google использует mobile-first индексацию: сначала смотрит мобильную версию.</li>
   <li><strong>HTTPS</strong> — сайты без SSL-сертификата помечаются браузерами как небезопасные и ранжируются хуже.</li>
-  <li><strong>Структура URL</strong> — понятные адреса вида <code>/blog/chto-takoe-seo</code> лучше, чем <code>/page?id=1234</code>.</li>
+  <li><strong>Структура URL</strong> — понятные адреса вида <code>/blog/chto-takoe-seo/</code> лучше, чем <code>/page?id=1234</code>.</li>
   <li><strong>Robots.txt и Sitemap</strong> — файлы, которые помогают поисковикам правильно индексировать сайт.</li>
   <li><strong>Дубли страниц</strong> — если одно содержание доступно по разным URL, поисковик не знает, какую версию ранжировать.</li>
 </ul>
@@ -134,6 +134,6 @@ export default {
   <li><a href="https://www.semrush.com/blog/what-is-seo/" target="_blank" rel="noopener">Semrush — What is SEO</a></li>
 </ul>
 
-<p><strong>Читать далее:</strong> <a href="/blog/seo-dlya-biznesa">SEO для бизнеса: как продвигать сайт в Яндексе и Google →</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/seo-dlya-biznesa/">SEO для бизнеса: как продвигать сайт в Яндексе и Google →</a></p>
   `,
 }

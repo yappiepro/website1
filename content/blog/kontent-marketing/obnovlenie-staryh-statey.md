@@ -7,7 +7,7 @@ h1: Обновление старых статей: как реанимиров�
 keywords: обновление старых статей, реанимация контента, обновление контента блога, устаревший контент, обновить статью в блоге, SEO обновление контента, как обновить старые посты, контент-маркетинг обновление
 author: Артём Селифанов
 date: 2026-04-25
-canonical: https://artemselifanov.ru/blog/obnovlenie-staryh-statey
+canonical: https://artemselifanov.ru/blog/obnovlenie-staryh-statey/
 ---
 
 # Обновление старых статей: как реанимировать устаревший контент
@@ -469,11 +469,11 @@ canonical: https://artemselifanov.ru/blog/obnovlenie-staryh-statey
 
 ## Следующий шаг
 
-- [Как вести корпоративный блог](https://artemselifanov.ru/blog/kak-vesti-blog) — система производства контента, в которую органично встраивается процесс обновления
-- [Как писать статьи для блога](https://artemselifanov.ru/blog/kak-pisat-stati) — как создавать материалы, которые не устаревают быстро
-- [Контент-маркетинг для B2B](https://artemselifanov.ru/blog/kontent-dlya-b2b) — как обновление контента встраивается в B2B-стратегию
-- [Репёрпозинг контента](https://artemselifanov.ru/blog/repurposing-kontenta) — как из обновлённого материала создать новую волну форматов
-- [Разработка сайтов и веб-приложений](https://artemselifanov.ru/yappie) — если нужна техническая платформа с правильной SEO-архитектурой для блога
+- [Как вести корпоративный блог](https://artemselifanov.ru/blog/kak-vesti-blog/) — система производства контента, в которую органично встраивается процесс обновления
+- [Как писать статьи для блога](https://artemselifanov.ru/blog/kak-pisat-stati/) — как создавать материалы, которые не устаревают быстро
+- [Контент-маркетинг для B2B](https://artemselifanov.ru/blog/kontent-dlya-b2b/) — как обновление контента встраивается в B2B-стратегию
+- [Репёрпозинг контента](https://artemselifanov.ru/blog/repurposing-kontenta/) — как из обновлённого материала создать новую волну форматов
+- [Разработка сайтов и веб-приложений](https://artemselifanov.ru/yappie/) — если нужна техническая платформа с правильной SEO-архитектурой для блога
 
 ---
 

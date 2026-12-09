@@ -265,8 +265,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/sayt-za-1-den">Как создать сайт за 1 день: пошаговое руководство →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/kak-sozdat-sajt-samostoyatelno">← Как создать сайт самостоятельно: полное руководство</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/sayt-za-1-den/">Как создать сайт за 1 день: пошаговое руководство →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/kak-sozdat-sajt-samostoyatelno/">← Как создать сайт самостоятельно: полное руководство</a></p>
 </div>
 `,
 }

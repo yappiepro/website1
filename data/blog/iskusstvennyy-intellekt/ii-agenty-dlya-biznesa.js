@@ -387,8 +387,8 @@ result = crew.kickoff()</code></pre>
     </ul>
 
     <div class="article-nav">
-      <p><strong>Читать далее:</strong> <a href="/blog/ii-v-it">Искусственный интеллект в IT: как ИИ меняет разработку программного обеспечения →</a></p>
-      <p><strong>Назад:</strong> <a href="/blog/neyroseti-dlya-generatsii-izobrazheniy">← Нейросети для генерации изображений: Midjourney, DALL-E, Stable Diffusion</a></p>
+      <p><strong>Читать далее:</strong> <a href="/blog/ii-v-it/">Искусственный интеллект в IT: как ИИ меняет разработку программного обеспечения →</a></p>
+      <p><strong>Назад:</strong> <a href="/blog/neyroseti-dlya-generatsii-izobrazheniy/">← Нейросети для генерации изображений: Midjourney, DALL-E, Stable Diffusion</a></p>
     </div>
   `,
 }

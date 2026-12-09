@@ -216,8 +216,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/react-native">React Native vs Flutter: что выбрать →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/prodvizhenie-mobilnogo-prilozheniya">← Продвижение мобильного приложения</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/react-native/">React Native vs Flutter: что выбрать →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/prodvizhenie-mobilnogo-prilozheniya/">← Продвижение мобильного приложения</a></p>
 </div>
 `,
 }

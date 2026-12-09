@@ -231,7 +231,7 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/chto-takoe-agile-i-scrum">Что такое Agile и Scrum: гибкие методологии управления проектами →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/upravlenie-proektami">← Управление проектами: методологии, инструменты и процессы</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/chto-takoe-agile-i-scrum/">Что такое Agile и Scrum: гибкие методологии управления проектами →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/upravlenie-proektami/">← Управление проектами: методологии, инструменты и процессы</a></p>
   </div>`,
 }

@@ -34,7 +34,7 @@ useSeoMeta({
   ogDescription:
     'Сообщество предпринимателей и экспертов для роста личного бренда. Продвижение в Telegram, Сетке и TenChat.',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/networking',
+  ogUrl: 'https://artemselifanov.ru/networking/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/networking.webp',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Нескучный Нетворкинг — личный бренд и контент-маркетинг для экспертов',
@@ -148,9 +148,9 @@ const mobileMenuItems = [
   { label: 'Ценность', href: '#value' },
   { label: 'Услуги', href: '#services' },
   { label: 'FAQ', href: '#faq' },
-  { label: 'Блог', href: '/blog' },
-  { label: 'Бизнес Сетка', href: '/business' },
-  { label: 'Правила', href: '/networking-rules' },
+  { label: 'Блог', href: '/blog/' },
+  { label: 'Бизнес Сетка', href: '/business/' },
+  { label: 'Правила', href: '/networking-rules/' },
 ]
 
 // Данные для секции услуг
@@ -168,7 +168,7 @@ const services = [
       'Ответы на вопросы',
       'Запись встречи',
     ],
-    link: '/consultation',
+    link: '/consultation/',
   },
   {
     number: '02',
@@ -473,17 +473,17 @@ function toggleFaq(index) {
                 >FAQ</a
               >
               <a
-                href="/blog"
+                href="/blog/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Блог</a
               >
               <a
-                href="/business"
+                href="/business/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Бизнес Сетка</a
               >
               <a
-                href="/networking-rules"
+                href="/networking-rules/"
                 class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
                 >Правила</a
               >
@@ -1152,7 +1152,7 @@ function toggleFaq(index) {
                 сложному. Никакой воды, только практика и реальный опыт.
               </p>
               <NuxtLink
-                href="/knowledge"
+                href="/knowledge/"
                 class="inline-flex items-center gap-3 px-8 py-4 bg-[#EA6D3A] hover:bg-[#EA6D3A]/90 text-white font-bold rounded-xl transition-all text-lg"
               >
                 <span>ПОГРУЗИТЬСЯ В БАЗУ ЗНАНИЙ</span>
@@ -1248,7 +1248,7 @@ function toggleFaq(index) {
                   <ExternalLink class="ml-2 h-4 w-4" />
                 </a>
                 <NuxtLink
-                  to="/blog"
+                  to="/blog/"
                   class="inline-flex items-center justify-center font-medium px-5 py-3 bg-white text-black hover:shadow-[8px_8px_0px_0px_rgba(255,255,255,1)] hover:translate-x-[-4px] hover:translate-y-[-4px] transition-all duration-200 uppercase tracking-wider text-sm"
                 >
                   Читать блог

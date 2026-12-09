@@ -9,7 +9,7 @@
         <!-- Центральная зона: меню -->
         <div class="hidden md:flex items-center gap-6 flex-1 justify-center">
           <a href="/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Главная</a>
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Блог</a>
           <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="text-sm text-gray-600 hover:text-gray-900 transition-colors">Связаться</a>
         </div>
         
@@ -173,7 +173,7 @@ useSeoMeta({
   ogTitle: 'Согласие на обработку ПД и Cookie политика',
   ogDescription: 'Политика использования cookies и обработка персональных данных',
   ogType: 'article',
-  ogUrl: 'https://artemselifanov.ru/cookie',
+  ogUrl: 'https://artemselifanov.ru/cookie/',
   twitterCard: 'summary',
   twitterTitle: 'Согласие на обработку ПД и Cookie политика',
   twitterDescription: 'Политика использования cookies и обработка персональных данных'

@@ -131,6 +131,6 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/tilda-dlya-biznesa">Tilda для бизнеса: создать сайт без программиста →</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/tilda-dlya-biznesa/">Tilda для бизнеса: создать сайт без программиста →</a></p>
   </div>`,
 }

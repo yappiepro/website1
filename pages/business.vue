@@ -38,7 +38,7 @@ useSeoMeta({
   ogDescription:
     'Закрытый клуб предпринимателей и экспертов. Мастермайнд-группы, бизнес-разборы, нетворкинг.',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/business',
+  ogUrl: 'https://artemselifanov.ru/business/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/business.webp',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей',
@@ -63,9 +63,9 @@ const mobileMenuItems = [
   { href: '#membership', label: 'Участие' },
   { href: '#events', label: 'События' },
   { href: '#ventures', label: 'Проекты' },
-  { href: '/blog', label: 'Блог' },
-  { href: '/networking', label: 'Нескучный нетворкинг' },
-  { href: '/yappie', label: 'Веб-разработка' },
+  { href: '/blog/', label: 'Блог' },
+  { href: '/networking/', label: 'Нескучный нетворкинг' },
+  { href: '/yappie/', label: 'Веб-разработка' },
 ]
 
 // Прогресс-бар скролла
@@ -301,17 +301,17 @@ function toggleFaq(index) {
               >Проекты</a
             >
             <a
-              href="/blog"
+              href="/blog/"
               class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
               >Блог</a
             >
             <a
-              href="/networking"
+              href="/networking/"
               class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all"
               >Нескучный нетворкинг</a
             >
             <a
-              href="/yappie"
+              href="/yappie/"
               class="px-4 py-2 text-sm text-violet-600 hover:text-violet-700 rounded-lg transition-all"
               >Веб-разработка</a
             >

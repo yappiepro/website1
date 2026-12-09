@@ -200,8 +200,8 @@ export default {
 </a>
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
-<p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/kak-zapustit-reklamu-samostoyatelno">Как запустить рекламу без агентства: самостоятельный запуск кампании →</a></p>
+<p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/kak-zapustit-reklamu-samostoyatelno/">Как запустить рекламу без агентства: самостоятельный запуск кампании →</a></p>
 
-<p><strong>Назад:</strong> <a href="https://artemselifanov.ru/blog/chto-takoe-kontekstnaya-reklama">← Что такое контекстная реклама и как она работает</a></p>
+<p><strong>Назад:</strong> <a href="https://artemselifanov.ru/blog/chto-takoe-kontekstnaya-reklama/">← Что такое контекстная реклама и как она работает</a></p>
 `,
 }

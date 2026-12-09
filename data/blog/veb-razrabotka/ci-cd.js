@@ -322,8 +322,8 @@ deploy:
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/fullstack-razrabotka">Fullstack-разработка: кто такой fullstack-разработчик →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/hosting-vybrat">← Как выбрать хостинг для сайта: VPS, shared, облако</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/fullstack-razrabotka/">Fullstack-разработка: кто такой fullstack-разработчик →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/hosting-vybrat/">← Как выбрать хостинг для сайта: VPS, shared, облако</a></p>
 </div>
 `,
 }

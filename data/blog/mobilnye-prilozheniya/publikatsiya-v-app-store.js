@@ -216,8 +216,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/monetizatsiya-mobilnogo-prilozheniya">Монетизация мобильного приложения: модели и стратегии →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/pwa-prilozhenie">← PWA: что такое прогрессивное веб-приложение</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/monetizatsiya-mobilnogo-prilozheniya/">Монетизация мобильного приложения: модели и стратегии →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/pwa-prilozhenie/">← PWA: что такое прогрессивное веб-приложение</a></p>
 </div>
 `,
 }

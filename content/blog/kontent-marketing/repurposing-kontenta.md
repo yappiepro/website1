@@ -7,7 +7,7 @@ h1: Репёрпозинг контента: как один материал п
 keywords: репёрпозинг контента, переупаковка контента, контент-маркетинг, один контент разные форматы, как создавать контент, контент стратегия, переиспользование контента, контент для разных платформ
 author: Артём Селифанов
 date: 2026-04-25
-canonical: https://artemselifanov.ru/blog/repurposing-kontenta
+canonical: https://artemselifanov.ru/blog/repurposing-kontenta/
 ---
 
 # Репёрпозинг контента: как один материал превратить в 10 форматов
@@ -375,12 +375,12 @@ Reels — вертикальное видео до 60 секунд. YouTube — 
 
 ## Следующий шаг
 
-- [Как вести корпоративный блог](https://artemselifanov.ru/blog/kak-vesti-blog) — как выстроить систему производства материнского контента
-- [Видеомаркетинг: YouTube и Reels](https://artemselifanov.ru/blog/videomarketing) — как создавать видеоформаты в рамках репёрпозинга
-- [Инфографика: как создать и где использовать](https://artemselifanov.ru/blog/infografika) — как быстро делать визуальные форматы из готового контента
-- [Копирайтинг для бизнеса](https://artemselifanov.ru/blog/kopyrayting) — как адаптировать текст под разные форматы
-- [Контент-маркетинг для B2B](https://artemselifanov.ru/blog/kontent-dlya-b2b) — как встроить репёрпозинг в B2B-стратегию
-- [Нескучный Нетворкинг](https://artemselifanov.ru/networking) — сообщество экспертов, где разбирают контент-стратегии на практике
+- [Как вести корпоративный блог](https://artemselifanov.ru/blog/kak-vesti-blog/) — как выстроить систему производства материнского контента
+- [Видеомаркетинг: YouTube и Reels](https://artemselifanov.ru/blog/videomarketing/) — как создавать видеоформаты в рамках репёрпозинга
+- [Инфографика: как создать и где использовать](https://artemselifanov.ru/blog/infografika/) — как быстро делать визуальные форматы из готового контента
+- [Копирайтинг для бизнеса](https://artemselifanov.ru/blog/kopyrayting/) — как адаптировать текст под разные форматы
+- [Контент-маркетинг для B2B](https://artemselifanov.ru/blog/kontent-dlya-b2b/) — как встроить репёрпозинг в B2B-стратегию
+- [Нескучный Нетворкинг](https://artemselifanov.ru/networking/) — сообщество экспертов, где разбирают контент-стратегии на практике
 
 ---
 

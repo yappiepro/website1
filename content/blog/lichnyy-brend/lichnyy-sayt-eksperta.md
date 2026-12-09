@@ -7,7 +7,7 @@ h1: Личный сайт эксперта: зачем нужен и как со
 keywords: личный сайт эксперта, создание сайта для эксперта, сайт личного бренда, разработка сайта для бизнеса, создание сайта с нуля, сайт под ключ, лендинг эксперта, сайт для привлечения клиентов
 date: 2026-05-02
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/lichnyy-sayt-eksperta
+canonical: https://artemselifanov.ru/blog/lichnyy-sayt-eksperta/
 og_image: /images/blog/lichnyy-brend/lichnyy-sayt-eksperta-og.svg
 ---
 
@@ -306,4 +306,4 @@ SEO — один из самых дешёвых каналов привлече�
 
 8. **Исследование Яндекса: как пользователи выбирают специалистов онлайн, 2024** — данные о роли сайта при принятии решения о покупке. [yandex.ru/company/researches](https://yandex.ru/company/researches)
 
-9. Артём Селифанов. **YAPPIE — разработка сайтов, веб-приложений и чат-ботов с AI для бизнеса.** [artemselifanov.ru/yappie](https://artemselifanov.ru/yappie)
+9. Артём Селифанов. **YAPPIE — разработка сайтов, веб-приложений и чат-ботов с AI для бизнеса.** [artemselifanov.ru/yappie/](https://artemselifanov.ru/yappie/)

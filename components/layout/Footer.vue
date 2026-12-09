@@ -32,27 +32,27 @@
                 </NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/networking" class="transition-colors" :class="linkColor">
+                <NuxtLink to="/networking/" class="transition-colors" :class="linkColor">
                   Нескучный Нетворкинг
                 </NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/business" class="transition-colors" :class="linkColor">
+                <NuxtLink to="/business/" class="transition-colors" :class="linkColor">
                   Бизнес Сетка
                 </NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/yappie" class="transition-colors" :class="linkColor">
+                <NuxtLink to="/yappie/" class="transition-colors" :class="linkColor">
                   Веб-разработка
                 </NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/study" class="transition-colors" :class="linkColor">
+                <NuxtLink to="/study/" class="transition-colors" :class="linkColor">
                   Фокус — Обучение
                 </NuxtLink>
               </li>
               <li>
-                <NuxtLink to="/blog" class="transition-colors" :class="linkColor">
+                <NuxtLink to="/blog/" class="transition-colors" :class="linkColor">
                   Блог
                 </NuxtLink>
               </li>
@@ -174,8 +174,8 @@ const props = defineProps({
   communities: {
     type: Array,
     default: () => [
-      { href: '/networking', label: 'Нескучный Нетворкинг' },
-      { href: '/business', label: 'Бизнес Сетка' }
+      { href: '/networking/', label: 'Нескучный Нетворкинг' },
+      { href: '/business/', label: 'Бизнес Сетка' }
     ]
   },
   // Заголовок секции сообществ
@@ -224,9 +224,9 @@ const props = defineProps({
   legalDocs: {
     type: Array,
     default: () => [
-      { href: '/privacy', label: 'Политика конфиденциальности' },
-      { href: '/offer', label: 'Договор оферты' },
-      { href: '/cookie', label: 'Cookie политика' }
+      { href: '/privacy/', label: 'Политика конфиденциальности' },
+      { href: '/offer/', label: 'Договор оферты' },
+      { href: '/cookie/', label: 'Cookie политика' }
     ]
   },
   // Цвет фона (Tailwind класс)

@@ -15,6 +15,7 @@
 import LoadingBar from '~/components/layout/LoadingBar.vue'
 import CookieBanner from '~/components/layout/CookieBanner.vue'
 import GoogleAnalytics from '~/components/GoogleAnalytics.vue'
+import { jsonLd, organizationSchema, personSchema, siteUrl } from '~/utils/seo'
 
 const config = useRuntimeConfig()
 
@@ -36,6 +37,27 @@ useHead({
     { rel: 'icon', type: 'image/png', sizes: '16x16', href: '/favicons/favicon-16x16.png' },
     { rel: 'icon', type: 'image/png', sizes: '32x32', href: '/favicons/favicon-32x32.png' },
     { rel: 'apple-touch-icon', sizes: '180x180', href: '/favicons/apple-touch-icon.png' },
+  ],
+  script: [
+    {
+      key: 'site-identity-schema',
+      type: 'application/ld+json',
+      children: jsonLd({
+        '@context': 'https://schema.org',
+        '@graph': [
+          personSchema,
+          organizationSchema,
+          {
+            '@type': 'WebSite',
+            '@id': `${siteUrl}/#website`,
+            url: `${siteUrl}/`,
+            name: 'Артём Селифанов',
+            publisher: { '@id': `${siteUrl}/#organization` },
+            inLanguage: 'ru-RU',
+          },
+        ],
+      }),
+    },
   ],
 })
 </script>

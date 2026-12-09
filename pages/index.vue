@@ -548,7 +548,7 @@
             </div>
 
             <div class="flex justify-center gap-6 md:gap-8 animate-on-scroll delay-400">
-              <NuxtLink to="/networking" class="group flex flex-col items-center relative">
+              <NuxtLink to="/networking/" class="group flex flex-col items-center relative">
                 <!-- Карточка с цифрами справа сверху -->
                 <div class="absolute -top-2 -right-2 md:-top-3 md:-right-3 z-10">
                   <div
@@ -580,7 +580,7 @@
                   <div class="text-xs text-gray-500">Полезные связи</div>
                 </div>
               </NuxtLink>
-              <NuxtLink to="/business" class="group flex flex-col items-center relative">
+              <NuxtLink to="/business/" class="group flex flex-col items-center relative">
                 <!-- Карточка с цифрами справа сверху -->
                 <div class="absolute -top-2 -right-2 md:-top-3 md:-right-3 z-10">
                   <div
@@ -696,7 +696,7 @@
               </ul>
 
               <NuxtLink
-                to="/consultation"
+                to="/consultation/"
                 class="group inline-flex items-center justify-center gap-2 w-full px-6 py-4 text-sm font-semibold text-gray-900 bg-gray-100 hover:bg-gray-200 rounded-2xl transition-all mb-3"
               >
                 Подробнее
@@ -738,7 +738,7 @@
               </ul>
 
               <NuxtLink
-                to="/mentorship"
+                to="/mentorship/"
                 class="group inline-flex items-center justify-center gap-2 w-full px-6 py-4 text-sm font-semibold text-white bg-gray-800 hover:bg-gray-900 rounded-2xl transition-all mb-3"
               >
                 Подробнее
@@ -757,7 +757,7 @@
             <p class="text-sm text-gray-500">
               Также предлагаю услуги по разработке:
               <NuxtLink
-                to="/yappie"
+                to="/yappie/"
                 class="text-blue-600 hover:text-blue-700 font-medium underline decoration-blue-600/30 hover:decoration-blue-700 underline-offset-4 transition-all"
                 >веб- и мобильная разработка</NuxtLink
               >
@@ -831,7 +831,7 @@
           <!-- Секция: Веб-разработка, Блог и База знаний -->
           <div class="grid md:grid-cols-3 gap-6 max-w-6xl mx-auto mb-12">
             <NuxtLink
-              to="/yappie"
+              to="/yappie/"
               class="card-animate group p-8 bg-white border-2 border-gray-200 rounded-[2rem] hover:border-blue-300 hover:shadow-xl transition-all hover:-translate-y-2"
             >
               <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
@@ -851,7 +851,7 @@
             </NuxtLink>
 
             <NuxtLink
-              to="/blog"
+              to="/blog/"
               class="card-animate delay-200 group p-8 bg-white border-2 border-gray-200 rounded-[2rem] hover:border-blue-300 hover:shadow-xl transition-all hover:-translate-y-2"
             >
               <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
@@ -871,7 +871,7 @@
             </NuxtLink>
 
             <NuxtLink
-              to="/knowledge"
+              to="/knowledge/"
               class="card-animate delay-300 group p-8 bg-white border-2 border-gray-200 rounded-[2rem] hover:border-orange-300 hover:shadow-xl transition-all hover:-translate-y-2"
             >
               <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
@@ -1553,11 +1553,11 @@ const copyToClipboard = () => {
 
 // Меню для хедера (без пункта "Создать свой блог")
 const headerMenuItems = [
-  { href: '/networking', label: 'Нескучный Нетворкинг' },
-  { href: '/business', label: 'Бизнес Сетка' },
-  { href: '/yappie', label: 'Веб-разработка' },
-  { href: '/blog', label: 'Блог' },
-  { href: '/study', label: 'Создать свой блог' },
+  { href: '/networking/', label: 'Нескучный Нетворкинг' },
+  { href: '/business/', label: 'Бизнес Сетка' },
+  { href: '/yappie/', label: 'Веб-разработка' },
+  { href: '/blog/', label: 'Блог' },
+  { href: '/study/', label: 'Создать свой блог' },
 ]
 
 // Меню для мобильного меню (якорные ссылки на разделы страницы)
@@ -1675,28 +1675,28 @@ const workResults = [
 /* eslint-disable unused-imports/no-unused-vars, @typescript-eslint/no-unused-vars */
 const ecosystemItems = [
   {
-    to: '/networking',
+    to: '/networking/',
     icon: 'users',
     title: 'Нескучный Нетворкинг',
     description: 'Полезные связи и окружение для роста',
     cta: 'Узнать подробнее',
   },
   {
-    to: '/networking',
+    to: '/networking/',
     icon: 'briefcase',
     title: 'Бизнес Сетка',
     description: 'Закрытый клуб предпринимателей для обмена опытом',
     cta: 'Узнать подробнее',
   },
   {
-    to: '/yappie',
+    to: '/yappie/',
     icon: 'code',
     title: 'Веб-разработка',
     description: 'Сайты, которые продают, а не просто висят',
     cta: 'Посмотреть услуги',
   },
   {
-    to: '/study',
+    to: '/study/',
     icon: 'bolt',
     title: 'Автоматизация',
     description: 'Внедрение CRM и скриптов для лидов',

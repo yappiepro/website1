@@ -174,8 +174,8 @@ export default {
   <li><a href="https://moz.com/beginners-guide-to-seo" target="_blank" rel="noopener">Moz — The Beginner's Guide to SEO</a></li>
 </ul>
 
-<p><strong>Читать далее:</strong> <a href="/blog/prodvizhenie-sayta-v-yandex">Продвижение сайта в Яндексе: пошаговое руководство →</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/prodvizhenie-sayta-v-yandex/">Продвижение сайта в Яндексе: пошаговое руководство →</a></p>
 
-<p><strong>Назад:</strong> <a href="/blog/chto-takoe-seo">← Что такое SEO и как работает поисковая оптимизация</a></p>
+<p><strong>Назад:</strong> <a href="/blog/chto-takoe-seo/">← Что такое SEO и как работает поисковая оптимизация</a></p>
   `,
 }

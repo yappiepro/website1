@@ -168,7 +168,7 @@ export default {
   <h2 id="istochniki">Источники</h2>
 
   <ul>
-    <li><a href="https://vk.com/business" target="_blank" rel="noopener noreferrer">ВКонтакте для бизнеса</a></li>
+    <li><a href="https://vk.com/business/" target="_blank" rel="noopener noreferrer">ВКонтакте для бизнеса</a></li>
     <li><a href="https://tgstat.ru" target="_blank" rel="noopener noreferrer">TGStat — аналитика Telegram</a></li>
     <li><a href="https://www.hubspot.com/social-media-marketing" target="_blank" rel="noopener noreferrer">HubSpot — Social Media Marketing Guide</a></li>
   </ul>
@@ -192,6 +192,6 @@ export default {
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
 <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/prodvizhenie-v-vk">Продвижение во ВКонтакте: как вести страницу бизнеса и привлекать клиентов →</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/prodvizhenie-v-vk/">Продвижение во ВКонтакте: как вести страницу бизнеса и привлекать клиентов →</a></p>
   </div>`,
 }

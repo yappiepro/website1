@@ -7,7 +7,7 @@ h1: Как выстроить доверие аудитории до перво�
 keywords: доверие аудитории, как выстроить доверие, доверие к эксперту, контент для доверия, личный бренд и доверие, как продавать через контент, экспертный контент, доверие перед продажей, прогрев аудитории
 date: 2026-04-25
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/doveriye-auditorii
+canonical: https://artemselifanov.ru/blog/doveriye-auditorii/
 og_image: /images/blog/lichnyy-brend/doveriye-auditorii-og.svg
 ---
 
@@ -341,10 +341,10 @@ og_image: /images/blog/lichnyy-brend/doveriye-auditorii-og.svg
 
 7. **Content Marketing Institute: Trust and Content Report 2025** — исследование о роли контента в формировании доверия к брендам и экспертам. [contentmarketinginstitute.com](https://contentmarketinginstitute.com)
 
-8. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta)
+8. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta/](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/)
 
-9. Артём Селифанов. **Личный бренд в соцсетях: с чего начать.** [artemselifanov.ru/blog/lichnyy-brend-v-socsetyah](https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah)
+9. Артём Селифанов. **Личный бренд в соцсетях: с чего начать.** [artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/](https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/)
 
-10. Артём Селифанов. **Как обоснованно повышать цены на свои услуги.** [artemselifanov.ru/blog/tsena-eksperta](https://artemselifanov.ru/blog/tsena-eksperta)
+10. Артём Селифанов. **Как обоснованно повышать цены на свои услуги.** [artemselifanov.ru/blog/tsena-eksperta/](https://artemselifanov.ru/blog/tsena-eksperta/)
 
-11. Артём Селифанов. **Нескучный Нетворкинг — сообщество для личного бренда.** [artemselifanov.ru/networking](https://artemselifanov.ru/networking)
+11. Артём Селифанов. **Нескучный Нетворкинг — сообщество для личного бренда.** [artemselifanov.ru/networking/](https://artemselifanov.ru/networking/)

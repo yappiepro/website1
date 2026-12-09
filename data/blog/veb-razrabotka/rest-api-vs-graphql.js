@@ -285,8 +285,8 @@ GET /api/users?ids=2,3,5,7</code></pre>
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/veb-server">Что такое веб-сервер и как он работает →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/chto-takoe-react">← React: что такое и для каких проектов подходит</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/veb-server/">Что такое веб-сервер и как он работает →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/chto-takoe-react/">← React: что такое и для каких проектов подходит</a></p>
 </div>
 `,
 }

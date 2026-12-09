@@ -197,8 +197,8 @@ export default {
 </a>
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
-<p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/veb-analitika">Веб-аналитика: Яндекс.Метрика и Google Analytics →</a></p>
+<p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/veb-analitika/">Веб-аналитика: Яндекс.Метрика и Google Analytics →</a></p>
 
-<p><strong>Назад:</strong> <a href="https://artemselifanov.ru/blog/klyuchevye-metriki-biznesa">← Ключевые метрики бизнеса: что считать и как отслеживать</a></p>
+<p><strong>Назад:</strong> <a href="https://artemselifanov.ru/blog/klyuchevye-metriki-biznesa/">← Ключевые метрики бизнеса: что считать и как отслеживать</a></p>
 `,
 }

@@ -173,7 +173,7 @@ export default {
     <li>Джини Диетрих. <strong>Spin Sucks: Communication and Reputation Management in the Digital Age</strong> - о репутации и контент-маркетинге для экспертов.</li>
     <li><strong>Исследование «Личный бренд эксперта в России», 2024–2025</strong> - опросы предпринимателей о роли личного бренда в привлечении клиентов. Данные: vc.ru, HeadHunter Research.</li>
     <li><strong>Content Marketing Institute: 2025 B2B Content Marketing Report</strong> - <a href="https://contentmarketinginstitute.com" target="_blank" rel="noopener noreferrer">contentmarketinginstitute.com</a></li>
-    <li>Артём Селифанов. <strong>Нескучный Нетворкинг</strong> - авторский подход к развитию личного бренда через контент и сообщество. <a href="https://artemselifanov.ru/networking" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a></li>
+    <li>Артём Селифанов. <strong>Нескучный Нетворкинг</strong> - авторский подход к развитию личного бренда через контент и сообщество. <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking/</a></li>
     </ol>
   `
 }

@@ -196,8 +196,8 @@ export default {
 </ul>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/docker-i-devops">Docker и DevOps: базовое руководство →</a></p>
-<p><strong>Назад:</strong> <a href="/blog/chto-takoe-react">← React: что такое и для каких проектов подходит</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/docker-i-devops/">Docker и DevOps: базовое руководство →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/chto-takoe-react/">← React: что такое и для каких проектов подходит</a></p>
 </div>
 `,
 }

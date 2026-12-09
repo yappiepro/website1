@@ -7,7 +7,7 @@ h1: Личный бренд в B2B: особенности и инструмен
 keywords: личный бренд в B2B, B2B личный бренд, продвижение в B2B, экспертный бренд для бизнеса, B2B маркетинг личного бренда, как продавать в B2B, доверие в B2B, контент для B2B, TenChat для бизнеса
 date: 2026-04-25
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/lichnyy-brend-v-b2b
+canonical: https://artemselifanov.ru/blog/lichnyy-brend-v-b2b/
 og_image: /images/blog/lichnyy-brend/lichnyy-brend-v-b2b-og.svg
 ---
 
@@ -333,7 +333,7 @@ SEO-стратегия для B2B личного бренда:
 
 ## Источники
 
-1. **LinkedIn: B2B Thought Leadership Impact Report 2025** — исследование о влиянии экспертного контента на решения корпоративных покупателей. [linkedin.com/business](https://linkedin.com/business)
+1. **LinkedIn: B2B Thought Leadership Impact Report 2025** — исследование о влиянии экспертного контента на решения корпоративных покупателей. [linkedin.com/business/](https://linkedin.com/business/)
 
 2. **Edelman-LinkedIn: B2B Thought Leadership Study 2024** — данные о том, как лидерство мнений влияет на доверие и выбор поставщика в B2B. [edelman.com](https://edelman.com)
 
@@ -347,10 +347,10 @@ SEO-стратегия для B2B личного бренда:
 
 7. **McKinsey: The B2B Digital Inflection Point, 2024** — о роли цифровых каналов и контента в B2B-продажах. [mckinsey.com](https://mckinsey.com)
 
-8. Артём Селифанов. **Как выстроить доверие аудитории до первой продажи.** [artemselifanov.ru/blog/doveriye-auditorii](https://artemselifanov.ru/blog/doveriye-auditorii)
+8. Артём Селифанов. **Как выстроить доверие аудитории до первой продажи.** [artemselifanov.ru/blog/doveriye-auditorii/](https://artemselifanov.ru/blog/doveriye-auditorii/)
 
-9. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta)
+9. Артём Селифанов. **Позиционирование эксперта: как найти нишу.** [artemselifanov.ru/blog/pozitsionirovanie-eksperta/](https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/)
 
-10. Артём Селифанов. **Как обоснованно повышать цены на свои услуги.** [artemselifanov.ru/blog/tsena-eksperta](https://artemselifanov.ru/blog/tsena-eksperta)
+10. Артём Селифанов. **Как обоснованно повышать цены на свои услуги.** [artemselifanov.ru/blog/tsena-eksperta/](https://artemselifanov.ru/blog/tsena-eksperta/)
 
-11. Артём Селифанов. **Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.** [artemselifanov.ru/business](https://artemselifanov.ru/business)
+11. Артём Селифанов. **Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.** [artemselifanov.ru/business/](https://artemselifanov.ru/business/)

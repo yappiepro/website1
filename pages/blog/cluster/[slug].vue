@@ -5,16 +5,16 @@
       <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
         <div class="h-14 md:h-16 flex items-center">
           <!-- Левая зона: Логотип -->
-          <NuxtLink to="/blog" class="group text-sm font-semibold tracking-tight text-gray-900 transition-all duration-300 shrink-0">
+          <NuxtLink to="/blog/" class="group text-sm font-semibold tracking-tight text-gray-900 transition-all duration-300 shrink-0">
             Блог
           </NuxtLink>
 
           <!-- Центральная зона: Десктопное меню -->
           <nav class="hidden md:flex items-center gap-1 flex-1 justify-center transition-all duration-300">
             <NuxtLink to="/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Главная</NuxtLink>
-            <NuxtLink to="/networking" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</NuxtLink>
-            <NuxtLink to="/business" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</NuxtLink>
-            <NuxtLink to="/yappie" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</NuxtLink>
+            <NuxtLink to="/networking/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</NuxtLink>
+            <NuxtLink to="/business/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</NuxtLink>
+            <NuxtLink to="/yappie/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</NuxtLink>
           </nav>
 
           <!-- Правая зона: CTA кнопка -->
@@ -59,35 +59,35 @@
           </div>
           
           <!-- Фильтры блога -->
-          <NuxtLink to="/blog#razrabotka-saytov" @click="isMenuOpen = false"
+          <NuxtLink to="/blog/#razrabotka-saytov" @click="isMenuOpen = false"
              class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20">
             <div class="relative flex items-center justify-between">
               <span class="text-base font-medium text-white">Разработка сайтов</span>
               <Icon name="fa-solid:arrow-right" class="w-4 h-4 text-white/30" />
             </div>
           </NuxtLink>
-          <NuxtLink to="/blog#sozdanie-saytov" @click="isMenuOpen = false"
+          <NuxtLink to="/blog/#sozdanie-saytov" @click="isMenuOpen = false"
              class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20">
             <div class="relative flex items-center justify-between">
               <span class="text-base font-medium text-white">Создание сайтов</span>
               <Icon name="fa-solid:arrow-right" class="w-4 h-4 text-white/30" />
             </div>
           </NuxtLink>
-          <NuxtLink to="/blog#mobilnye-prilozheniya" @click="isMenuOpen = false"
+          <NuxtLink to="/blog/#mobilnye-prilozheniya" @click="isMenuOpen = false"
              class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20">
             <div class="relative flex items-center justify-between">
               <span class="text-base font-medium text-white">Мобильные приложения</span>
               <Icon name="fa-solid:arrow-right" class="w-4 h-4 text-white/30" />
             </div>
           </NuxtLink>
-          <NuxtLink to="/blog#veb-razrabotka" @click="isMenuOpen = false"
+          <NuxtLink to="/blog/#veb-razrabotka" @click="isMenuOpen = false"
              class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20">
             <div class="relative flex items-center justify-between">
               <span class="text-base font-medium text-white">Веб-разработка</span>
               <Icon name="fa-solid:arrow-right" class="w-4 h-4 text-white/30" />
             </div>
           </NuxtLink>
-          <NuxtLink to="/blog#iskusstvennyy-intellekt" @click="isMenuOpen = false"
+          <NuxtLink to="/blog/#iskusstvennyy-intellekt" @click="isMenuOpen = false"
              class="group relative overflow-hidden p-4 bg-white/5 hover:bg-white/10 rounded-2xl transition-all backdrop-blur-sm border border-white/10 hover:border-white/20">
             <div class="relative flex items-center justify-between">
               <span class="text-base font-medium text-white">Искусственный интеллект</span>
@@ -106,7 +106,7 @@
           <Breadcrumbs
             :items="[
               { label: 'Главная', href: '/' },
-              { label: 'Блог', href: '/blog' },
+              { label: 'Блог', href: '/blog/' },
               { label: clusterName }
             ]"
           />
@@ -130,7 +130,7 @@
           <NuxtLink
             v-for="article in clusterArticles"
             :key="article.slug"
-            :href="`/blog/${article.slug}`"
+            :href="`/blog/${article.slug}/`"
             class="group p-6 bg-white rounded-2xl border border-gray-200 transition-all"
             :class="colorClasses.border"
           >
@@ -157,7 +157,7 @@
         <!-- Пустое состояние -->
         <div v-if="clusterArticles.length === 0" class="text-center py-16">
           <p class="text-gray-500 text-lg">В этом кластере пока нет статей</p>
-          <NuxtLink :to="'/blog'" :class="[colorClasses.link, 'inline-flex items-center gap-2 mt-4 font-medium']">
+          <NuxtLink :to="'/blog/'" :class="[colorClasses.link, 'inline-flex items-center gap-2 mt-4 font-medium']">
             ← Вернуться к блогу
           </NuxtLink>
         </div>
@@ -169,6 +169,7 @@
 <script setup>
 import { ref, computed } from 'vue'
 import { getArticlesByCluster, formatDate, clusterNames, clusterColors } from '~/data/blog-meta.js'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 const route = useRoute()
 const clusterSlug = route.params.slug
@@ -291,6 +292,8 @@ function getColorClasses(color) {
 const colorClasses = computed(() => getColorClasses(clusterColor.value))
 
 // SEO
+const canonicalUrl = `${siteUrl}/blog/cluster/${clusterSlug}/`
+
 useSeoMeta({
   title: `${clusterName.value} — Статьи блога | Yappie`,
   description: `Все статьи по теме «${clusterName.value}». Практические руководства, кейсы и советы по ${clusterName.value.toLowerCase()}.`,
@@ -299,15 +302,26 @@ useSeoMeta({
   ogTitle: `${clusterName.value} — Статьи блога | Yappie`,
   ogDescription: `Все статьи по теме «${clusterName.value}». Практические руководства и кейсы.`,
   ogType: 'website',
-  ogUrl: `https://artemselifanov.ru/blog/cluster/${clusterSlug}`,
+  ogUrl: canonicalUrl,
   twitterCard: 'summary_large_image',
   twitterTitle: `${clusterName.value} — Статьи блога | Yappie`,
   twitterDescription: `Все статьи по теме «${clusterName.value}». Практические руководства и кейсы.`
 })
 
-useHead({
-  link: [
-    { rel: 'canonical', href: `https://artemselifanov.ru/blog/cluster/${clusterSlug}/` }
-  ]
-})
+useHead(() => ({
+  link: [{ rel: 'canonical', href: canonicalUrl }],
+  script: [
+    {
+      key: 'cluster-breadcrumbs-schema',
+      type: 'application/ld+json',
+      children: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Блог', href: `${siteUrl}/blog/` },
+          { label: clusterName.value },
+        ])
+      ),
+    },
+  ],
+}))
 </script>

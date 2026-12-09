@@ -134,12 +134,12 @@ export default {
   <li><a href="https://dev.vk.com/api/bots/getting-started" target="_blank" rel="noopener">VK API — официальная документация</a></li>
   <li><a href="https://senler.ru" target="_blank" rel="noopener">Senler — официальный сайт</a></li>
   <li><a href="https://salebot.pro" target="_blank" rel="noopener">Salebot — документация по ВКонтакте</a></li>
-  <li><a href="https://vk.com/business" target="_blank" rel="noopener">VK Business — инструменты для бизнеса</a></li>
+  <li><a href="https://vk.com/business/" target="_blank" rel="noopener">VK Business — инструменты для бизнеса</a></li>
 </ul>
 
 <div class="article-nav">
-  <p><strong>Читать далее:</strong> <a href="/blog/chat-bot-v-max">Чат-бот в MAX: как создать бота в мессенджере VK →</a></p>
-  <p><strong>Назад:</strong> <a href="/blog/chat-bot-v-telegram">← Чат-бот в Telegram: как создать и для чего использовать</a></p>
+  <p><strong>Читать далее:</strong> <a href="/blog/chat-bot-v-max/">Чат-бот в MAX: как создать бота в мессенджере VK →</a></p>
+  <p><strong>Назад:</strong> <a href="/blog/chat-bot-v-telegram/">← Чат-бот в Telegram: как создать и для чего использовать</a></p>
 </div>
   `,
 }

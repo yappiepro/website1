@@ -7,7 +7,7 @@ h1: Личный бренд в соцсетях: с чего начать
 keywords: личный бренд в соцсетях, личный бренд с нуля, продвижение в Telegram, личный бренд эксперта, как создать личный бренд, контент для личного бренда, продвижение в TenChat, блог эксперта
 date: 2026-05-01
 author: Артём Селифанов
-canonical: https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah
+canonical: https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/
 og_image: /images/blog/lichnyy-brend/lichnyy-brend-v-socsetyah-og.svg
 ---
 
@@ -376,6 +376,6 @@ og_image: /images/blog/lichnyy-brend/lichnyy-brend-v-socsetyah-og.svg
 5. Гэри Вайнерчук. **Crushing It! How Great Entrepreneurs Build Their Business and Influence** - о построении личного бренда через социальные сети. Harper Business, 2018.
 6. **Content Marketing Institute: B2C Content Marketing Report 2025.** [contentmarketinginstitute.com](https://contentmarketinginstitute.com)
 7. **Исследование «Личный бренд и продажи», vc.ru, 2024** - опросы предпринимателей о роли соцсетей в привлечении клиентов. [vc.ru](https://vc.ru)
-8. Артём Селифанов. **Нескучный Нетворкинг** - система развития личного бренда для экспертов и предпринимателей. [artemselifanov.ru/networking](https://artemselifanov.ru/networking)
+8. Артём Селифанов. **Нескучный Нетворкинг** - система развития личного бренда для экспертов и предпринимателей. [artemselifanov.ru/networking/](https://artemselifanov.ru/networking/)
 9. **Статистика Telegram: рост аудитории и каналов в России, 2025.** Данные: Telegram, tgstat.ru. [tgstat.ru](https://tgstat.ru)
 

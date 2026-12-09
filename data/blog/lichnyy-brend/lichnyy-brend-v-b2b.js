@@ -148,16 +148,16 @@ export default {
     <p>Разница между тем, кто тратит месяцы на холодные звонки и тендеры, и тем, к кому приходят сами — чаще всего именно в личном бренде.</p>
     <p>Начните с позиционирования. Обновите профиль. Напишите первый кейс. Это первые три шага — и они важнее всего остального.</p>
     <h2>Источники</h2>
-    <ol><li><strong>LinkedIn: B2B Thought Leadership Impact Report 2025</strong> — исследование о влиянии экспертного контента на решения корпоративных покупателей. <a href="https://linkedin.com/business" target="_blank" rel="noopener noreferrer">linkedin.com/business</a></li></ol>
+    <ol><li><strong>LinkedIn: B2B Thought Leadership Impact Report 2025</strong> — исследование о влиянии экспертного контента на решения корпоративных покупателей. <a href="https://linkedin.com/business/" target="_blank" rel="noopener noreferrer">linkedin.com/business/</a></li></ol>
     <ol><li><strong>Edelman-LinkedIn: B2B Thought Leadership Study 2024</strong> — данные о том, как лидерство мнений влияет на доверие и выбор поставщика в B2B. <a href="https://edelman.com" target="_blank" rel="noopener noreferrer">edelman.com</a></li></ol>
     <ol><li><strong>Gartner: The B2B Buying Journey Research 2025</strong> — исследование процесса принятия решений в корпоративных закупках. <a href="https://gartner.com" target="_blank" rel="noopener noreferrer">gartner.com</a></li></ol>
     <ol><li><strong>TenChat — деловая социальная сеть.</strong> <a href="https://tenchat.ru" target="_blank" rel="noopener noreferrer">tenchat.ru</a></li></ol>
     <ol><li>Дэвид Майстер. <strong>Истинный профессионализм</strong> — о построении репутации в профессиональных услугах и B2B-среде. Альпина Бизнес Букс.</li></ol>
     <ol><li>Марк Шеффер. <strong>Marketing Rebellion: The Most Human Company Wins</strong> — о роли личности и доверия в современном B2B-маркетинге.</li></ol>
     <ol><li><strong>McKinsey: The B2B Digital Inflection Point, 2024</strong> — о роли цифровых каналов и контента в B2B-продажах. <a href="https://mckinsey.com" target="_blank" rel="noopener noreferrer">mckinsey.com</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Как выстроить доверие аудитории до первой продажи.</strong> <a href="https://artemselifanov.ru/blog/doveriye-auditorii" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/doveriye-auditorii</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Как обоснованно повышать цены на свои услуги.</strong> <a href="https://artemselifanov.ru/blog/tsena-eksperta" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/tsena-eksperta</a></li></ol>
-    <ol><li>Артём Селифанов. <strong>Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.</strong> <a href="https://artemselifanov.ru/business" target="_blank" rel="noopener noreferrer">artemselifanov.ru/business</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Как выстроить доверие аудитории до первой продажи.</strong> <a href="https://artemselifanov.ru/blog/doveriye-auditorii/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/doveriye-auditorii/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Как обоснованно повышать цены на свои услуги.</strong> <a href="https://artemselifanov.ru/blog/tsena-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/tsena-eksperta/</a></li></ol>
+    <ol><li>Артём Селифанов. <strong>Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.</strong> <a href="https://artemselifanov.ru/business/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/business/</a></li></ol>
   `
 }

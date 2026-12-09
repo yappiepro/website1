@@ -11,16 +11,16 @@
           <a href="/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Главная</a
           >
-          <a href="/networking" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/networking/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Нескучный Нетворкинг</a
           >
-          <a href="/business" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/business/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Бизнес Сетка</a
           >
-          <a href="/yappie" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/yappie/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Веб-разработка</a
           >
-          <a href="/blog" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
+          <a href="/blog/" class="text-sm text-gray-600 hover:text-gray-900 transition-colors"
             >Блог</a
           >
           <a
@@ -863,7 +863,7 @@ useSeoMeta({
   ogDescription:
     '5 сессий 1-на-1 по запуску блога за 45 000 ₽. От позиционирования до первых клиентов.',
   ogType: 'website',
-  ogUrl: 'https://artemselifanov.ru/mentorship',
+  ogUrl: 'https://artemselifanov.ru/mentorship/',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Менторская программа по запуску блога | Артём Селифанов',
   twitterDescription:
@@ -873,9 +873,9 @@ useSeoMeta({
 // Меню
 const mobileMenuItems = [
   { label: 'Главная', href: '/' },
-  { label: 'Нескучный Нетворкинг', href: '/networking' },
-  { label: 'Бизнес Сетка', href: '/business' },
-  { label: 'Веб-разработка', href: '/yappie' },
-  { label: 'Блог', href: '/blog' },
+  { label: 'Нескучный Нетворкинг', href: '/networking/' },
+  { label: 'Бизнес Сетка', href: '/business/' },
+  { label: 'Веб-разработка', href: '/yappie/' },
+  { label: 'Блог', href: '/blog/' },
 ]
 </script>

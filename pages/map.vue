@@ -270,16 +270,16 @@ const selectedRegionDescription = computed(() => {
 
 // Меню
 const headerMenuItems = [
-  { href: '/networking', label: 'Нескучный Нетворкинг' },
-  { href: '/business', label: 'Бизнес Сетка' },
-  { href: '/yappie', label: 'Веб-разработка' },
-  { href: '/blog', label: 'Блог' },
+  { href: '/networking/', label: 'Нескучный Нетворкинг' },
+  { href: '/business/', label: 'Бизнес Сетка' },
+  { href: '/yappie/', label: 'Веб-разработка' },
+  { href: '/blog/', label: 'Блог' },
 ]
 
 const mobileMenuItems = [
   { href: '#', label: 'О карте' },
   { href: '#', label: 'Регионы' },
-  { href: '/blog', label: 'Блог' },
+  { href: '/blog/', label: 'Блог' },
   { href: '/notifications', label: 'Push (тест)' },
 ]
 </script>

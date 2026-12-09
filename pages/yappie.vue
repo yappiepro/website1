@@ -15,7 +15,7 @@
           <!-- Левая зона: Логотип (виден на мобильных только без скролла, на десктопе всегда) -->
           <div :class="['transition-all duration-300', scrolled ? 'hidden' : 'block']">
             <a
-              href="/yappie"
+              href="/yappie/"
               class="text-xl font-semibold text-white flex items-center gap-2 group shrink-0"
               aria-label="YAPPIE"
               title="YAPPIE"
@@ -52,7 +52,7 @@
               >Кейсы</a
             >
             <a
-              href="/blog"
+              href="/blog/"
               class="px-4 py-2 text-sm text-gray-400 hover:text-white hover:bg-white/5 rounded-lg transition-all"
               >Блог</a
             >
@@ -1111,7 +1111,7 @@ useSeoMeta({
   ogDescription:
     'Разрабатываем сайты, Telegram-боты, CRM и веб-приложения с AI. Автоматизация бизнес-процессов под ключ.',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/yappie.webp',
-  ogUrl: 'https://artemselifanov.ru/yappie',
+  ogUrl: 'https://artemselifanov.ru/yappie/',
   ogType: 'website',
   twitterCard: 'summary_large_image',
   twitterTitle: 'Разработка сайтов и AI-решений для бизнеса — YAPPIE | Артём Селифанов',
@@ -1172,9 +1172,9 @@ const mobileMenuItems = [
   { href: '#services', label: 'Услуги' },
   { href: '#why-us', label: 'Почему мы' },
   { href: '#portfolio', label: 'Кейсы' },
-  { href: '/blog', label: 'Блог' },
+  { href: '/blog/', label: 'Блог' },
   { href: '#faq', label: 'FAQ' },
-  { href: '/study', label: 'Study' },
+  { href: '/study/', label: 'Study' },
 ]
 
 // Обработчик скролла для показа кнопки "Наверх"

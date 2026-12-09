@@ -90,7 +90,7 @@
           />
           <label for="consent-policy" class="text-xs text-gray-600 leading-tight">
             Я ознакомился(-лась) и принимаю условия
-            <a href="/privacy" target="_blank" class="text-purple-600 hover:underline"
+            <a href="/privacy/" target="_blank" class="text-purple-600 hover:underline"
               >Политики конфиденциальности</a
             >
           </label>
@@ -229,13 +229,13 @@ onMounted(() => {
     const path = route.path
     const pageNames = {
       '/': 'Главная страница',
-      '/consultation': 'Консультация',
-      '/mentorship': 'Менторство',
-      '/yappie': 'Веб-разработка',
-      '/networking': 'Нетворкинг',
-      '/business': 'Бизнес-сетка',
-      '/study': 'Обучение',
-      '/blog': 'Блог',
+      '/consultation/': 'Консультация',
+      '/mentorship/': 'Менторство',
+      '/yappie/': 'Веб-разработка',
+      '/networking/': 'Нетворкинг',
+      '/business/': 'Бизнес-сетка',
+      '/study/': 'Обучение',
+      '/blog/': 'Блог',
     }
 
     form.value.source = pageNames[path] || `Страница: ${path}`

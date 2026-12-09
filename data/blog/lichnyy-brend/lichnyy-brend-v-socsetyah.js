@@ -260,7 +260,7 @@ export default {
     <li>Гэри Вайнерчук. <strong>Crushing It! How Great Entrepreneurs Build Their Business and Influence</strong> - о построении личного бренда через социальные сети. Harper Business, 2018.</li>
     <li><strong>Content Marketing Institute: B2C Content Marketing Report 2025.</strong> <a href="https://contentmarketinginstitute.com" target="_blank" rel="noopener noreferrer">contentmarketinginstitute.com</a></li>
     <li><strong>Исследование «Личный бренд и продажи», vc.ru, 2024</strong> - опросы предпринимателей о роли соцсетей в привлечении клиентов. <a href="https://vc.ru" target="_blank" rel="noopener noreferrer">vc.ru</a></li>
-    <li>Артём Селифанов. <strong>Нескучный Нетворкинг</strong> - система развития личного бренда для экспертов и предпринимателей. <a href="https://artemselifanov.ru/networking" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a></li>
+    <li>Артём Селифанов. <strong>Нескучный Нетворкинг</strong> - система развития личного бренда для экспертов и предпринимателей. <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking/</a></li>
     <li><strong>Статистика Telegram: рост аудитории и каналов в России, 2025.</strong> Данные: Telegram, tgstat.ru. <a href="https://tgstat.ru" target="_blank" rel="noopener noreferrer">tgstat.ru</a></li>
     </ol>
   `

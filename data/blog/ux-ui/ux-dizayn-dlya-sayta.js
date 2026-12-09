@@ -153,7 +153,7 @@ export default {
   </ul>
 
   <div class="article-nav">
-    <p><strong>Читать далее:</strong> <a href="/blog/prototip-sayta">Прототип сайта: зачем нужен и как создать →</a></p>
-    <p><strong>Назад:</strong> <a href="/blog/chto-takoe-ux-ui">← Что такое UX и UI дизайн: в чём разница и почему это важно</a></p>
+    <p><strong>Читать далее:</strong> <a href="/blog/prototip-sayta/">Прототип сайта: зачем нужен и как создать →</a></p>
+    <p><strong>Назад:</strong> <a href="/blog/chto-takoe-ux-ui/">← Что такое UX и UI дизайн: в чём разница и почему это важно</a></p>
   </div>`,
 }

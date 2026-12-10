@@ -209,14 +209,14 @@ export default defineNuxtConfig({
   app: {
     baseURL: '/',
     head: {
-      title: 'Артём Селифанов — личный бренд, веб-разработка и AI для бизнеса',
+      title: 'Артём Селифанов',
       meta: [
         { charset: 'utf-8' },
         { name: 'viewport', content: 'width=device-width, initial-scale=1, viewport-fit=cover' },
         { name: 'author', content: 'Артём Селифанов' },
         {
           name: 'description',
-          content: 'Статьи и услуги по личному бренду эксперта: позиционирование, контент-маркетинг, разработка сайтов и AI для бизнеса.',
+          content: 'Артём Селифанов — личный бренд, веб-разработка и AI для бизнеса.',
         },
         { name: 'yandex-verification', content: '27bf0858465d6882' },
         {

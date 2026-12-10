@@ -604,9 +604,9 @@ useHead({
       type: 'application/ld+json',
       innerHTML: jsonLd({
         '@context': 'https://schema.org',
-        '@type': 'Blog',
+        '@type': ['Blog', 'CollectionPage'],
         '@id': `${siteUrl}/blog/#blog`,
-        name: 'Блог Артёма Селифанова — личный бренд, веб-разработка и AI',
+        name: 'Блог о разработке сайтов, AI и личном бренде',
         description:
           'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
         url: `${siteUrl}/blog/`,
@@ -628,17 +628,17 @@ useHead({
 })
 
 useSeoMeta({
-  title: 'Блог о личном бренде, веб-разработке и AI для бизнеса | Артём Селифанов',
+  title: 'Блог о разработке сайтов, AI и личном бренде | Артём Селифанов',
   description: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
   keywords: 'блог о разработке, создание сайтов, веб-разработка, мобильные приложения, искусственный интеллект, AI для бизнеса, программирование',
   robots: 'index, follow',
-  ogTitle: 'Блог о личном бренде, веб-разработке и AI для бизнеса',
+  ogTitle: 'Блог о разработке сайтов, AI и личном бренде',
   ogDescription: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса',
   ogType: 'website',
   ogUrl: 'https://artemselifanov.ru/blog/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Блог о личном бренде, веб-разработке и AI для бизнеса',
+  twitterTitle: 'Блог о разработке сайтов, AI и личном бренде',
   twitterDescription: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp'
 })

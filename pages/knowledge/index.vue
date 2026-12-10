@@ -8,17 +8,17 @@ import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 // SEO для страницы
 useSeoMeta({
-  title: 'База знаний Нескучный Нетворкинг — 220+ материалов по личному бренду и контенту',
+  title: 'База знаний Нескучного Нетворкинга — 220+ материалов | Артём Селифанов',
   description: 'Структурированная база знаний из 220+ постов Telegram-канала «Нескучный Нетворкинг» по личному бренду, контенту и нетворкингу.',
   keywords: 'база знаний, личный бренд, контент-стратегия, продвижение в Telegram, блог эксперта, нетворкинг, Артем Селифанов',
   robots: 'index, follow',
-  ogTitle: 'База знаний Нескучный Нетворкинг — 220+ материалов',
+  ogTitle: 'База знаний Нескучного Нетворкинга — 220+ материалов',
   ogDescription: 'Структурированная база знаний для авторов и экспертов. Найди ответ на свой вопрос.',
   ogType: 'website',
   ogUrl: 'https://artemselifanov.ru/knowledge/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'База знаний Нескучный Нетворкинг',
+  twitterTitle: 'База знаний Нескучного Нетворкинга — 220+ материалов',
   twitterDescription: '220+ постов → структурированные маршруты обучения',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp'
 })

@@ -234,7 +234,7 @@ const services = [
       '1 встреча через месяц с подведением итогов',
     ],
     highlighted: true,
-    link: 'https://t.me/m/Mnn-5zbTNmJi',
+    link: 'https://t.me/artemselifanov',
   },
   {
     number: '03',

@@ -198,9 +198,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен лендинг, который конвертирует?</strong></p>
 <p>Пройду все 9 этапов: от анализа до запуска. С прототипом, текстом, дизайном и аналитикой. Без шаблонов — под вашу аудиторию.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить лендинг
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

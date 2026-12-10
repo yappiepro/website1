@@ -246,9 +246,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с доменом и хостингом?</strong></p>
 <p>Помогу выбрать, зарегистрирую, подключу и настрою. Всё под ключ — вы только скажете, какой домен хотите.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить помощь
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

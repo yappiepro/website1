@@ -215,9 +215,7 @@ export default {
 <div class="cta-block">
 <p><strong>Сомневаетесь, нужна ли вам 1С-Битрикс?</strong></p>
 <p>Опишите задачу в Telegram — помогу выбрать CMS под ваш проект, бюджет и планы по масштабированию. Без привязки к конкретной платформе.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию по выбору CMS
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -260,9 +258,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт на 1С-Битрикс или другой платформе?</strong></p>
 <p>Расскажите о проекте — рассчитаю стоимость, подберу оптимальную CMS и подготовлю коммерческое предложение. Работаю с Битрикс, WordPress, no-code — без привязки к одной технологии.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект в Telegram
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 

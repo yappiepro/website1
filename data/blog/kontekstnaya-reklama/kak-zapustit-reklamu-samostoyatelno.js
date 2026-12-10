@@ -197,18 +197,16 @@ ROAS = Выручка от рекламы / Расходы на рекламу
 <div class="cta-block">
 <p><strong>Нужна помощь с запуском рекламы?</strong></p>
 <p>Напишите в Telegram — помогу настроить аналитику, рекламу или продвижение под ваш бизнес.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить помощь в Telegram
-</a>
+<a href="https://t.me/artemselifanov?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%90%D1%80%D1%82%D0%B5%D0%BC%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9A%D0%B0%D0%BA%20%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%83%20%D0%B1%D0%B5%D0%B7%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0%3A%20%D0%BF%D0%BE%D1%88%D0%B0%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BB%D0%B0%D0%BD%C2%BB" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в Telegram</a>
+  <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в MAX</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
 <div class="cta-block">
 <p><strong>Хотите обсудить ваш проект?</strong></p>
 <p>Напишите — разберём вашу ситуацию и наметим план действий.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Написать в Telegram
-</a>
+<a href="https://t.me/artemselifanov?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%90%D1%80%D1%82%D0%B5%D0%BC%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%AB%D0%9A%D0%B0%D0%BA%20%D0%B7%D0%B0%D0%BF%D1%83%D1%81%D1%82%D0%B8%D1%82%D1%8C%20%D1%80%D0%B5%D0%BA%D0%BB%D0%B0%D0%BC%D1%83%20%D0%B1%D0%B5%D0%B7%20%D0%B0%D0%B3%D0%B5%D0%BD%D1%82%D1%81%D1%82%D0%B2%D0%B0%3A%20%D0%BF%D0%BE%D1%88%D0%B0%D0%B3%D0%BE%D0%B2%D1%8B%D0%B9%20%D0%BF%D0%BB%D0%B0%D0%BD%C2%BB" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в Telegram</a>
+  <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в MAX</a>
 <p><small>Бесплатная консультация 15 минут.</small></p>
 </div>
 <p><strong>Читать далее:</strong> <a href="https://artemselifanov.ru/blog/chto-takoe-kontekstnaya-reklama/">Что такое контекстная реклама и как она работает →</a></p>

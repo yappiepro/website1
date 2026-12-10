@@ -221,9 +221,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт на Тильде под ключ?</strong></p>
 <p>Соберу структуру, напишу тексты, сверстаю и запущу. С мобильной версией, SEO, аналитикой и формами заявок.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

@@ -122,9 +122,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт с продуманной структурой?</strong></p>
 <p>Пройду все 9 этапов: от брифа до запуска. С прозрачным ТЗ, прототипом и тестированием перед сдачей.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -254,9 +252,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт от брифа до запуска?</strong></p>
 <p>Пройду все 9 этапов с прозрачным ТЗ, прототипом, тестированием и аналитикой. С фокусом на конверсию, а не просто «чтобы был».</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить оценку проекта бесплатно
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -343,9 +339,7 @@ export default {
 <div class="cta-block">
 <p><strong>Хотите сайт без типичных ошибок?</strong></p>
 <p>Пройду все 9 этапов: от брифа до запуска. С прозрачным процессом, еженедельными отчётами и гарантией на результат.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект в Telegram
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 

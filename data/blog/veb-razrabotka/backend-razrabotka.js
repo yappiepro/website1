@@ -32,10 +32,7 @@ export default {
 
     <div class="cta-block">
       <p>Нужен надёжный бэкенд для вашего проекта?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Обсудить разработку
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Языки программирования для бэкенда</h2>
@@ -171,10 +168,7 @@ export default {
 
     <div class="cta-block">
       <p>Хотите изучить бэкенд-разработку?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Получить консультацию по обучению
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Безопасность бэкенда</h2>

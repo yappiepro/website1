@@ -138,9 +138,7 @@ export default {
 <div class="cta-block">
 <p><strong>Не уверены, каталог или магазин вам нужен?</strong></p>
 <p>Опишите бизнес-модель — помогу выбрать тип сайта и рассчитаю стоимость. Без привязки к конкретной платформе.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию по типу сайта
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -264,9 +262,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт-каталог или интернет-магазин?</strong></p>
 <p>Расскажите о бизнесе — помогу выбрать тип сайта, платформу и рассчитаю стоимость под ваши задачи. Работаю с WordPress, Битрикс, no-code — без привязки к одной технологии.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект в Telegram
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -325,9 +321,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт-каталог или магазин под ваш бизнес?</strong></p>
 <p>Расскажите о бизнес-модели — разработаю структуру, подберу платформу и рассчитаю стоимость. С фокусом на конверсию, UX и SEO.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить бесплатную консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 

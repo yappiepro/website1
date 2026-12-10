@@ -231,9 +231,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт на WordPress под ключ?</strong></p>
 <p>Установлю, настрою, наполню контентом. С SEO, безопасностью, кэшированием и аналитикой — всё под ключ.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить оценку
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

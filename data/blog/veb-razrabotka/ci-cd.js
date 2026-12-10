@@ -278,9 +278,7 @@ deploy:
 <div class="cta-block">
 <p><strong>Нужна настройка CI/CD?</strong></p>
 <p>Настрою GitHub Actions или GitLab CI: тесты, сборка, деплой, мониторинг. С Docker и уведомлениями в Telegram.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить CI/CD
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

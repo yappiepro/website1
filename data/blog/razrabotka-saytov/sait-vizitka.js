@@ -141,9 +141,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт-визитка, который работает?</strong></p>
 <p>Разработаю структуру, дизайн и запущу за 1–2 недели. С мобильной версией, SEO и формой заявок.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -213,9 +211,7 @@ export default {
 <div class="cta-block">
 <p><strong>Хотите сайт-визитку под ваш бизнес?</strong></p>
 <p>Расскажите о себе — разработаю структуру, дизайн и запущу за 1–2 недели. С мобильной версией, SEO и аналитикой.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить оценку бесплатно
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 
@@ -310,9 +306,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна визитка, которая не стыдно показать?</strong></p>
 <p>Разработаю структуру, напишу тексты, сделаю дизайн и запущу. С мобильной версией, SEO и аналитикой — всё под ключ.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Заказать сайт-визитку
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

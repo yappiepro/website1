@@ -160,9 +160,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт быстро?</strong></p>
 <p>Соберу лендинг или визитку за 1–2 дня. С готовым контентом, мобильной версией и заявками. Не шаблон — под ваш бренд.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Заказать быстрый сайт
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

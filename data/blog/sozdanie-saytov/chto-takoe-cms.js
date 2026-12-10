@@ -234,9 +234,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с выбором CMS?</strong></p>
 <p>Опишите проект — помогу выбрать систему, разработаю сайт и настрою. С учётом ваших задач и бюджета.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

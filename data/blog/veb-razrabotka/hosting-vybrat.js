@@ -239,9 +239,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с выбором хостинга?</strong></p>
 <p>Опишите проект — помогу выбрать хостинг, настрою сервер, SSL и деплой. С учётом трафика, технологий и бюджета.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

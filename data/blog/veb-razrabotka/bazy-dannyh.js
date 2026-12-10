@@ -168,9 +168,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с выбором БД?</strong></p>
 <p>Опишите проект — помогу выбрать базу данных, спроектирую схему и разработаю бэкенд. С учётом масштаба и бюджета.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

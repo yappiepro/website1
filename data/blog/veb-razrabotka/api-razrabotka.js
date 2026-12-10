@@ -31,10 +31,7 @@ export default {
 
     <div class="cta-block">
       <p>Нужна разработка API для проекта?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Обсудить разработку
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Виды API</h2>
@@ -216,10 +213,7 @@ GET /api/v1/products?category=electronics&amp;min_price=1000&amp;max_price=50000
 
     <div class="cta-block">
       <p>Хотите изучить разработку API?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Получить консультацию по обучению
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Авторизация и аутентификация API</h2>
@@ -389,10 +383,7 @@ async def test_get_nonexistent_user():
 
     <div class="cta-block">
       <p>Нужна помощь с проектированием API?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Написать в Telegram
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Итог</h2>

@@ -272,9 +272,7 @@ server {
 <div class="cta-block">
 <p><strong>Нужна настройка сервера?</strong></p>
 <p>Настрою Nginx, HTTPS, прокси, кэширование и балансировку для вашего проекта. С Docker и CI/CD.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

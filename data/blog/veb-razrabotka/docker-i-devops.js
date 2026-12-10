@@ -155,9 +155,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна настройка DevOps?</strong></p>
 <p>Настрою Docker, CI/CD, деплой и мониторинг для вашего проекта. Автоматизирую всё, что можно автоматизировать.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить DevOps
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

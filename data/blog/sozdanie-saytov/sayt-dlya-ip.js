@@ -155,9 +155,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт для вашего бизнеса?</strong></p>
 <p>Разработаю структуру, напишу тексты, запущу на Tilda или WordPress. Под ключ — от 15 000 ₽. С мобильной версией, SEO и аналитикой.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Рассчитать стоимость
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

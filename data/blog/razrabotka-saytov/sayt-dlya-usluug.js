@@ -130,9 +130,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт услуг, который продаёт?</strong></p>
 <p>Расскажите о вашем бизнесе — разработаю структуру, контент и дизайн под вашу нишу. Без шаблонов — с фокусом на конверсию.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить структуру сайта бесплатно
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -227,9 +225,7 @@ export default {
 <div class="cta-block">
 <p><strong>Хотите сайт, который видно из поиска?</strong></p>
 <p>Разработаю структуру сайта с учётом SEO с первого дня: семантическое ядро, мета-теги, Schema.org, скорость, мобильная версия. Всё в одном пакете.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить SEO-оптимизированный сайт
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -289,9 +285,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт услуг, который не теряет клиентов?</strong></p>
 <p>Расскажите о вашем бизнесе — разработаю структуру, контент и дизайн. С фокусом на конверсию, SEO и мобильный опыт. Без шаблонов — под вашу нишу.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить бесплатный разбор проекта
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 

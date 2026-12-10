@@ -129,9 +129,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с выбором домена?</strong></p>
 <p>Помогу придумать имя, проверю историю и зарегистрирую на вас. Бесплатная консультация.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Подобрать домен
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Отвечаю в течение 2 часов.</small></p>
 </div>
 

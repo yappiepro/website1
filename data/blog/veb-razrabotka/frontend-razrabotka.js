@@ -85,10 +85,7 @@ export default {
 
     <div class="cta-block">
       <p>Хотите научиться создавать современные веб-интерфейсы?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Получить консультацию по обучению
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Фреймворки и библиотеки</h2>
@@ -243,10 +240,7 @@ function Counter() {
 
     <div class="cta-block">
       <p>Нужен современный фронтенд для вашего проекта?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Обсудить разработку
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Карьера фронтенд-разработчика</h2>

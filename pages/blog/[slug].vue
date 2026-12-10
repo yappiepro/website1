@@ -354,22 +354,52 @@
             class="bg-gradient-to-br from-violet-50 to-blue-50 rounded-2xl border border-violet-200 p-6"
           >
             <div class="text-center">
-              <h3 class="text-lg font-bold text-gray-900 mb-2">
-                Нужна помощь в {{ article?.category?.toLowerCase() || 'проекте' }}?
-              </h3>
-              <p class="text-sm text-gray-600 mb-6 leading-relaxed">
+              <h3 class="text-lg font-bold text-gray-900 mb-2">Нужна помощь {{ ctaTopic }}?</h3>
+              <p v-if="ctaGroup === 'C'" class="text-sm text-gray-600 mb-6 leading-relaxed">
+                Напишите мне в мессенджер — отвечу и подскажу по вашей ситуации
+              </p>
+              <p v-else class="text-sm text-gray-600 mb-6 leading-relaxed">
                 Запишитесь на консультацию — разберём вашу ситуацию и наметим план действий
               </p>
-              <a
-                href="https://t.me/artemselifanov"
-                target="_blank"
-                rel="noopener noreferrer"
+              <NuxtLink
+                v-if="ctaGroup === 'A'"
+                to="/consultation/"
                 class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
               >
-                <Icon name="fa-brands:telegram" class="w-5 h-5" />
                 Записаться на консультацию
-              </a>
-              <p class="text-xs text-gray-500 mt-4">Бесплатная оценка проекта за 15 минут</p>
+              </NuxtLink>
+              <NuxtLink
+                v-else-if="ctaGroup === 'B'"
+                to="/yappie/"
+                class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
+              >
+                Обсудить разработку
+              </NuxtLink>
+              <div v-else class="space-y-3">
+                <a
+                  :href="ctaTelegramHref"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
+                >
+                  <Icon name="fa-brands:telegram" class="w-5 h-5" />
+                  Написать в Telegram
+                </a>
+                <a
+                  href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-gray-900 text-white rounded-xl hover:bg-gray-800 transition-all font-medium shadow-lg shadow-gray-900/20 hover:shadow-xl hover:shadow-gray-900/30 hover:-translate-y-0.5"
+                >
+                  Написать в MAX
+                </a>
+              </div>
+              <p v-if="ctaGroup === 'C'" class="text-xs text-gray-500 mt-4">
+                Отвечу в течение 2 часов
+              </p>
+              <p v-else class="text-xs text-gray-500 mt-4">
+                Бесплатная оценка проекта за 15 минут
+              </p>
             </div>
           </div>
         </div>
@@ -516,6 +546,49 @@ const faqItems = computed(() => {
     return [{ question: article.schema_question, answer: article.schema_answer }]
   }
   return []
+})
+
+// CTA в сайдбаре по группе кластера статьи:
+// A — контент-маркетинг → /consultation; B — разработка сайтов → /yappie;
+// C — остальные темы → прямые кнопки Telegram + MAX.
+const B_CLUSTERS = new Set(['veb-razrabotka', 'sozdanie-saytov', 'razrabotka-saytov', 'ux-ui', 'nocode'])
+const ctaGroup = computed(() => {
+  if (article?.cluster === 'kontent-marketing') return 'A'
+  if (article?.cluster && B_CLUSTERS.has(article.cluster)) return 'B'
+  return 'C'
+})
+
+// Склонение темы в предложном падеже для заголовка «Нужна помощь в …?»
+const CTA_TOPICS = {
+  'kontent-marketing': 'в контент-маркетинге',
+  'veb-razrabotka': 'в веб-разработке',
+  'sozdanie-saytov': 'в создании сайтов',
+  'razrabotka-saytov': 'в разработке сайтов',
+  'ux-ui': 'в UX/UI',
+  nocode: 'в no-code разработке',
+  'lichnyy-brend': 'в личном бренде',
+  networking: 'в нетворкинге',
+  'iskusstvennyy-intellekt': 'в искусственном интеллекте',
+  'chat-boty': 'в чат-ботах',
+  'kontekstnaya-reklama': 'в контекстной рекламе',
+  'mobilnye-prilozheniya': 'в мобильных приложениях',
+  analitika: 'в аналитике',
+  seo: 'в SEO-продвижении',
+  smm: 'в SMM',
+  'telegram-marketing': 'в Telegram-маркетинге',
+  'email-marketing': 'в email-маркетинге',
+  'upravlenie-proektami': 'в управлении проектами',
+  'monetizatsiya-ekspertnosti': 'в монетизации экспертности',
+}
+const ctaTopic = computed(() => {
+  if (article?.cluster && CTA_TOPICS[article.cluster]) return CTA_TOPICS[article.cluster]
+  return article?.category ? `в ${article.category.toLowerCase()}` : 'в вашем проекте'
+})
+
+const ctaTelegramHref = computed(() => {
+  const title = article?.h1 || article?.title || ''
+  const text = encodeURIComponent(`Привет, Артем! Пишу с сайта со статьи «${title}»`)
+  return `https://t.me/artemselifanov?text=${text}`
 })
 
 // Связанные статьи

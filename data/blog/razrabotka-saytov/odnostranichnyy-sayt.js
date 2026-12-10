@@ -84,9 +84,7 @@ export default {
 <div class="cta-block">
 <p><strong>Не можете определиться с типом сайта?</strong></p>
 <p>Напишите — помогу выбрать оптимальную структуру под ваши задачи, бюджет и стратегию продвижения.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Бесплатно. Ответим в течение 2 часов.</small></p>
 </div>
 
@@ -248,9 +246,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт или лендинг для вашего бизнеса?</strong></p>
 <p>Разработаю структуру, дизайн и запущу — под ключ. От одностраничника за 15 000 ₽ до многостраничного сайта с SEO.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект в Telegram
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

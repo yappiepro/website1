@@ -78,10 +78,7 @@ export default {
     <div class="cta-block">
       <p>Не знаете, сколько будет стоить ваш проект?</p>
       <p>Опишите задачу — рассчитаю стоимость и сроки бесплатно. Пришлю детальное КП с разбивкой по этапам уже сегодня.</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Написать в Telegram и получить КП
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
       <p><em>Ответим в течение 2 часов. Консультация бесплатна.</em></p>
     </div>
 
@@ -239,10 +236,7 @@ export default {
     <div class="cta-block">
       <p>Готовы обсудить ваш проект?</p>
       <p>Расскажите о задаче — подготовлю персональное коммерческое предложение с детальной сметой, сроками и планом работ. Бесплатно и ни к чему не обязывает.</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Получить КП в Telegram
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
       <p><em>Работаю с бизнесом любого масштаба — от лендинга до сложных платформ.</em></p>
     </div>
 

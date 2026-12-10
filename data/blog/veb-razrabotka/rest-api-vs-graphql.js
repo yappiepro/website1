@@ -246,9 +246,7 @@ GET /api/users?ids=2,3,5,7</code></pre>
 <div class="cta-block">
 <p><strong>Нужна помощь с выбором API?</strong></p>
 <p>Опишите проект — помогу выбрать архитектуру API, разработаю бэкенд и фронтенд. С учётом масштаба и планов.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

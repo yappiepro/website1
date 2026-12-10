@@ -119,9 +119,7 @@ export default {
 <div class="cta-block">
 <p><strong>Не уверены, что выбрать?</strong></p>
 <p>Опишите задачу — помогу решить: конструктор, CMS или кастом. Без привязки к конкретной платформе и без навязывания дорогих решений.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить бесплатный разбор
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 
@@ -183,9 +181,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужен сайт под ваши задачи и бюджет?</strong></p>
 <p>Подберу оптимальный вариант: от конструктора за 15 000 ₽ до кастомной разработки. Без навязывания дорогого — только то, что нужно вашему бизнесу.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить проект в Telegram
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 
@@ -267,9 +263,7 @@ export default {
 <div class="cta-block">
 <p><strong>Хотите сайт без переплат и ошибок?</strong></p>
 <p>Расскажите о бизнесе — подберу оптимальный вариант: конструктор, CMS или кастом. С прозрачной стоимостью и сроками.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить оценку проекта
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

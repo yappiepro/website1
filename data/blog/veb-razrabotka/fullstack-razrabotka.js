@@ -30,10 +30,7 @@ export default {
 
     <div class="cta-block">
       <p>Нужен fullstack-разработчик для проекта?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Обсудить разработку
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Типичный технологический стек fullstack-разработчика</h2>
@@ -138,10 +135,7 @@ export default {
 
     <div class="cta-block">
       <p>Хотите стать fullstack-разработчиком?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Получить консультацию по обучению
-        <span>→</span>
-      </a>
+      <a href="/yappie/" class="cta-button">Обсудить разработку</a>
     </div>
 
     <h2>Плюсы и минусы fullstack-специализации</h2>

@@ -108,9 +108,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с выбором варианта?</strong></p>
 <p>Опишите задачу в Telegram — помогу выбрать оптимальный способ создания сайта под ваш бюджет и рассчитаю точную стоимость.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Рассчитать стоимость сайта
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -261,9 +259,7 @@ export default {
 <div class="cta-block">
 <p><strong>Готовы обсудить ваш проект?</strong></p>
 <p>Расскажите о задаче — подготовлю персональное коммерческое предложение с детальной сметой, сроками и планом работ. Это бесплатно и ни к чему не обязывает.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Написать в Telegram и получить КП
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 

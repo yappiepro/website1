@@ -28,10 +28,8 @@ export default {
 
     <div class="cta-block">
       <p>Нужна помощь с внедрением ИИ-инструментов?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Получить консультацию
-        <span>→</span>
-      </a>
+      <a href="https://t.me/artemselifanov?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%90%D1%80%D1%82%D0%B5%D0%BC%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%ABClaude%20AI%20%D0%B4%D0%BB%D1%8F%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0%3A%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B8%20%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%C2%BB" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в Telegram</a>
+  <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в MAX</a>
     </div>
 
     <h2>Модели Claude в 2026 году</h2>
@@ -139,10 +137,8 @@ export default {
 
     <div class="cta-block">
       <p>Хотите автоматизировать рутину с помощью ИИ?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Узнать возможности
-        <span>→</span>
-      </a>
+      <a href="https://t.me/artemselifanov?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%90%D1%80%D1%82%D0%B5%D0%BC%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%ABClaude%20AI%20%D0%B4%D0%BB%D1%8F%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0%3A%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B8%20%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%C2%BB" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в Telegram</a>
+  <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в MAX</a>
     </div>
 
     <h2>Claude Cowork: цифровой сотрудник</h2>
@@ -235,10 +231,8 @@ export default {
 
     <div class="cta-block">
       <p>Нужна помощь с настройкой ИИ-инструментов?</p>
-      <a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-        Написать в Telegram
-        <span>→</span>
-      </a>
+      <a href="https://t.me/artemselifanov?text=%D0%9F%D1%80%D0%B8%D0%B2%D0%B5%D1%82%2C%20%D0%90%D1%80%D1%82%D0%B5%D0%BC%21%20%D0%9F%D0%B8%D1%88%D1%83%20%D1%81%20%D1%81%D0%B0%D0%B9%D1%82%D0%B0%20%D1%81%D0%BE%20%D1%81%D1%82%D0%B0%D1%82%D1%8C%D0%B8%20%C2%ABClaude%20AI%20%D0%B4%D0%BB%D1%8F%20%D0%B1%D0%B8%D0%B7%D0%BD%D0%B5%D1%81%D0%B0%3A%20%D0%B2%D0%BE%D0%B7%D0%BC%D0%BE%D0%B6%D0%BD%D0%BE%D1%81%D1%82%D0%B8%20%D0%B8%20%D1%81%D1%86%D0%B5%D0%BD%D0%B0%D1%80%D0%B8%D0%B8%20%D0%BF%D1%80%D0%B8%D0%BC%D0%B5%D0%BD%D0%B5%D0%BD%D0%B8%D1%8F%C2%BB" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в Telegram</a>
+  <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" class="cta-button">Написать в MAX</a>
     </div>
 
     <h2>Итог</h2>

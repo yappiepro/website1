@@ -190,9 +190,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с безопасностью сайта?</strong></p>
 <p>Проведу аудит безопасности, закрою уязвимости, настрою бэкапы и мониторинг. Если сайт уже взломан — восстановлю и защищу.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Заказать аудит безопасности
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

@@ -163,9 +163,7 @@ export default {
 <div class="cta-block">
 <p><strong>Не знаете, какой тип исполнителя выбрать?</strong></p>
 <p>Опишите задачу в Telegram — помогу определить оптимальный формат и рассчитаю стоимость вашего проекта.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Получить бесплатную консультацию
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 
@@ -312,9 +310,7 @@ export default {
 <div class="cta-block">
 <p><strong>Готовы обсудить ваш проект?</strong></p>
 <p>Расскажите о задаче — подготовлю персональное коммерческое предложение с детальной сметой, сроками и планом работ. Это бесплатно и ни к чему не обязывает.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Написать в Telegram и получить КП
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
 

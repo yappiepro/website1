@@ -185,9 +185,7 @@ export default {
 <div class="cta-block">
 <p><strong>Нужна помощь с переносом сайта?</strong></p>
 <p>Перенесу на новый хостинг или платформу без потери данных, позиций в поиске и заявок. С бэкапом, тестированием и планом отката.</p>
-<a href="https://t.me/artemselifanov" target="_blank" class="cta-button">
-  Обсудить перенос
-</a>
+<a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Консультация бесплатна. Отвечаю в течение 2 часов.</small></p>
 </div>
 

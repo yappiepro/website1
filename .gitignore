@@ -58,3 +58,6 @@ main Selifanov/
 # Playwright MCP artifacts
 .playwright-mcp/
 deployed-site.md
+
+# SEO tracking (local only, not committed)
+/SEO/

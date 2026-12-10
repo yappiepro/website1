@@ -1,11 +1,11 @@
 export default {
   slug: 'rest-api-vs-graphql',
-  title: 'REST API vs GraphQL: в чём разница и что выбрать для проекта в 2026',
+  title: 'REST API или GraphQL в 2027: в чём разница и что выбрать для проекта',
   description:
-    'REST API и GraphQL: подробное сравнение подходов к созданию API, плюсы и минусы каждого, когда что выбирать. Примеры запросов и архитектура.',
+    'Подробное сравнение REST API и GraphQL в 2027 году: архитектура, скорость работы, плюсы и минусы подходов. Когда выбрать классический REST, а когда GraphQL.',
   h1: 'REST API vs GraphQL: в чём разница и что выбрать',
   keywords:
-    'rest api vs graphql, разница rest graphql, выбрать api, rest api, graphql, архитектура api, rest или graphql, сравнение api 2026',
+    'rest api vs graphql, разница rest graphql, выбрать api, rest api, graphql, архитектура api, rest или graphql, сравнение api 2027',
   date: '2026-04-13',
   category: 'Веб-разработка',
   cluster: 'veb-razrabotka',

@@ -2,7 +2,7 @@ export default {
   slug: 'api-razrabotka',
   title: 'Разработка API: что такое API, как создать и задокументировать',
   description:
-    'Полное руководство по разработке API: REST, GraphQL, gRPC, WebSocket. Проектирование, авторизация, документация и безопасность в 2026 году.',
+    'Полное руководство по разработке API: REST, GraphQL, gRPC, WebSocket. Проектирование, авторизация, документация и безопасность в 2027 году.',
   category: 'Веб-разработка',
   cluster: 'veb-razrabotka',
   date: '2026-02-27',

@@ -2,7 +2,7 @@ export default {
   slug: 'ii-v-it',
   title: 'Искусственный интеллект в IT: как ИИ меняет разработку программного обеспечения',
   description:
-    'Обзор ИИ-инструментов для разработчиков: GitHub Copilot, Cursor, Claude Code. Как искусственный интеллект меняет IT-индустрию в 2026 году.',
+    'Обзор ИИ-инструментов для разработчиков: GitHub Copilot, Cursor, Claude Code. Как искусственный интеллект меняет IT-индустрию в 2027 году.',
   category: 'Искусственный интеллект',
   cluster: 'iskusstvennyy-intellekt',
   date: '2026-02-27',

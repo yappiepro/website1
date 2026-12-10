@@ -1,8 +1,8 @@
 export default {
   slug: 'ii-dlya-koda-copilot-cursor',
-  title: 'ИИ для написания кода — GitHub Copilot, Cursor и другие инструменты 2026',
+  title: 'Лучшие ИИ для написания кода в 2027: Copilot, Cursor, Claude Code',
   description:
-    'Обзор лучших ИИ-инструментов для программирования в 2026 году. Сравниваем GitHub Copilot, Cursor, Claude Code, Windsurf и другие. Как выбрать, сколько стоит, реальный опыт использования.',
+    'Сравнение ИИ-ассистентов программиста в 2027 году: GitHub Copilot, Cursor, Claude Code и Windsurf. Тарифы, возможности в сложных проектах и опыт внедрения.',
   category: 'Искусственный интеллект',
   cluster: 'iskusstvennyy-intellekt',
   date: '2026-04-23',

@@ -1,9 +1,9 @@
 export default {
   slug: 'neyroseti-dlya-generatsii-izobrazheniy',
   title:
-    'Нейросети для генерации изображений: Midjourney, DALL-E, Stable Diffusion — обзор и сравнение 2026',
+    'Нейросети для генерации изображений: Midjourney, DALL-E, Stable Diffusion — обзор и сравнение 2027',
   description:
-    'Полный обзор нейросетей для генерации изображений: Midjourney, DALL-E 3, Stable Diffusion, Flux. Сравнение качества, цен и применения в бизнесе и творчестве в 2026 году.',
+    'Полный обзор нейросетей для генерации изображений: Midjourney, DALL-E 3, Stable Diffusion, Flux. Сравнение качества, цен и применения в бизнесе и творчестве в 2027 году.',
   category: 'Искусственный интеллект',
   cluster: 'iskusstvennyy-intellekt',
   date: '2026-03-14',

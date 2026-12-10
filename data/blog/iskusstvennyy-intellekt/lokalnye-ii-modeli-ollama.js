@@ -1,8 +1,8 @@
 export default {
   slug: 'lokalnye-ii-modeli-ollama',
-  title: 'Локальные ИИ-модели: как запустить Ollama на своём компьютере',
+  title: 'Локальные нейросети через Ollama в 2027: запуск DeepSeek и Llama',
   description:
-    'Полное руководство по Ollama — инструменту для запуска локальных ИИ-моделей. Установка, настройка, лучшие модели, интеграция с Open WebUI. Запустите DeepSeek, Llama и Mistral без интернета и без подписок.',
+    'Пошаговая установка Ollama на ПК в 2027 году: как запустить DeepSeek, Qwen и Llama локально без VPN и подписок. Требования к железу и интеграция с Open WebUI.',
   category: 'Искусственный интеллект',
   cluster: 'iskusstvennyy-intellekt',
   date: '2026-04-23',

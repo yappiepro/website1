@@ -2,7 +2,7 @@ export default {
   slug: 'publikatsiya-v-app-store',
   title: 'Как опубликовать приложение в App Store и Google Play: полное руководство',
   description:
-    'Пошаговое руководство по публикации мобильного приложения в App Store и Google Play в 2026 году: требования, процесс, типичные ошибки.',
+    'Пошаговое руководство по публикации мобильного приложения в App Store и Google Play в 2027 году: требования, процесс, типичные ошибки.',
   category: 'Мобильные приложения',
   cluster: 'mobilnye-prilozheniya',
   date: '2026-04-09',

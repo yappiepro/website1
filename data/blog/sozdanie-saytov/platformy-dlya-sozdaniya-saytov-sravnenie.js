@@ -2,7 +2,7 @@ export default {
   slug: 'platformy-dlya-sozdaniya-saytov-sravnenie',
   title: 'Платформы для создания сайтов: сравнение и выбор лучшего решения',
   description:
-    'Обзор популярных платформ для создания сайтов: WordPress, Tilda, Wix, Joomla. Плюсы и минусы, сравнение цен, для каких задач подходят в 2026 году.',
+    'Обзор популярных платформ для создания сайтов: WordPress, Tilda, Wix, Joomla. Плюсы и минусы, сравнение цен, для каких задач подходят в 2027 году.',
   category: 'Создание сайтов',
   cluster: 'sozdanie-saytov',
   date: '2026-03-15',

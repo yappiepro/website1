@@ -2,7 +2,7 @@ export default {
   slug: 'deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt',
   title: 'DeepSeek — что это и чем отличается от ChatGPT',
   description:
-    'DeepSeek — китайская нейросеть, которая в 2025 году шокировала рынок ИИ. Разбираем, чем DeepSeek отличается от ChatGPT, как его использовать бесплатно и почему он стал угрозой для OpenAI.',
+    'DeepSeek — китайская нейросеть, которая в 2027 году шокировала рынок ИИ. Разбираем, чем DeepSeek отличается от ChatGPT, как его использовать бесплатно и почему он стал угрозой для OpenAI.',
   category: 'Искусственный интеллект',
   cluster: 'iskusstvennyy-intellekt',
   date: '2026-04-19',

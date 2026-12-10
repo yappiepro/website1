@@ -563,6 +563,8 @@ import ContactForm from '~/components/ui/ContactForm.vue'
 const isMobileMenuOpen = ref(false)
 
 // SEO
+import { jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   title: 'Консультация по запуску блога | План действий за 60 минут | Артём Селифанов',
   meta: [
@@ -579,6 +581,32 @@ useHead({
     { name: 'robots', content: 'index, follow' },
   ],
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/consultation/' }],
+  script: [
+    {
+      key: 'consultation-service-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        '@id': `${siteUrl}/consultation/#service`,
+        name: 'Консультация по запуску блога — план действий за 60 минут',
+        description:
+          'Консультация по запуску блога: позиционирование, разбор профиля, план действий на 14 дней. 60 минут в формате видеозвонка.',
+        url: `${siteUrl}/consultation/`,
+        serviceType: 'Консультация по маркетингу и личному бренду',
+        provider: { '@id': `${siteUrl}/#person` },
+        areaServed: { '@type': 'Country', name: 'Россия' },
+        inLanguage: 'ru-RU',
+        offers: {
+          '@type': 'Offer',
+          price: '5500',
+          priceCurrency: 'RUB',
+          url: `${siteUrl}/consultation/`,
+          availability: 'https://schema.org/InStock',
+        },
+      }),
+    },
+  ],
 })
 
 useSeoMeta({

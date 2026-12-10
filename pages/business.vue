@@ -47,8 +47,33 @@ useSeoMeta({
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/business.webp',
 })
 
+import { jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/business/' }],
+  script: [
+    {
+      key: 'business-service-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        '@id': `${siteUrl}/business/#service`,
+        name: 'Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей',
+        description:
+          'Закрытый клуб предпринимателей: поддержка сообщества, бизнес-разборы и мастермайнд-группы для роста бизнеса и личного бренда.',
+        url: `${siteUrl}/business/`,
+        serviceType: [
+          'Закрытый клуб предпринимателей',
+          'Мастермайнд',
+          'Бизнес-разборы',
+        ],
+        provider: { '@id': `${siteUrl}/#organization` },
+        areaServed: { '@type': 'Country', name: 'Россия' },
+        inLanguage: 'ru-RU',
+      }),
+    },
+  ],
 })
 
 const isMobileMenuOpen = ref(false)

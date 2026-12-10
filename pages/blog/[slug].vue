@@ -286,16 +286,13 @@
             v-html="processedContent"
           ></div>
 
-          <!-- FAQ (schema_question/schema_answer) -->
-          <div
-            v-if="article?.schema_question && article?.schema_answer"
-            class="mt-12 pt-8 border-t border-gray-200"
-          >
+          <!-- FAQ: пары вопрос-ответ из данных статьи (schema_question/answer или массив faq) -->
+          <div v-if="faqItems.length > 0" class="mt-12 pt-8 border-t border-gray-200">
             <h2 class="text-2xl font-bold text-gray-900 mb-4">Частые вопросы</h2>
-            <h3 class="text-lg font-semibold text-gray-900 mb-2">
-              {{ article.schema_question }}
-            </h3>
-            <p class="text-gray-700 leading-relaxed">{{ article.schema_answer }}</p>
+            <div v-for="(item, idx) in faqItems" :key="idx" class="mb-5 last:mb-0">
+              <h3 class="text-lg font-semibold text-gray-900 mb-2">{{ item.question }}</h3>
+              <p class="text-gray-700 leading-relaxed">{{ item.answer }}</p>
+            </div>
           </div>
 
           <!-- Блок «Читать также» -->
@@ -500,6 +497,27 @@ const generateId = (text) => {
     .trim()
 }
 
+// FAQ: нормализуем источники в единый список пар вопрос-ответ.
+// Поддерживаем массив faq/faqs [{question, answer}|{q, a}] и одиночную пару schema_question/schema_answer.
+const faqItems = computed(() => {
+  if (!article) {
+    return []
+  }
+  const rawFaq = article.faqs || article.faq
+  if (Array.isArray(rawFaq)) {
+    return rawFaq
+      .map((item) => ({
+        question: item.question || item.q || '',
+        answer: item.answer || item.a || '',
+      }))
+      .filter((item) => item.question && item.answer)
+  }
+  if (article.schema_question && article.schema_answer) {
+    return [{ question: article.schema_question, answer: article.schema_answer }]
+  }
+  return []
+})
+
 // Связанные статьи
 const relatedArticles = computed(() => {
   if (!article) {
@@ -562,7 +580,7 @@ useHead(() => ({
     {
       key: 'article-schema',
       type: 'application/ld+json',
-      children: jsonLd({
+      innerHTML: jsonLd({
         '@context': 'https://schema.org',
         '@type': 'Article',
         '@id': `${canonicalUrl}#article`,
@@ -580,7 +598,7 @@ useHead(() => ({
     {
       key: 'article-breadcrumbs-schema',
       type: 'application/ld+json',
-      children: jsonLd(
+      innerHTML: jsonLd(
         breadcrumbSchema([
           { label: 'Главная', href: `${siteUrl}/` },
           { label: 'Блог', href: `${siteUrl}/blog/` },
@@ -591,24 +609,22 @@ useHead(() => ({
         ])
       ),
     },
-    ...(article.schema_question && article.schema_answer
+    ...(faqItems.value.length > 0
       ? [
           {
             key: 'faq-schema',
             type: 'application/ld+json',
-            children: jsonLd({
+            innerHTML: jsonLd({
               '@context': 'https://schema.org',
               '@type': 'FAQPage',
-              mainEntity: [
-                {
-                  '@type': 'Question',
-                  name: article.schema_question,
-                  acceptedAnswer: {
-                    '@type': 'Answer',
-                    text: article.schema_answer,
-                  },
+              mainEntity: faqItems.value.map((item) => ({
+                '@type': 'Question',
+                name: item.question,
+                acceptedAnswer: {
+                  '@type': 'Answer',
+                  text: item.answer,
                 },
-              ],
+              })),
             }),
           },
         ]

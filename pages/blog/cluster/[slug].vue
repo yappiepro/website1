@@ -314,7 +314,7 @@ useHead(() => ({
     {
       key: 'cluster-breadcrumbs-schema',
       type: 'application/ld+json',
-      children: jsonLd(
+      innerHTML: jsonLd(
         breadcrumbSchema([
           { label: 'Главная', href: `${siteUrl}/` },
           { label: 'Блог', href: `${siteUrl}/blog/` },

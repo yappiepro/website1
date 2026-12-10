@@ -1104,10 +1104,30 @@ onUnmounted(() => {
   }
 })
 
+import { jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   link: [
     { rel: 'canonical', href: 'https://artemselifanov.ru/study/' }
-  ]
+  ],
+  script: [
+    {
+      key: 'study-quiz-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Quiz',
+        '@id': `${siteUrl}/study/#quiz`,
+        name: 'Фокус — тест на позиционирование личного бренда',
+        description:
+          'Бесплатный тест на позиционирование личного бренда: сильные стороны, целевая аудитория и персональные рекомендации по развитию.',
+        url: `${siteUrl}/study/`,
+        inLanguage: 'ru-RU',
+        about: { '@type': 'Thing', name: 'Позиционирование личного бренда' },
+        provider: { '@id': `${siteUrl}/#person` },
+      }),
+    },
+  ],
 })
 
 useSeoMeta({

@@ -134,7 +134,7 @@ useHead(() => ({
     {
       key: 'knowledge-post-schema',
       type: 'application/ld+json',
-      children: jsonLd({
+      innerHTML: jsonLd({
         '@context': 'https://schema.org',
         '@type': 'Article',
         '@id': `${canonicalUrl}#article`,
@@ -150,7 +150,7 @@ useHead(() => ({
     {
       key: 'knowledge-post-breadcrumbs-schema',
       type: 'application/ld+json',
-      children: jsonLd(
+      innerHTML: jsonLd(
         breadcrumbSchema([
           { label: 'Главная', href: `${siteUrl}/` },
           { label: 'База знаний', href: `${siteUrl}/knowledge/` },

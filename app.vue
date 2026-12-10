@@ -42,7 +42,7 @@ useHead({
     {
       key: 'site-identity-schema',
       type: 'application/ld+json',
-      children: jsonLd({
+      innerHTML: jsonLd({
         '@context': 'https://schema.org',
         '@graph': [
           personSchema,

@@ -42,8 +42,47 @@ useSeoMeta({
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/networking.webp',
 })
 
+import { jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/networking/' }],
+  script: [
+    {
+      key: 'networking-service-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        '@id': `${siteUrl}/networking/#service`,
+        name: 'Нескучный Нетворкинг — сообщество для экспертов и предпринимателей',
+        description:
+          'Сообщество предпринимателей и экспертов для роста личного бренда: консультации, менторство, мастермайнд-группы, продвижение в Telegram, Сетке и TenChat.',
+        url: `${siteUrl}/networking/`,
+        serviceType: ['Нетворкинг', 'Консультации', 'Менторство', 'Мастермайнд'],
+        provider: { '@id': `${siteUrl}/#organization` },
+        areaServed: { '@type': 'Country', name: 'Россия' },
+        inLanguage: 'ru-RU',
+        hasOfferCatalog: {
+          '@type': 'OfferCatalog',
+          name: 'Форматы участия',
+          itemListElement: [
+            {
+              '@type': 'Offer',
+              itemOffered: { '@type': 'Service', name: 'Консультация по блогу' },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: { '@type': 'Service', name: 'Менторская программа' },
+            },
+            {
+              '@type': 'Offer',
+              itemOffered: { '@type': 'Service', name: 'Мастермайнд группа' },
+            },
+          ],
+        },
+      }),
+    },
+  ],
 })
 
 const isMobileMenuOpen = ref(false)

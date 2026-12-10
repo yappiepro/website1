@@ -1120,8 +1120,34 @@ useSeoMeta({
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/yappie.webp',
 })
 
+import { jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/yappie/' }],
+  script: [
+    {
+      key: 'yappie-service-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Service',
+        '@id': `${siteUrl}/yappie/#service`,
+        name: 'Разработка сайтов и AI-решений для бизнеса — YAPPIE',
+        description:
+          'Разработка сайтов, Telegram-ботов, CRM и веб-приложений с AI. Автоматизация бизнес-процессов под ключ.',
+        url: `${siteUrl}/yappie/`,
+        serviceType: [
+          'Разработка сайтов',
+          'Веб-приложения для бизнеса',
+          'AI-чат-боты',
+          'Автоматизация бизнеса',
+        ],
+        provider: { '@id': `${siteUrl}/#organization` },
+        areaServed: { '@type': 'Country', name: 'Россия' },
+        inLanguage: 'ru-RU',
+      }),
+    },
+  ],
 })
 
 import Accordion from '~/components/ui/accordion/Accordion.vue'

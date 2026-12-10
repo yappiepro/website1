@@ -840,6 +840,8 @@ import ContactForm from '~/components/ui/ContactForm.vue'
 const isMobileMenuOpen = ref(false)
 
 // SEO
+import { jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   title: 'Менторская программа по запуску блога | Артём Селифанов',
   meta: [
@@ -856,6 +858,40 @@ useHead({
     { name: 'robots', content: 'index, follow' },
   ],
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/mentorship/' }],
+  script: [
+    {
+      key: 'mentorship-person-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Person',
+        '@id': `${siteUrl}/mentorship/#mentor`,
+        name: 'Артём Селифанов',
+        url: `${siteUrl}/mentorship/`,
+        jobTitle: 'Ментор по запуску блога и личному бренду',
+        description:
+          'Менторская программа по запуску блога: 5 сессий 1-на-1 от позиционирования до первых клиентов, персональная работа и поддержка в чате.',
+        knowsAbout: [
+          'Запуск блога',
+          'Позиционирование личного бренда',
+          'Контент-маркетинг',
+          'Продвижение в Telegram',
+        ],
+        sameAs: ['https://t.me/artemselifanov'],
+        inLanguage: 'ru-RU',
+        offers: {
+          '@type': 'Offer',
+          price: '45000',
+          priceCurrency: 'RUB',
+          url: `${siteUrl}/mentorship/`,
+          itemOffered: {
+            '@type': 'Service',
+            name: 'Менторская программа по запуску блога',
+          },
+        },
+      }),
+    },
+  ],
 })
 
 useSeoMeta({

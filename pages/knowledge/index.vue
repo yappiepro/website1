@@ -29,7 +29,7 @@ useHead({
     {
       key: 'knowledge-breadcrumbs-schema',
       type: 'application/ld+json',
-      children: jsonLd(
+      innerHTML: jsonLd(
         breadcrumbSchema([
           { label: 'Главная', href: `${siteUrl}/` },
           { label: 'База знаний' },

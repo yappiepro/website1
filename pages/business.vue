@@ -371,6 +371,7 @@ function toggleFaq(index) {
               scrolled ? 'bg-white/90 hover:bg-white' : 'hover:bg-gray-100',
             ]"
             @click="isMenuOpen = !isMenuOpen"
+            :aria-label="isMenuOpen ? 'Закрыть меню' : 'Открыть меню'"
           >
             <Menu v-if="!isMenuOpen" class="w-6 h-6 text-gray-700" />
             <X v-else class="w-6 h-6 text-gray-700" />

@@ -405,6 +405,7 @@
                   href="https://t.me/bussinessetka"
                   target="_blank"
                   rel="noopener noreferrer"
+                  aria-label="Telegram-канал «Бизнес Сетка»"
                   class="relative w-24 h-24 md:w-40 md:h-40 bg-blue-600 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
                 >
                   <svg
@@ -1423,6 +1424,7 @@
     <!-- Кнопка наверх (фиксированная, видна при скролле) - только для десктопа -->
     <button
       v-show="scrolled"
+      aria-label="Наверх"
       class="hidden md:flex p-3 bg-gray-900/90 hover:bg-gray-900 rounded-2xl transition-all shadow-lg backdrop-blur-sm items-center justify-center"
       :style="{ position: 'fixed', bottom: '16px', right: '16px', zIndex: '9999' }"
       @click="scrollToTop"
@@ -1432,6 +1434,7 @@
         viewBox="0 0 384 512"
         class="w-5 h-5 text-white block"
         fill="currentColor"
+        aria-hidden="true"
       >
         <path
           d="M214.6 41.4c-12.5-12.5-32.8-12.5-45.3 0l-160 160c-12.5 12.5-12.5 32.8 0 45.3s32.8 12.5 45.3 0L160 141.2V448c0 17.7 14.3 32 32 32s32-14.3 32-32V141.2L329.4 246.6c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3l-160-160z"

@@ -54,8 +54,8 @@
       <div v-if="isMenuOpen" class="fixed inset-0 z-[100] bg-gradient-to-br from-white via-gray-50 to-gray-100 md:hidden pt-24 px-6 pb-12">
         <div class="flex justify-between items-center mb-10">
           <span class="text-gray-600 text-sm font-medium">Разделы блога</span>
-          <button @click="isMenuOpen = false" class="group p-3 bg-gray-100 hover:bg-gray-200 rounded-2xl transition-all backdrop-blur-sm shadow-lg">
-            <X class="w-6 h-6 text-gray-900" />
+          <button @click="isMenuOpen = false" aria-label="Закрыть меню" class="group p-3 bg-gray-100 hover:bg-gray-200 rounded-2xl transition-all backdrop-blur-sm shadow-lg">
+            <X class="w-6 h-6 text-gray-900" aria-hidden="true" />
           </button>
         </div>
 
@@ -230,9 +230,10 @@
             <button
               v-if="searchQuery"
               @click="searchQuery = ''"
+              aria-label="Очистить поиск"
               class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
             >
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
               </svg>
             </button>

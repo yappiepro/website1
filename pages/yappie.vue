@@ -910,6 +910,7 @@
               activeSlide === index ? 'bg-violet-500 w-6 sm:w-8' : 'bg-white/20 hover:bg-white/40'
             "
             @click="activeSlide = index"
+            :aria-label="`Слайд ${index + 1} из ${automationItems.length}`"
           ></button>
         </div>
       </div>

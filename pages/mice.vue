@@ -17,7 +17,7 @@
           <a href="https://t.me/artemslifanov" target="_blank" class="px-5 py-2.5 rounded-xl bg-blue-600 text-white hover:bg-blue-700 transition-all font-bold">Написать в Telegram</a>
         </nav>
         <div class="md:hidden">
-          <button @click="isMenuOpen = !isMenuOpen" class="p-2 rounded-xl hover:bg-gray-100 transition-all">
+          <button @click="isMenuOpen = !isMenuOpen" :aria-label="isMenuOpen ? 'Закрыть меню' : 'Открыть меню'" class="p-2 rounded-xl hover:bg-gray-100 transition-all">
             <Menu v-if="!isMenuOpen" class="w-6 h-6" />
             <X v-else class="w-6 h-6" />
           </button>
@@ -92,6 +92,7 @@
                 <!-- Dots -->
                 <div class="absolute bottom-3 left-1/2 -translate-x-1/2 flex gap-2 z-10">
                   <button v-for="(slide, index) in slides" :key="index"
+                          :aria-label="`Фото ${index + 1} из ${slides.length}`"
                           class="w-2 h-2 bg-white/50 rounded-full transition-all"
                           :class="{ 'bg-white w-5': index === currentSlide }"
                           @click="currentSlide = index"></button>

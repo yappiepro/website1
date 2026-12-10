@@ -110,6 +110,7 @@
           <!-- Кнопка закрытия -->
           <button
             class="absolute top-4 right-4 text-gray-400 hover:text-gray-600 transition-colors p-2 hover:bg-gray-100 rounded-full"
+            aria-label="Закрыть"
             @click="closePopup"
           >
             <Icon name="lucide:x" class="w-6 h-6" />

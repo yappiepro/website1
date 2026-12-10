@@ -315,7 +315,7 @@
             </div>
             <h2 class="text-3xl sm:text-4xl lg:text-5xl font-black tracking-tight mb-4">
               Telegram — моя посадочная.<br />
-              <span class="text-gray-400">Остальное — источники трафика</span>
+              <span class="text-gray-500">Остальное — источники трафика</span>
             </h2>
             <p class="text-xl text-gray-600 max-w-2xl mx-auto">
               Системный подход к дистрибуции личного бренда
@@ -408,6 +408,7 @@
                   aria-label="Telegram-канал «Бизнес Сетка»"
                   class="relative w-24 h-24 md:w-40 md:h-40 bg-blue-600 rounded-full flex items-center justify-center shadow-lg hover:shadow-xl hover:scale-105 transition-all duration-300"
                 >
+                  <span class="sr-only">Telegram-канал «Бизнес Сетка»</span>
                   <svg
                     class="w-12 h-12 md:w-20 md:h-20 text-white"
                     fill="currentColor"
@@ -1390,7 +1391,7 @@
                   href="https://t.me/artemselifanov"
                   target="_blank"
                   rel="noopener"
-                  class="inline-flex items-center gap-2 px-4 py-2.5 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-sm font-medium transition-all shadow-md hover:shadow-lg"
+                  class="inline-flex items-center gap-2 px-4 py-2.5 bg-blue-600 hover:bg-blue-700 text-white rounded-lg text-sm font-medium transition-all shadow-md hover:shadow-lg"
                 >
                   <Icon name="fa-brands:telegram" class="w-4 h-4" />
                   Telegram

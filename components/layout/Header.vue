@@ -1,7 +1,7 @@
 <template>
   <header :class="[
     'fixed left-4 right-4 z-40 transition-all duration-300 rounded-2xl',
-    scrolled ? 'bg-transparent md:bg-white/60 md:backdrop-blur-xl md:shadow-lg' : 'bg-white/20 backdrop-blur-md shadow-sm',
+    scrolled ? 'bg-transparent md:bg-white/60 md:backdrop-blur-xl md:shadow-lg' : 'bg-white/80 backdrop-blur-md shadow-sm',
     'md:top-0 top-4'
   ]">
     <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
@@ -12,7 +12,7 @@
           scrolled ? 'hidden md:block' : 'block'
         ]">
           <NuxtLink to="/" class="group transition-all duration-300">
-            <span class="text-lg font-black tracking-tighter">Селифанов Артем</span>
+            <span class="text-lg font-black tracking-tighter text-gray-900">Селифанов Артем</span>
           </NuxtLink>
         </div>
 

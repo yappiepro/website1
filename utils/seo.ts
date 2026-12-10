@@ -6,7 +6,7 @@ export const personSchema = {
   name: 'Артём Селифанов',
   url: `${siteUrl}/`,
   jobTitle: 'Контент-стратег и предприниматель',
-  sameAs: ['https://t.me/artemselifanov', 'https://vk.com/karelbusiness'],
+  sameAs: ['https://t.me/artemselifanov', 'https://vk.ru/artselifanov'],
 }
 
 export const organizationSchema = {
@@ -16,7 +16,7 @@ export const organizationSchema = {
   url: `${siteUrl}/`,
   logo: `${siteUrl}/favicons/android-chrome-512x512.png`,
   founder: { '@id': `${siteUrl}/#person` },
-  sameAs: ['https://t.me/artemselifanov', 'https://vk.com/karelbusiness'],
+  sameAs: ['https://t.me/artemselifanov', 'https://vk.ru/artselifanov'],
 }
 
 export function jsonLd(value: Record<string, unknown>) {

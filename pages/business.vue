@@ -545,7 +545,7 @@ function toggleFaq(index) {
                   >Max</a
                 >
                 <a
-                  href="https://vk.com/karelbusiness"
+                  href="https://vk.ru/artselifanov"
                   target="_blank"
                   rel="noopener noreferrer"
                   class="px-3 py-1.5 text-xs font-semibold text-gray-700 bg-gray-100 hover:bg-blue-100 hover:text-blue-700 rounded-full transition-all border border-gray-200"

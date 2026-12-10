@@ -202,12 +202,12 @@ const props = defineProps({
     type: Array,
     default: () => [
       { icon: 'telegram', link: 'https://t.me/artemselifanov' },
-      { icon: 'vk', link: 'https://vk.com/karelbusiness' },
+      { icon: 'vk', link: 'https://vk.ru/artselifanov' },
       { icon: 'youtube', link: 'https://www.youtube.com/@artemselifanov' },
       { icon: 'whatsapp', link: 'https://wa.me/79535487323' },
       { name: 'TenChat', link: 'https://tenchat.ru/artselifanov' },
       { name: 'Сетка', link: 'https://set.ki/ecaPSPa' },
-      { name: 'Max', link: 'https://max.ru/u/f9LHodD0cOKopHkIgQpYisJTEJU83loTzixkc45wVgsAFzhMaxRj5LG6_tY' }
+      { name: 'Max', link: 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk' }
     ]
   },
   // Заголовок секции соцсетей

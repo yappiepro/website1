@@ -1596,13 +1596,13 @@ const mobileMenuItems = [
 const socialNetworks = [
   { name: 'Telegram', icon: 'telegram', link: 'https://t.me/artemselifanov' },
   { name: 'YouTube', icon: 'youtube', link: 'https://www.youtube.com/@artemselifanov' },
-  { name: 'ВК', icon: 'vk', link: 'https://vk.com/karelbusiness' },
+  { name: 'ВК', icon: 'vk', link: 'https://vk.ru/artselifanov' },
   { name: 'Instagram', icon: 'instagram', link: 'https://www.instagram.com/artselifanov/' },
   { name: 'TenChat', icon: 'linkedin', link: 'https://tenchat.ru/artselifanov' },
   { name: 'Сетка', link: 'https://set.ki/ecaPSPa' },
   {
     name: 'Max',
-    link: 'https://max.ru/u/f9LHodD0cOKopHkIgQpYisJTEJU83loTzixkc45wVgsAFzhMaxRj5LG6_tY',
+    link: 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk',
   },
 ]
 

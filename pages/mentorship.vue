@@ -840,7 +840,7 @@ import ContactForm from '~/components/ui/ContactForm.vue'
 const isMobileMenuOpen = ref(false)
 
 // SEO
-import { jsonLd, siteUrl } from '~/utils/seo'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 useHead({
   title: 'Менторская программа по запуску блога | Артём Селифанов',
@@ -859,6 +859,16 @@ useHead({
   ],
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/mentorship/' }],
   script: [
+    {
+      key: 'mentorship-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Менторство' },
+        ])
+      ),
+    },
     {
       key: 'mentorship-person-schema',
       type: 'application/ld+json',

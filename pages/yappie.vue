@@ -1120,11 +1120,21 @@ useSeoMeta({
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/yappie.webp',
 })
 
-import { jsonLd, siteUrl } from '~/utils/seo'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 useHead({
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/yappie/' }],
   script: [
+    {
+      key: 'yappie-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'YAPPIE' },
+        ])
+      ),
+    },
     {
       key: 'yappie-service-schema',
       type: 'application/ld+json',

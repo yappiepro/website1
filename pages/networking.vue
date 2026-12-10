@@ -24,29 +24,39 @@ import Footer from '~/components/layout/Footer.vue'
 
 // SEO для страницы
 useSeoMeta({
-  title: 'Нескучный Нетворкинг — личный бренд и контент-маркетинг для экспертов | Артём Селифанов',
+  title: 'Нескучный Нетворкинг — личный бренд для экспертов | Артём Селифанов',
   description:
-    'Сообщество предпринимателей и экспертов для роста личного бренда. Продвижение в Telegram, Сетке и TenChat. Консультации, менторство, мастермайнд. Артём Селифанов.',
+    'Сообщество предпринимателей и экспертов для роста личного бренда. Продвижение в Telegram, Сетке и TenChat. Консультации, менторство, мастермайнд.',
   keywords:
     'личный бренд, контент-маркетинг, нетворкинг, продвижение в Telegram, продвижение в TenChat, Сетка, блог эксперта, сообщество предпринимателей',
   robots: 'index, follow',
-  ogTitle: 'Нескучный Нетворкинг — личный бренд и контент-маркетинг для экспертов',
+  ogTitle: 'Нескучный Нетворкинг — личный бренд для экспертов',
   ogDescription:
     'Сообщество предпринимателей и экспертов для роста личного бренда. Продвижение в Telegram, Сетке и TenChat.',
   ogType: 'website',
   ogUrl: 'https://artemselifanov.ru/networking/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/networking.webp',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Нескучный Нетворкинг — личный бренд и контент-маркетинг для экспертов',
+  twitterTitle: 'Нескучный Нетворкинг — личный бренд для экспертов',
   twitterDescription: 'Сообщество предпринимателей и экспертов для роста личного бренда',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/networking.webp',
 })
 
-import { jsonLd, siteUrl } from '~/utils/seo'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 useHead({
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/networking/' }],
   script: [
+    {
+      key: 'networking-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Нескучный Нетворкинг' },
+        ])
+      ),
+    },
     {
       key: 'networking-service-schema',
       type: 'application/ld+json',

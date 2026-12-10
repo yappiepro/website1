@@ -563,7 +563,7 @@ import ContactForm from '~/components/ui/ContactForm.vue'
 const isMobileMenuOpen = ref(false)
 
 // SEO
-import { jsonLd, siteUrl } from '~/utils/seo'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 useHead({
   title: 'Консультация по запуску блога | План действий за 60 минут | Артём Селифанов',
@@ -582,6 +582,16 @@ useHead({
   ],
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/consultation/' }],
   script: [
+    {
+      key: 'consultation-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Консультация' },
+        ])
+      ),
+    },
     {
       key: 'consultation-service-schema',
       type: 'application/ld+json',

@@ -75,7 +75,7 @@
 
     <main>
       <!-- Статичный H1 для SEO (видим только поисковым ботам) -->
-      <h1 class="sr-only">Фокус — Тест на позиционирование личного бренда | Узнайте, как правильно выстроить личный бренд</h1>
+      <h1 class="sr-only">Фокус — тест на позиционирование личного бренда</h1>
       
       <section class="hero-stage">
         <div class="typewriter-container">
@@ -1104,13 +1104,23 @@ onUnmounted(() => {
   }
 })
 
-import { jsonLd, siteUrl } from '~/utils/seo'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 useHead({
   link: [
     { rel: 'canonical', href: 'https://artemselifanov.ru/study/' }
   ],
   script: [
+    {
+      key: 'study-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Фокус — тест' },
+        ])
+      ),
+    },
     {
       key: 'study-quiz-schema',
       type: 'application/ld+json',
@@ -1132,7 +1142,7 @@ useHead({
 
 useSeoMeta({
   title: 'Фокус — Тест на позиционирование личного бренда | Артём Селифанов',
-  description: 'Пройдите бесплатный тест на позиционирование личного бренда. Узнайте свои сильные стороны, определите целевую аудиторию и получите персональные рекомендации по развитию.',
+  description: 'Пройдите бесплатный тест на позиционирование личного бренда. Узнайте свои сильные стороны и получите персональные рекомендации.',
   keywords: 'тест позиционирования, личный бренд тест, позиционирование эксперта, аудит личного бренда, бесплатная диагностика',
   robots: 'index, follow',
   ogTitle: 'Фокус — Тест на позиционирование личного бренда',

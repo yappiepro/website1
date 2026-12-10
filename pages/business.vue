@@ -28,30 +28,40 @@ onMounted(async () => {
 
 // SEO для страницы
 useSeoMeta({
-  title: 'Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей | Артём Селифанов',
+  title: 'Бизнес Сетка — клуб и мастермайнд для предпринимателей | Артём Селифанов',
   description:
     'Закрытый клуб предпринимателей и экспертов. Мастермайнд-группы, бизнес-разборы, нетворкинг. 250 участников. Артём Селифанов — Бизнес Сетка.',
   keywords:
     'мастермайнд для предпринимателей, закрытый клуб бизнес, бизнес-разбор, нетворкинг предпринимателей, бизнес сообщество, Артём Селифанов',
   robots: 'index, follow',
-  ogTitle: 'Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей',
+  ogTitle: 'Бизнес Сетка — клуб и мастермайнд для предпринимателей',
   ogDescription:
     'Закрытый клуб предпринимателей и экспертов. Мастермайнд-группы, бизнес-разборы, нетворкинг.',
   ogType: 'website',
   ogUrl: 'https://artemselifanov.ru/business/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/business.webp',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей',
+  twitterTitle: 'Бизнес Сетка — клуб и мастермайнд для предпринимателей',
   twitterDescription:
     'Закрытый клуб предпринимателей и экспертов. Мастермайнд-группы, бизнес-разборы, нетворкинг.',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/business.webp',
 })
 
-import { jsonLd, siteUrl } from '~/utils/seo'
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
 
 useHead({
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/business/' }],
   script: [
+    {
+      key: 'business-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Бизнес Сетка' },
+        ])
+      ),
+    },
     {
       key: 'business-service-schema',
       type: 'application/ld+json',
@@ -59,7 +69,7 @@ useHead({
         '@context': 'https://schema.org',
         '@type': 'Service',
         '@id': `${siteUrl}/business/#service`,
-        name: 'Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей',
+        name: 'Бизнес Сетка — клуб и мастермайнд для предпринимателей',
         description:
           'Закрытый клуб предпринимателей: поддержка сообщества, бизнес-разборы и мастермайнд-группы для роста бизнеса и личного бренда.',
         url: `${siteUrl}/business/`,

@@ -592,25 +592,54 @@ function getClusterButtonActiveClass(cluster) {
   return colorMap[color] || colorMap.violet
 }
 
+import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
+
 useHead({
   link: [
     { rel: 'canonical', href: 'https://artemselifanov.ru/blog/' }
-  ]
+  ],
+  script: [
+    {
+      key: 'blog-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd({
+        '@context': 'https://schema.org',
+        '@type': 'Blog',
+        '@id': `${siteUrl}/blog/#blog`,
+        name: 'Блог Артёма Селифанова — личный бренд, веб-разработка и AI',
+        description:
+          'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
+        url: `${siteUrl}/blog/`,
+        inLanguage: 'ru-RU',
+        publisher: { '@id': `${siteUrl}/#organization` },
+      }),
+    },
+    {
+      key: 'blog-breadcrumbs-schema',
+      type: 'application/ld+json',
+      innerHTML: jsonLd(
+        breadcrumbSchema([
+          { label: 'Главная', href: `${siteUrl}/` },
+          { label: 'Блог' },
+        ])
+      ),
+    },
+  ],
 })
 
 useSeoMeta({
-  title: 'Блог о разработке сайтов, веб-приложений и AI для бизнеса | Артём Селифанов',
-  description: 'Статьи о разработке сайтов, создании веб-приложений, мобильной разработке, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
+  title: 'Блог о личном бренде, веб-разработке и AI для бизнеса | Артём Селифанов',
+  description: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
   keywords: 'блог о разработке, создание сайтов, веб-разработка, мобильные приложения, искусственный интеллект, AI для бизнеса, программирование',
   robots: 'index, follow',
-  ogTitle: 'Блог о разработке сайтов и AI для бизнеса',
-  ogDescription: 'Статьи о разработке сайтов, создании веб-приложений, мобильной разработке и искусственном интеллекте для бизнеса',
+  ogTitle: 'Блог о личном бренде, веб-разработке и AI для бизнеса',
+  ogDescription: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса',
   ogType: 'website',
   ogUrl: 'https://artemselifanov.ru/blog/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Блог о разработке сайтов и AI для бизнеса',
-  twitterDescription: 'Статьи о разработке сайтов, создании веб-приложений, мобильной разработке и искусственном интеллекте для бизнеса',
+  twitterTitle: 'Блог о личном бренде, веб-разработке и AI для бизнеса',
+  twitterDescription: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp'
 })
 </script>

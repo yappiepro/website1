@@ -286,6 +286,18 @@
             v-html="processedContent"
           ></div>
 
+          <!-- FAQ (schema_question/schema_answer) -->
+          <div
+            v-if="article?.schema_question && article?.schema_answer"
+            class="mt-12 pt-8 border-t border-gray-200"
+          >
+            <h2 class="text-2xl font-bold text-gray-900 mb-4">Частые вопросы</h2>
+            <h3 class="text-lg font-semibold text-gray-900 mb-2">
+              {{ article.schema_question }}
+            </h3>
+            <p class="text-gray-700 leading-relaxed">{{ article.schema_answer }}</p>
+          </div>
+
           <!-- Блок «Читать также» -->
           <div v-if="relatedArticles.length > 0" class="mt-12 pt-8 border-t border-gray-200">
             <h2 class="text-2xl font-bold text-gray-900 mb-6">Читать также</h2>
@@ -579,7 +591,29 @@ useHead(() => ({
         ])
       ),
     },
-  ],
+    ...(article.schema_question && article.schema_answer
+      ? [
+          {
+            key: 'faq-schema',
+            type: 'application/ld+json',
+            children: jsonLd({
+              '@context': 'https://schema.org',
+              '@type': 'FAQPage',
+              mainEntity: [
+                {
+                  '@type': 'Question',
+                  name: article.schema_question,
+                  acceptedAnswer: {
+                    '@type': 'Answer',
+                    text: article.schema_answer,
+                  },
+                },
+              ],
+            }),
+          },
+        ]
+      : []),
+  ]
 }))
 </script>
 

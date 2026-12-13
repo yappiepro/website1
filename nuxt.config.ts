@@ -316,8 +316,9 @@ export default defineNuxtConfig({
       // navigateFallback: '/offline',
       globPatterns: ['**/*.{js,css,txt,png,ico,svg,webp,json,woff,woff2}'],
       // Исключаем дубли 404 из precache: /404 и /404.html нормализуются в один URL
-      globIgnores: ['**/404.html', '**/404/index.html', '**/404'],
+      globIgnores: ['**/404.html', '**/404/index.html', '**/404', '**/images/blog/**'],
       maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+      cleanupOutdatedCaches: true,
       runtimeCaching: [
         {
           urlPattern: /^https:\/\/cdn\.iconify\.sh\/.*/i,
@@ -329,10 +330,11 @@ export default defineNuxtConfig({
         },
         {
           urlPattern: /^https:\/\/.*\.(jpg|jpeg|png|gif|webp|avif)$/i,
-          handler: 'StaleWhileRevalidate',
+          handler: 'NetworkFirst',
           options: {
             cacheName: 'images-cache',
-            expiration: { maxEntries: 50, maxAgeSeconds: 604800 },
+            networkTimeoutSeconds: 5,
+            expiration: { maxEntries: 100, maxAgeSeconds: 86400 },
           },
         },
         {

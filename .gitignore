@@ -47,6 +47,7 @@ Thumbs.db
 # Project specific
 .data/
 *.json
+*firebase-adminsdk*.json
 !package.json
 !package-lock.json
 !tsconfig.json

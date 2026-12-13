@@ -355,6 +355,7 @@ export default defineNuxtConfig({
     // offlinePage: '/offline',
     client: {
       installPrompt: true,
+      periodicSyncForUpdates: 60,
     },
   },
 

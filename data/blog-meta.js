@@ -63,7 +63,7 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting-og.svg"
+    "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp"
   },
   {
     "slug": "sait-vizitka",
@@ -117,7 +117,7 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta-og.svg"
+    "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp"
   },
   {
     "slug": "sayt-na-zakaz-ili-shablone",
@@ -198,7 +198,7 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt-og.svg"
+    "image": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp"
   },
   {
     "slug": "flutter-razrabotka",

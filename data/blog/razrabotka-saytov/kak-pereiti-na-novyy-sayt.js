@@ -6,7 +6,7 @@ export default {
   category: 'Разработка сайтов',
   cluster: 'razrabotka-saytov',
   date: '2026-04-09',
-  image: '/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt-og.svg',
+  image: '/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp',
   content: `
 <p>Ваш текущий хостинг тормозит, поддержка не отвечает, а сайт падает раз в неделю. Вы нашли лучший вариант — но как переехать, не потеряв сайт, клиентов и позиции в поиске?</p>
 

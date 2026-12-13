@@ -6,7 +6,7 @@ export default {
   category: 'Разработка сайтов',
   cluster: 'razrabotka-saytov',
   date: '2026-04-09',
-  image: '/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting-og.svg',
+  image: '/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp',
   content: `
 <p>Вы создали сайт. Красивый, быстрый, с отличным контентом. Но не можете открыть его — потому что домен «занят кем-то», а хостинг падает каждые три дня.</p>
 

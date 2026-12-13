@@ -11,6 +11,7 @@ export default {
   date: '2026-12-11',
   author: 'Артём Селифанов',
   image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp',
+  imageAlt: 'Создание сайта своими руками: ноутбук с редактором сайта, этапами работ и иконками запуска проекта',
   faq: [
     {
       question: 'Можно ли сделать сайт бесплатно',

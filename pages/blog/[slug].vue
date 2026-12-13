@@ -279,7 +279,7 @@
             :src="article.image"
             format="webp"
             quality="70"
-            :alt="article.title"
+            :alt="article.imageAlt || article.title"
             class="w-full rounded-2xl mb-8 sm:mb-12"
           />
 
@@ -645,6 +645,7 @@ useSeoMeta({
   twitterTitle: article.title || '',
   twitterDescription: article.description || '',
   twitterImage: imageUrl,
+  twitterImageAlt: article.imageAlt || article.title,
 })
 
 const canonicalUrl = `${siteUrl}/blog/${article.slug}/`

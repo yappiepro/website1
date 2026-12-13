@@ -7,6 +7,7 @@ export default {
   cluster: 'razrabotka-saytov',
   date: '2026-04-09',
   image: '/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp',
+  imageAlt: 'Выбор доменного имени: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки',
   content: `
 <p>Вы создали сайт. Красивый, быстрый, с отличным контентом. Но не можете открыть его — потому что домен «занят кем-то», а хостинг падает каждые три дня.</p>
 

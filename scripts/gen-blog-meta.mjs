@@ -41,7 +41,8 @@ const articlesMeta = fullArticles.map((article) => ({
   category: article.category,
   cluster: article.cluster,
   date: article.date,
-  image: article.image || null
+  image: article.image || null,
+  imageAlt: article.imageAlt || null
 }))
 
 const metaOutput = `// Этот файл сгенерирован скриптом scripts/gen-blog-meta.mjs

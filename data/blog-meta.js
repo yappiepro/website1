@@ -9,7 +9,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-02-20",
-    "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-pod-klyuch-og.svg"
+    "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-pod-klyuch-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "skolko-stoit-razrabotka-sayta",
@@ -18,7 +19,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2025-02-20",
-    "image": "/images/blog/razrabotka-saytov/skolko-stoit-razrabotka-sayta-og.svg"
+    "image": "/images/blog/razrabotka-saytov/skolko-stoit-razrabotka-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-zakazat-razrabotku-sayta",
@@ -27,7 +29,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/razrabotka-saytov/kak-zakazat-razrabotku-sayta-og.svg"
+    "image": "/images/blog/razrabotka-saytov/kak-zakazat-razrabotku-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "razrabotka-sayta-dlya-biznesa",
@@ -36,7 +39,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-dlya-biznesa-og.svg"
+    "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "tehnicheskoe-zadanie-na-razrabotku-sayta",
@@ -45,7 +49,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/razrabotka-saytov/tehnicheskoe-zadanie-na-razrabotku-sayta-og.svg"
+    "image": "/images/blog/razrabotka-saytov/tehnicheskoe-zadanie-na-razrabotku-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "razrabotka-internet-magazina",
@@ -54,7 +59,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/razrabotka-saytov/razrabotka-internet-magazina-og.svg"
+    "image": "/images/blog/razrabotka-saytov/razrabotka-internet-magazina-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-vybrat-domen-i-hosting",
@@ -63,7 +69,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp"
+    "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp",
+    "imageAlt": "Выбор доменного имени: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки"
   },
   {
     "slug": "sait-vizitka",
@@ -72,7 +79,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/sait-vizitka-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sait-vizitka-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "odnostranichnyy-sayt",
@@ -81,7 +89,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/odnostranichnyy-sayt-og.svg"
+    "image": "/images/blog/razrabotka-saytov/odnostranichnyy-sayt-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "razrabotka-sayta-na-bitrikse",
@@ -90,7 +99,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse-og.svg"
+    "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sayt-dlya-usluug",
@@ -99,7 +109,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/sayt-dlya-usluug-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sayt-dlya-usluug-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sayt-katalog",
@@ -108,7 +119,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/sayt-katalog-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sayt-katalog-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "etapy-razrabotki-sayta",
@@ -117,7 +129,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp"
+    "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp",
+    "imageAlt": "Создание сайта в конструкторе: ноутбук с редактором сайта и этапами разработки от брифа до запуска"
   },
   {
     "slug": "sayt-na-zakaz-ili-shablone",
@@ -126,7 +139,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/sayt-na-zakaz-ili-shablone-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sayt-na-zakaz-ili-shablone-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sozdanie-lendinga",
@@ -135,7 +149,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/sozdanie-lendinga-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sozdanie-lendinga-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sozdanie-sayta-na-tilde",
@@ -144,7 +159,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-12-11",
-    "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sozdanie-sayta-wordpress",
@@ -153,7 +169,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-wordpress-og.svg"
+    "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-wordpress-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-nazvat-sayt",
@@ -162,7 +179,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-nazvat-sayt-og.svg"
+    "image": "/images/blog/razrabotka-saytov/kak-nazvat-sayt-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "besplatnyy-sayt",
@@ -171,7 +189,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-12-09",
-    "image": "/images/blog/sozdanie-saytov/besplatnyy-sayt-og.svg"
+    "image": "/images/blog/sozdanie-saytov/besplatnyy-sayt-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sayt-za-1-den",
@@ -180,7 +199,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/sozdanie-saytov/sayt-za-1-den-og.svg"
+    "image": "/images/blog/sozdanie-saytov/sayt-za-1-den-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sayt-dlya-ip",
@@ -189,7 +209,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/sozdanie-saytov/sayt-dlya-ip-og.svg"
+    "image": "/images/blog/sozdanie-saytov/sayt-dlya-ip-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-pereiti-na-novyy-sayt",
@@ -198,7 +219,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp"
+    "image": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp",
+    "imageAlt": "Перенос сайта на новый хостинг: два ноутбука с одинаковым сайтом, серверы и файлы сайта между ними, чек-лист миграции"
   },
   {
     "slug": "flutter-razrabotka",
@@ -207,7 +229,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/flutter-razrabotka-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/flutter-razrabotka-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "react-native",
@@ -216,7 +239,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/react-native-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/react-native-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "mvp-mobilnogo-prilozheniya",
@@ -225,7 +249,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/mvp-mobilnogo-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/mvp-mobilnogo-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "stoimost-razrabotki-prilozheniya",
@@ -234,7 +259,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/stoimost-razrabotki-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/stoimost-razrabotki-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prilozhenie-dlya-malogo-biznesa",
@@ -243,7 +269,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/prilozhenie-dlya-malogo-biznesa-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/prilozhenie-dlya-malogo-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "testirovaniye-mobilnogo-prilozheniya",
@@ -252,7 +279,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/testirovaniye-mobilnogo-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/testirovaniye-mobilnogo-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "pwa-prilozhenie",
@@ -261,7 +289,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/pwa-prilozhenie-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/pwa-prilozhenie-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "publikatsiya-v-app-store",
@@ -270,7 +299,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/publikatsiya-v-app-store-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/publikatsiya-v-app-store-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "monetizatsiya-mobilnogo-prilozheniya",
@@ -279,7 +309,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-04-09",
-    "image": "/images/blog/mobilnye-prilozheniya/monetizatsiya-mobilnogo-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/monetizatsiya-mobilnogo-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-react",
@@ -288,7 +319,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-12-09",
-    "image": "/images/blog/veb-razrabotka/chto-takoe-react-og.svg"
+    "image": "/images/blog/veb-razrabotka/chto-takoe-react-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "bazy-dannyh",
@@ -297,7 +329,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-09",
-    "image": "/images/blog/veb-razrabotka/bazy-dannyh-og.svg"
+    "image": "/images/blog/veb-razrabotka/bazy-dannyh-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "docker-i-devops",
@@ -306,7 +339,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-09",
-    "image": "/images/blog/veb-razrabotka/docker-i-devops-og.svg"
+    "image": "/images/blog/veb-razrabotka/docker-i-devops-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "bezopasnost-sayta",
@@ -315,7 +349,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-09",
-    "image": "/images/blog/veb-razrabotka/bezopasnost-sayta-og.svg"
+    "image": "/images/blog/veb-razrabotka/bezopasnost-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sozdanie-sayta-s-nulya",
@@ -324,7 +359,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-12-08",
-    "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-s-nulya-og.svg"
+    "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-s-nulya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "skolko-stoit-sozdat-sayt",
@@ -333,7 +369,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sayt-og.svg"
+    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sayt-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sozdanie-sayta-dlya-biznesa",
@@ -342,7 +379,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-dlya-biznesa-og.svg"
+    "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "platformy-dlya-sozdaniya-saytov",
@@ -351,7 +389,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-og.svg"
+    "image": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sozdanie-sayta-html-css",
@@ -360,7 +399,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-html-css-og.svg"
+    "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-html-css-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ii-dlya-sozdaniya-sayta",
@@ -369,7 +409,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-02-25",
-    "image": "/images/blog/sozdanie-saytov/ii-dlya-sozdaniya-sayta-og.svg"
+    "image": "/images/blog/sozdanie-saytov/ii-dlya-sozdaniya-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-sozdat-mobilnoe-prilozhenie",
@@ -378,7 +419,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-02-26",
-    "image": "/images/blog/mobilnye-prilozheniya/kak-sozdat-mobilnoe-prilozhenie-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/kak-sozdat-mobilnoe-prilozhenie-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "yazyki-programmirovaniya-mobilnykh-prilozheniy",
@@ -387,7 +429,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-02-26",
-    "image": "/images/blog/mobilnye-prilozheniya/yazyki-programmirovaniya-mobilnykh-prilozheniy-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/yazyki-programmirovaniya-mobilnykh-prilozheniy-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "dizayn-mobilnogo-prilozheniya",
@@ -396,7 +439,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-02-26",
-    "image": "/images/blog/mobilnye-prilozheniya/dizayn-mobilnogo-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/dizayn-mobilnogo-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "razrabotka-mobilnogo-prilozheniya",
@@ -405,7 +449,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-02-27",
-    "image": "/images/blog/mobilnye-prilozheniya/razrabotka-mobilnogo-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/razrabotka-mobilnogo-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "vidy-mobilnykh-prilozheniy",
@@ -414,7 +459,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-02-27",
-    "image": "/images/blog/mobilnye-prilozheniya/vidy-mobilnykh-prilozheniy-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/vidy-mobilnykh-prilozheniy-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prodvizhenie-mobilnogo-prilozheniya",
@@ -423,7 +469,8 @@ export const articles = [
     "category": "Мобильные приложения",
     "cluster": "mobilnye-prilozheniya",
     "date": "2026-02-27",
-    "image": "/images/blog/mobilnye-prilozheniya/prodvizhenie-mobilnogo-prilozheniya-og.svg"
+    "image": "/images/blog/mobilnye-prilozheniya/prodvizhenie-mobilnogo-prilozheniya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "razrabotka-veb-prilozheniy",
@@ -432,7 +479,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-02-26",
-    "image": "/images/blog/veb-razrabotka/razrabotka-veb-prilozheniy-og.svg"
+    "image": "/images/blog/veb-razrabotka/razrabotka-veb-prilozheniy-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "frontend-razrabotka",
@@ -441,7 +489,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-02-27",
-    "image": "/images/blog/veb-razrabotka/frontend-razrabotka-og.svg"
+    "image": "/images/blog/veb-razrabotka/frontend-razrabotka-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "backend-razrabotka",
@@ -450,7 +499,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-02-27",
-    "image": "/images/blog/veb-razrabotka/backend-razrabotka-og.svg"
+    "image": "/images/blog/veb-razrabotka/backend-razrabotka-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "fullstack-razrabotka",
@@ -459,7 +509,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-02-27",
-    "image": "/images/blog/veb-razrabotka/fullstack-razrabotka-og.svg"
+    "image": "/images/blog/veb-razrabotka/fullstack-razrabotka-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "api-razrabotka",
@@ -468,7 +519,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-02-27",
-    "image": "/images/blog/veb-razrabotka/api-razrabotka-og.svg"
+    "image": "/images/blog/veb-razrabotka/api-razrabotka-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "rest-api-vs-graphql",
@@ -477,7 +529,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-13",
-    "image": "/images/blog/veb-razrabotka/rest-api-vs-graphql-og.svg"
+    "image": "/images/blog/veb-razrabotka/rest-api-vs-graphql-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "veb-server",
@@ -486,7 +539,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-13",
-    "image": "/images/blog/veb-razrabotka/veb-server-og.svg"
+    "image": "/images/blog/veb-razrabotka/veb-server-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "hosting-vybrat",
@@ -495,7 +549,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-13",
-    "image": "/images/blog/veb-razrabotka/hosting-vybrat-og.svg"
+    "image": "/images/blog/veb-razrabotka/hosting-vybrat-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ci-cd",
@@ -504,7 +559,8 @@ export const articles = [
     "category": "Веб-разработка",
     "cluster": "veb-razrabotka",
     "date": "2026-04-13",
-    "image": "/images/blog/veb-razrabotka/ci-cd-og.svg"
+    "image": "/images/blog/veb-razrabotka/ci-cd-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ii-v-it",
@@ -513,7 +569,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-02-27",
-    "image": "/images/blog/iskusstvennyy-intellekt/ii-v-it-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/ii-v-it-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ii-dlya-biznesa",
@@ -522,7 +579,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-02-27",
-    "image": "/images/blog/iskusstvennyy-intellekt/ii-dlya-biznesa-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/ii-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chatgpt-dlya-biznesa",
@@ -531,7 +589,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-02-27",
-    "image": "/images/blog/iskusstvennyy-intellekt/chatgpt-dlya-biznesa-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/chatgpt-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "neyroseti-dlya-generatsii-izobrazheniy",
@@ -540,7 +599,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-03-14",
-    "image": "/images/blog/iskusstvennyy-intellekt/neyroseti-dlya-generatsii-izobrazheniy-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/neyroseti-dlya-generatsii-izobrazheniy-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ii-agenty-dlya-biznesa",
@@ -549,7 +609,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-03-14",
-    "image": "/images/blog/iskusstvennyy-intellekt/ii-agenty-dlya-biznesa-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/ii-agenty-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prompt-inzhiniring",
@@ -558,7 +619,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-03-14",
-    "image": "/images/blog/iskusstvennyy-intellekt/prompt-inzhiniring-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/prompt-inzhiniring-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "avtomatizatsiya-biznesa-ii",
@@ -567,7 +629,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-03-14",
-    "image": "/images/blog/iskusstvennyy-intellekt/avtomatizatsiya-biznesa-ii-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/avtomatizatsiya-biznesa-ii-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "claude-dlya-biznesa",
@@ -576,7 +639,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-16",
-    "image": "/images/blog/iskusstvennyy-intellekt/claude-dlya-biznesa-og.svg"
+    "image": "/images/blog/iskusstvennyy-intellekt/claude-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt",
@@ -585,7 +649,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-19",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "ii-dlya-kontenta-instrumenty",
@@ -594,7 +659,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-19",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "lokalnye-ii-modeli-ollama",
@@ -603,7 +669,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-23",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "gigachat-dlya-biznesa",
@@ -612,7 +679,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-23",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "ii-dlya-koda-copilot-cursor",
@@ -621,7 +689,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-23",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "gpt-5-vs-claude",
@@ -630,7 +699,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-23",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "ii-i-avtorskoe-pravo",
@@ -639,7 +709,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-23",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "ii-dlya-analitiki",
@@ -648,7 +719,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-24",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "etika-ii",
@@ -657,7 +729,8 @@ export const articles = [
     "category": "Искусственный интеллект",
     "cluster": "iskusstvennyy-intellekt",
     "date": "2026-04-24",
-    "image": null
+    "image": null,
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-lichnyy-brend",
@@ -666,7 +739,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-03-14",
-    "image": "/images/blog/lichnyy-brend/chto-takoe-lichnyy-brend-og.svg"
+    "image": "/images/blog/lichnyy-brend/chto-takoe-lichnyy-brend-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-sozdat-lichnyy-brend",
@@ -675,7 +749,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-03-14",
-    "image": "/images/blog/lichnyy-brend/kak-sozdat-lichnyy-brend-og.svg"
+    "image": "/images/blog/lichnyy-brend/kak-sozdat-lichnyy-brend-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "upakovka-lichnogo-brenda",
@@ -684,7 +759,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-03-14",
-    "image": "/images/blog/lichnyy-brend/upakovka-lichnogo-brenda-og.svg"
+    "image": "/images/blog/lichnyy-brend/upakovka-lichnogo-brenda-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "pozitsionirovanie-eksperta",
@@ -693,7 +769,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-04-23",
-    "image": "/images/blog/lichnyy-brend/pozitsionirovanie-eksperta-og.svg"
+    "image": "/images/blog/lichnyy-brend/pozitsionirovanie-eksperta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "lichnyy-brend-v-socsetyah",
@@ -702,7 +779,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-12-09",
-    "image": "/images/blog/lichnyy-brend/lichnyy-brend-v-socsetyah-og.svg"
+    "image": "/images/blog/lichnyy-brend/lichnyy-brend-v-socsetyah-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "lichnyy-sayt-eksperta",
@@ -711,7 +789,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-05-02",
-    "image": "/images/blog/lichnyy-brend/lichnyy-sayt-eksperta-og.svg"
+    "image": "/images/blog/lichnyy-brend/lichnyy-sayt-eksperta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ekspert-v-niche",
@@ -720,7 +799,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-04-24",
-    "image": "/images/blog/lichnyy-brend/ekspert-v-niche-og.svg"
+    "image": "/images/blog/lichnyy-brend/ekspert-v-niche-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "lichnyy-brend-dlya-naemnika",
@@ -729,7 +809,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-04-24",
-    "image": "/images/blog/lichnyy-brend/lichnyy-brend-dlya-naemnika-og.svg"
+    "image": "/images/blog/lichnyy-brend/lichnyy-brend-dlya-naemnika-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "tsena-eksperta",
@@ -738,7 +819,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-04-24",
-    "image": "/images/blog/lichnyy-brend/tsena-eksperta-og.svg"
+    "image": "/images/blog/lichnyy-brend/tsena-eksperta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "doveriye-auditorii",
@@ -747,7 +829,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-04-25",
-    "image": "/images/blog/lichnyy-brend/doveriye-auditorii-og.svg"
+    "image": "/images/blog/lichnyy-brend/doveriye-auditorii-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "lichnyy-brend-v-b2b",
@@ -756,7 +839,8 @@ export const articles = [
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-04-25",
-    "image": "/images/blog/lichnyy-brend/lichnyy-brend-v-b2b-og.svg"
+    "image": "/images/blog/lichnyy-brend/lichnyy-brend-v-b2b-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-kontent-marketing",
@@ -765,7 +849,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-03-14",
-    "image": "/images/blog/kontent-marketing/chto-takoe-kontent-marketing-og.svg"
+    "image": "/images/blog/kontent-marketing/chto-takoe-kontent-marketing-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "strategiya-kontent-marketinga",
@@ -774,7 +859,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-03-14",
-    "image": "/images/blog/kontent-marketing/strategiya-kontent-marketinga-og.svg"
+    "image": "/images/blog/kontent-marketing/strategiya-kontent-marketinga-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kontent-marketing-dlya-privlecheniya-klientov",
@@ -783,7 +869,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-03-14",
-    "image": "/images/blog/kontent-marketing/kontent-marketing-dlya-privlecheniya-klientov-og.svg"
+    "image": "/images/blog/kontent-marketing/kontent-marketing-dlya-privlecheniya-klientov-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-pisat-stati",
@@ -792,7 +879,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/kak-pisat-stati-og.svg"
+    "image": "/images/blog/kontent-marketing/kak-pisat-stati-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "videomarketing",
@@ -801,7 +889,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/videomarketing-og.svg"
+    "image": "/images/blog/kontent-marketing/videomarketing-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kopyrayting",
@@ -810,7 +899,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/kopyrayting-og.svg"
+    "image": "/images/blog/kontent-marketing/kopyrayting-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kontent-dlya-b2b",
@@ -819,7 +909,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/kontent-dlya-b2b-og.svg"
+    "image": "/images/blog/kontent-marketing/kontent-dlya-b2b-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-vesti-blog",
@@ -828,7 +919,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/kak-vesti-blog-og.svg"
+    "image": "/images/blog/kontent-marketing/kak-vesti-blog-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "infografika",
@@ -837,7 +929,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/infografika-og.svg"
+    "image": "/images/blog/kontent-marketing/infografika-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "repurposing-kontenta",
@@ -846,7 +939,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/repurposing-kontenta-og.svg"
+    "image": "/images/blog/kontent-marketing/repurposing-kontenta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kontent-dlya-ekspertov",
@@ -855,7 +949,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/kontent-dlya-ekspertov-og.svg"
+    "image": "/images/blog/kontent-marketing/kontent-dlya-ekspertov-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "obnovlenie-staryh-statey",
@@ -864,7 +959,8 @@ export const articles = [
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
-    "image": "/images/blog/kontent-marketing/obnovlenie-staryh-statey-og.svg"
+    "image": "/images/blog/kontent-marketing/obnovlenie-staryh-statey-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-networking",
@@ -873,7 +969,8 @@ export const articles = [
     "category": "Нетворкинг",
     "cluster": "networking",
     "date": "2026-03-15",
-    "image": "/images/blog/networking/chto-takoe-networking-og.svg"
+    "image": "/images/blog/networking/chto-takoe-networking-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-razvit-set-kontaktov",
@@ -882,7 +979,8 @@ export const articles = [
     "category": "Нетворкинг",
     "cluster": "networking",
     "date": "2026-03-15",
-    "image": "/images/blog/networking/kak-razvit-set-kontaktov-og.svg"
+    "image": "/images/blog/networking/kak-razvit-set-kontaktov-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "networking-dlya-biznesa",
@@ -891,7 +989,8 @@ export const articles = [
     "category": "Нетворкинг",
     "cluster": "networking",
     "date": "2026-03-15",
-    "image": "/images/blog/networking/networking-dlya-biznesa-og.svg"
+    "image": "/images/blog/networking/networking-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "mastermaynd-gruppa-chto-eto-i-kak-sozdat",
@@ -900,7 +999,8 @@ export const articles = [
     "category": "Нетворкинг",
     "cluster": "networking",
     "date": "2026-11-16",
-    "image": "/images/blog/networking/mastermaynd-gruppa-og.svg"
+    "image": "/images/blog/networking/mastermaynd-gruppa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum",
@@ -909,7 +1009,8 @@ export const articles = [
     "category": "Нетворкинг",
     "cluster": "networking",
     "date": "2026-11-16",
-    "image": "/images/blog/networking/delovye-meropriytiya-og.svg"
+    "image": "/images/blog/networking/delovye-meropriytiya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-chat-bot",
@@ -918,7 +1019,8 @@ export const articles = [
     "category": "Чат-боты",
     "cluster": "chat-boty",
     "date": "2026-03-15",
-    "image": "/images/blog/chat-boty/chto-takoe-chat-bot-og.svg"
+    "image": "/images/blog/chat-boty/chto-takoe-chat-bot-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chat-bot-dlya-biznesa",
@@ -927,7 +1029,8 @@ export const articles = [
     "category": "Чат-боты",
     "cluster": "chat-boty",
     "date": "2026-03-15",
-    "image": "/images/blog/chat-boty/chat-bot-dlya-biznesa-og.svg"
+    "image": "/images/blog/chat-boty/chat-bot-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chat-bot-v-telegram",
@@ -936,7 +1039,8 @@ export const articles = [
     "category": "Чат-боты",
     "cluster": "chat-boty",
     "date": "2026-03-15",
-    "image": "/images/blog/chat-boty/chat-bot-v-telegram-og.svg"
+    "image": "/images/blog/chat-boty/chat-bot-v-telegram-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chat-bot-vkontakte",
@@ -945,7 +1049,8 @@ export const articles = [
     "category": "Чат-боты",
     "cluster": "chat-boty",
     "date": "2026-03-15",
-    "image": "/images/blog/chat-boty/chat-bot-vkontakte-og.svg"
+    "image": "/images/blog/chat-boty/chat-bot-vkontakte-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chat-bot-v-max",
@@ -954,7 +1059,8 @@ export const articles = [
     "category": "Чат-боты",
     "cluster": "chat-boty",
     "date": "2026-03-15",
-    "image": "/images/blog/chat-boty/chat-bot-v-max-og.svg"
+    "image": "/images/blog/chat-boty/chat-bot-v-max-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-sozdat-sajt-samostoyatelno",
@@ -963,7 +1069,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-03-15",
-    "image": "/images/blog/sozdanie-saytov/kak-sozdat-sajt-samostoyatelno-og.svg"
+    "image": "/images/blog/sozdanie-saytov/kak-sozdat-sajt-samostoyatelno-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "skolko-stoit-sozdat-sajt",
@@ -972,7 +1079,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-12-11",
-    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp"
+    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp",
+    "imageAlt": "Создание сайта своими руками: ноутбук с редактором сайта, этапами работ и иконками запуска проекта"
   },
   {
     "slug": "platformy-dlya-sozdaniya-saytov-sravnenie",
@@ -981,7 +1089,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-03-15",
-    "image": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-sravnenie-og.svg"
+    "image": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-sravnenie-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-cms",
@@ -990,7 +1099,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-04-13",
-    "image": "/images/blog/sozdanie-saytov/chto-takoe-cms-og.svg"
+    "image": "/images/blog/sozdanie-saytov/chto-takoe-cms-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-vesti-telegram-kanal",
@@ -999,7 +1109,8 @@ export const articles = [
     "category": "Telegram-маркетинг",
     "cluster": "telegram-marketing",
     "date": "2026-03-15",
-    "image": "/images/blog/telegram-marketing/kak-vesti-telegram-kanal-og.svg"
+    "image": "/images/blog/telegram-marketing/kak-vesti-telegram-kanal-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prodvizhenie-v-telegram",
@@ -1008,7 +1119,8 @@ export const articles = [
     "category": "Telegram-маркетинг",
     "cluster": "telegram-marketing",
     "date": "2026-03-15",
-    "image": "/images/blog/telegram-marketing/prodvizhenie-v-telegram-og.svg"
+    "image": "/images/blog/telegram-marketing/prodvizhenie-v-telegram-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "telegram-kanal-dlya-biznesa",
@@ -1017,7 +1129,8 @@ export const articles = [
     "category": "Telegram-маркетинг",
     "cluster": "telegram-marketing",
     "date": "2026-03-15",
-    "image": "/images/blog/telegram-marketing/telegram-kanal-dlya-biznesa-og.svg"
+    "image": "/images/blog/telegram-marketing/telegram-kanal-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-seo",
@@ -1026,7 +1139,8 @@ export const articles = [
     "category": "SEO",
     "cluster": "seo",
     "date": "2026-03-16",
-    "image": "/images/blog/seo/chto-takoe-seo-og.svg"
+    "image": "/images/blog/seo/chto-takoe-seo-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "seo-dlya-biznesa",
@@ -1035,7 +1149,8 @@ export const articles = [
     "category": "SEO",
     "cluster": "seo",
     "date": "2026-03-16",
-    "image": "/images/blog/seo/seo-dlya-biznesa-og.svg"
+    "image": "/images/blog/seo/seo-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prodvizhenie-sayta-v-yandex",
@@ -1044,7 +1159,8 @@ export const articles = [
     "category": "SEO",
     "cluster": "seo",
     "date": "2026-03-16",
-    "image": "/images/blog/seo/prodvizhenie-sayta-v-yandex-og.svg"
+    "image": "/images/blog/seo/prodvizhenie-sayta-v-yandex-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-prodat-svoi-uslugi",
@@ -1053,7 +1169,8 @@ export const articles = [
     "category": "Монетизация экспертности",
     "cluster": "monetizatsiya-ekspertnosti",
     "date": "2026-03-16",
-    "image": "/images/blog/monetizatsiya-ekspertnosti/kak-prodat-svoi-uslugi-og.svg"
+    "image": "/images/blog/monetizatsiya-ekspertnosti/kak-prodat-svoi-uslugi-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-sozdat-onlayn-kurs",
@@ -1062,7 +1179,8 @@ export const articles = [
     "category": "Монетизация экспертности",
     "cluster": "monetizatsiya-ekspertnosti",
     "date": "2026-03-16",
-    "image": "/images/blog/monetizatsiya-ekspertnosti/kak-sozdat-onlayn-kurs-og.svg"
+    "image": "/images/blog/monetizatsiya-ekspertnosti/kak-sozdat-onlayn-kurs-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "konsalting-s-nulya",
@@ -1071,7 +1189,8 @@ export const articles = [
     "category": "Монетизация экспертности",
     "cluster": "monetizatsiya-ekspertnosti",
     "date": "2026-03-16",
-    "image": "/images/blog/monetizatsiya-ekspertnosti/konsalting-s-nulya-og.svg"
+    "image": "/images/blog/monetizatsiya-ekspertnosti/konsalting-s-nulya-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "smm-dlya-biznesa",
@@ -1080,7 +1199,8 @@ export const articles = [
     "category": "SMM",
     "cluster": "smm",
     "date": "2026-03-28",
-    "image": "/images/blog/smm/smm-dlya-biznesa-og.svg"
+    "image": "/images/blog/smm/smm-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prodvizhenie-v-vk",
@@ -1089,7 +1209,8 @@ export const articles = [
     "category": "SMM",
     "cluster": "smm",
     "date": "2026-03-28",
-    "image": "/images/blog/smm/prodvizhenie-v-vk-og.svg"
+    "image": "/images/blog/smm/prodvizhenie-v-vk-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kontent-dlya-socsetey",
@@ -1098,7 +1219,8 @@ export const articles = [
     "category": "SMM",
     "cluster": "smm",
     "date": "2026-03-28",
-    "image": "/images/blog/smm/kontent-dlya-socsetey-og.svg"
+    "image": "/images/blog/smm/kontent-dlya-socsetey-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-nocode",
@@ -1107,7 +1229,8 @@ export const articles = [
     "category": "No-code",
     "cluster": "nocode",
     "date": "2026-03-28",
-    "image": "/images/blog/nocode/chto-takoe-nocode-og.svg"
+    "image": "/images/blog/nocode/chto-takoe-nocode-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "tilda-dlya-biznesa",
@@ -1116,7 +1239,8 @@ export const articles = [
     "category": "No-code",
     "cluster": "nocode",
     "date": "2026-03-28",
-    "image": "/images/blog/nocode/tilda-dlya-biznesa-og.svg"
+    "image": "/images/blog/nocode/tilda-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "nocode-instrumenty",
@@ -1125,7 +1249,8 @@ export const articles = [
     "category": "No-code",
     "cluster": "nocode",
     "date": "2026-03-28",
-    "image": "/images/blog/nocode/nocode-instrumenty-og.svg"
+    "image": "/images/blog/nocode/nocode-instrumenty-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-email-marketing",
@@ -1134,7 +1259,8 @@ export const articles = [
     "category": "Email-маркетинг",
     "cluster": "email-marketing",
     "date": "2026-03-28",
-    "image": "/images/blog/email-marketing/chto-takoe-email-marketing-og.svg"
+    "image": "/images/blog/email-marketing/chto-takoe-email-marketing-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-sobrat-bazu-podpischikov",
@@ -1143,7 +1269,8 @@ export const articles = [
     "category": "Email-маркетинг",
     "cluster": "email-marketing",
     "date": "2026-03-28",
-    "image": "/images/blog/email-marketing/kak-sobrat-bazu-podpischikov-og.svg"
+    "image": "/images/blog/email-marketing/kak-sobrat-bazu-podpischikov-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-napisat-pismo-dlya-rassylki",
@@ -1152,7 +1279,8 @@ export const articles = [
     "category": "Email-маркетинг",
     "cluster": "email-marketing",
     "date": "2026-03-28",
-    "image": "/images/blog/email-marketing/kak-napisat-pismo-dlya-rassylki-og.svg"
+    "image": "/images/blog/email-marketing/kak-napisat-pismo-dlya-rassylki-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-ux-ui",
@@ -1161,7 +1289,8 @@ export const articles = [
     "category": "UX/UI",
     "cluster": "ux-ui",
     "date": "2026-12-09",
-    "image": "/images/blog/ux-ui/chto-takoe-ux-ui-og.svg"
+    "image": "/images/blog/ux-ui/chto-takoe-ux-ui-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "ux-dizayn-dlya-sayta",
@@ -1170,7 +1299,8 @@ export const articles = [
     "category": "UX/UI",
     "cluster": "ux-ui",
     "date": "2026-03-28",
-    "image": "/images/blog/ux-ui/ux-dizayn-dlya-sayta-og.svg"
+    "image": "/images/blog/ux-ui/ux-dizayn-dlya-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "prototip-sayta",
@@ -1179,7 +1309,8 @@ export const articles = [
     "category": "UX/UI",
     "cluster": "ux-ui",
     "date": "2026-03-28",
-    "image": "/images/blog/ux-ui/prototip-sayta-og.svg"
+    "image": "/images/blog/ux-ui/prototip-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-agile-i-scrum",
@@ -1188,7 +1319,8 @@ export const articles = [
     "category": "Управление проектами",
     "cluster": "upravlenie-proektami",
     "date": "2026-03-28",
-    "image": "/images/blog/upravlenie-proektami/chto-takoe-agile-i-scrum-og.svg"
+    "image": "/images/blog/upravlenie-proektami/chto-takoe-agile-i-scrum-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "upravlenie-proektami",
@@ -1197,7 +1329,8 @@ export const articles = [
     "category": "Управление проектами",
     "cluster": "upravlenie-proektami",
     "date": "2026-03-28",
-    "image": "/images/blog/upravlenie-proektami/upravlenie-proektami-og.svg"
+    "image": "/images/blog/upravlenie-proektami/upravlenie-proektami-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sistema-zadach",
@@ -1206,7 +1339,8 @@ export const articles = [
     "category": "Управление проектами",
     "cluster": "upravlenie-proektami",
     "date": "2026-03-28",
-    "image": "/images/blog/upravlenie-proektami/sistema-zadach-og.svg"
+    "image": "/images/blog/upravlenie-proektami/sistema-zadach-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "veb-analitika",
@@ -1215,7 +1349,8 @@ export const articles = [
     "category": "Аналитика",
     "cluster": "analitika",
     "date": "2026-03-30",
-    "image": "/images/blog/analitika/veb-analitika-og.svg"
+    "image": "/images/blog/analitika/veb-analitika-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "klyuchevye-metriki-biznesa",
@@ -1224,7 +1359,8 @@ export const articles = [
     "category": "Аналитика",
     "cluster": "analitika",
     "date": "2026-03-30",
-    "image": "/images/blog/analitika/klyuchevye-metriki-biznesa-og.svg"
+    "image": "/images/blog/analitika/klyuchevye-metriki-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "produktovaya-analitika",
@@ -1233,7 +1369,8 @@ export const articles = [
     "category": "Аналитика",
     "cluster": "analitika",
     "date": "2026-03-30",
-    "image": "/images/blog/analitika/produktovaya-analitika-og.svg"
+    "image": "/images/blog/analitika/produktovaya-analitika-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "chto-takoe-kontekstnaya-reklama",
@@ -1242,7 +1379,8 @@ export const articles = [
     "category": "Контекстная реклама",
     "cluster": "kontekstnaya-reklama",
     "date": "2026-03-31",
-    "image": "/images/blog/kontekstnaya-reklama/chto-takoe-kontekstnaya-reklama-og.svg"
+    "image": "/images/blog/kontekstnaya-reklama/chto-takoe-kontekstnaya-reklama-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "yandex-direct-dlya-biznesa",
@@ -1251,7 +1389,8 @@ export const articles = [
     "category": "Контекстная реклама",
     "cluster": "kontekstnaya-reklama",
     "date": "2026-03-31",
-    "image": "/images/blog/kontekstnaya-reklama/yandex-direct-dlya-biznesa-og.svg"
+    "image": "/images/blog/kontekstnaya-reklama/yandex-direct-dlya-biznesa-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "kak-zapustit-reklamu-samostoyatelno",
@@ -1260,7 +1399,8 @@ export const articles = [
     "category": "Контекстная реклама",
     "cluster": "kontekstnaya-reklama",
     "date": "2026-03-31",
-    "image": "/images/blog/kontekstnaya-reklama/kak-zapustit-reklamu-samostoyatelno-og.svg"
+    "image": "/images/blog/kontekstnaya-reklama/kak-zapustit-reklamu-samostoyatelno-og.svg",
+    "imageAlt": null
   }
 ]
 

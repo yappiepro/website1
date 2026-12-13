@@ -10,7 +10,7 @@ export default {
   cluster: 'sozdanie-saytov',
   date: '2026-12-11',
   author: 'Артём Селифанов',
-  image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-og.svg',
+  image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp',
   faq: [
     {
       question: 'Можно ли сделать сайт бесплатно',

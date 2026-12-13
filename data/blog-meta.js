@@ -972,7 +972,7 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-12-11",
-    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-og.svg"
+    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp"
   },
   {
     "slug": "platformy-dlya-sozdaniya-saytov-sravnenie",

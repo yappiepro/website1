@@ -6,8 +6,7 @@ export default {
   category: 'Разработка сайтов',
   cluster: 'razrabotka-saytov',
   date: '2026-04-06',
-  image: '/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp',
-  imageAlt: 'Создание сайта в конструкторе: ноутбук с редактором сайта и этапами разработки от брифа до запуска',
+  image: '/images/blog/razrabotka-saytov/etapy-razrabotki-sayta-og.svg',
   content: `
 <p>Вы пришли к подрядчику с фразой: «Хочу сайт». Он кивает, берёт бриф, через неделю показывает результат — и вы понимаете: это не то, о чём вы мечтали.</p>
 

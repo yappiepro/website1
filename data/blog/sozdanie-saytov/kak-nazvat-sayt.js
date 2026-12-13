@@ -6,7 +6,8 @@ export default {
   category: 'Разработка сайтов',
   cluster: 'razrabotka-saytov',
   date: '2026-04-09',
-  image: '/images/blog/razrabotka-saytov/kak-nazvat-sayt-og.svg',
+  image: '/images/blog/razrabotka-saytov/kak-nazvat-sayt.webp',
+  imageAlt: 'Выбор доменного имени для сайта: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки',
   content: `
 <p>Доменное имя — это первое, что видит клиент, и последнее, что он запоминает. Хороший домен работает на вас годами. Плохой — создаёт проблемы каждый день.</p>
 

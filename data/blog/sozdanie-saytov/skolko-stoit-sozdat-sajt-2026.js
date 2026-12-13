@@ -10,8 +10,7 @@ export default {
   cluster: 'sozdanie-saytov',
   date: '2026-12-11',
   author: 'Артём Селифанов',
-  image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp',
-  imageAlt: 'Создание сайта своими руками: ноутбук с редактором сайта, этапами работ и иконками запуска проекта',
+  image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-og.svg',
   faq: [
     {
       question: 'Можно ли сделать сайт бесплатно',

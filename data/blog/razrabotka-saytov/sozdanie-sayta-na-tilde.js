@@ -10,7 +10,8 @@ export default {
   cluster: 'razrabotka-saytov',
   date: '2026-12-11',
   author: 'Артём Селифанов',
-  image: '/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde-og.svg',
+  image: '/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp',
+  imageAlt: 'Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки',
   faq: [
     {
       question: 'Можно ли сделать сайт на Tilda бесплатно',

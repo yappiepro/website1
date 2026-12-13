@@ -69,8 +69,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp",
-    "imageAlt": "Выбор доменного имени: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки"
+    "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sait-vizitka",
@@ -129,8 +129,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
-    "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp",
-    "imageAlt": "Создание сайта в конструкторе: ноутбук с редактором сайта и этапами разработки от брифа до запуска"
+    "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "sayt-na-zakaz-ili-shablone",
@@ -159,8 +159,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-12-11",
-    "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde-og.svg",
-    "imageAlt": null
+    "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp",
+    "imageAlt": "Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки"
   },
   {
     "slug": "sozdanie-sayta-wordpress",
@@ -179,8 +179,8 @@ export const articles = [
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
-    "image": "/images/blog/razrabotka-saytov/kak-nazvat-sayt-og.svg",
-    "imageAlt": null
+    "image": "/images/blog/razrabotka-saytov/kak-nazvat-sayt.webp",
+    "imageAlt": "Выбор доменного имени для сайта: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки"
   },
   {
     "slug": "besplatnyy-sayt",
@@ -1079,8 +1079,8 @@ export const articles = [
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-12-11",
-    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt.webp",
-    "imageAlt": "Создание сайта своими руками: ноутбук с редактором сайта, этапами работ и иконками запуска проекта"
+    "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-og.svg",
+    "imageAlt": null
   },
   {
     "slug": "platformy-dlya-sozdaniya-saytov-sravnenie",

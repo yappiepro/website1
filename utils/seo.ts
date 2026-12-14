@@ -5,7 +5,7 @@ export const personSchema = {
   '@id': `${siteUrl}/#person`,
   name: 'Артём Селифанов',
   url: `${siteUrl}/`,
-  image: `${siteUrl}/main2/portrait-desk.webp`,
+  image: `${siteUrl}/main2/portrait-studio.webp`,
   jobTitle: 'Маркетинговый консультант, контент-стратег',
   description:
     'Маркетинговый консультант и контент-стратег, основатель студии веб-разработки Yappie. Веб- и мобильная разработка, ИИ-автоматизация бизнеса, личный бренд и контент-маркетинг. Опыт в маркетинге и разработке с 2018 года.',

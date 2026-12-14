@@ -27,6 +27,7 @@ const pages = [
   { path: '/mentorship', priority: '0.8', changefreq: 'weekly' },
   { path: '/mice', priority: '0.8', changefreq: 'weekly' },
   { path: '/services', priority: '0.8', changefreq: 'weekly' },
+  { path: '/services/kompleksnyj-marketing', priority: '0.8', changefreq: 'weekly' },
   { path: '/offer', priority: '0.8', changefreq: 'weekly' },
   { path: '/networking-rules', priority: '0.6', changefreq: 'monthly' },
 ]

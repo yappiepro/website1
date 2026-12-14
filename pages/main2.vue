@@ -131,7 +131,7 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .service-cell:nth-child(2) .svc-arrow,.service-cell:nth-child(4) .svc-arrow{right:22px}
 .cell-05{grid-column:span 2;min-height:132px}
 .service-cell.featured{grid-column:span 2;background:var(--ink);color:#fff;border-radius:10px;border-top:0;margin-top:18px;padding:24px 26px 58px}
-.service-cell.featured:hover{background:#2b2b2b;color:#fff}
+.service-cell.featured:hover{background:#6b4a2f;color:#fff}
 .service-cell.featured .svc-top strong{text-transform:uppercase}
 .service-cell.featured .svc-price{font-weight:700}
 .service-cell.featured .svc-icons{left:26px;bottom:22px;color:#fff}
@@ -184,7 +184,7 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .case-columns p{line-height:1.6}
 .case-metrics b{font-size:42px;font-variant-numeric:tabular-nums}
 .svc-price,.expstats-num,.stat-cell b{font-variant-numeric:tabular-nums}
-.svc-badge{display:inline-block;background:#fff;color:#111;border:1px solid var(--ink);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:4px 10px;border-radius:999px;margin-bottom:10px}
+.svc-badge{display:inline-block;align-self:flex-start;background:#fff;color:#111;border:1px solid var(--ink);font-size:10px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;padding:3px 8px;border-radius:999px;margin-bottom:10px}
 .svc-list{display:block;margin:4px 0 12px}
 .svc-list span{display:block;font-size:12px;line-height:1.55}
 .stat-wide{grid-column:span 2}

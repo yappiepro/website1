@@ -31,7 +31,7 @@ const openFaq = ref(0)
 .mfaq-item{border-top:1px solid var(--line)}
 .mfaq-item:last-child{border-bottom:1px solid var(--line)}
 .mfaq-q{width:100%;display:flex;justify-content:space-between;gap:18px;background:none;border:0;padding:18px 0;font:inherit;font-size:16px;font-weight:600;text-align:left;cursor:pointer;color:var(--ink)}
-.mfaq-q:hover{color:var(--accent)}
+.mfaq-q:hover{opacity:.65}
 .mfaq-toggle{font-size:20px;font-weight:400;flex:none}
 .mfaq-a{font-size:14px;line-height:1.65;color:#333;margin:0 0 20px;max-width:760px}
 @media(max-width:600px){.mfaq-head h2{font-size:30px}}

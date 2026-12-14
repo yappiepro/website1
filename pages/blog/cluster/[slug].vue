@@ -295,16 +295,16 @@ const colorClasses = computed(() => getColorClasses(clusterColor.value))
 const canonicalUrl = `${siteUrl}/blog/cluster/${clusterSlug}/`
 
 useSeoMeta({
-  title: `${clusterName.value} — Статьи блога | Yappie`,
+  title: `${clusterName.value} — Статьи блога`,
   description: `Все статьи по теме «${clusterName.value}». Практические руководства, кейсы и советы по ${clusterName.value.toLowerCase()}.`,
   keywords: `${clusterName.value}, ${clusterSlug}, блог, статьи, разработка`,
   robots: 'index, follow',
-  ogTitle: `${clusterName.value} — Статьи блога | Yappie`,
+  ogTitle: `${clusterName.value} — Статьи блога`,
   ogDescription: `Все статьи по теме «${clusterName.value}». Практические руководства и кейсы.`,
   ogType: 'website',
   ogUrl: canonicalUrl,
   twitterCard: 'summary_large_image',
-  twitterTitle: `${clusterName.value} — Статьи блога | Yappie`,
+  twitterTitle: `${clusterName.value} — Статьи блога`,
   twitterDescription: `Все статьи по теме «${clusterName.value}». Практические руководства и кейсы.`
 })
 

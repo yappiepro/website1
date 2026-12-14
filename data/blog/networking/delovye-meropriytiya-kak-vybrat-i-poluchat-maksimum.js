@@ -343,6 +343,7 @@ export default {
 
 <hr>
 
+    <p>Написать мне по этой теме можно в MAX: <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk">напишите в MAX</a> — отвечу и подскажу по вашей ситуации.</p>
 <h2>Источники и дополнительные материалы</h2>
 
 <ol>

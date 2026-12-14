@@ -99,6 +99,7 @@ export default {
 
 <p>Если нужен сайт, который собирают с учётом этих этапов, посмотрите <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Про другие темы читайте в <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
 
+    <p>Практический следующий шаг по этой теме — обсудить задачу со студией разработки: <a href="/yappie/">Yappie</a> делает сайты, приложения и ИИ-решения для бизнеса.</p>
 <h2>Источники</h2>
 
 <ol>

@@ -705,7 +705,7 @@ const imageUrl = article.image
   : `${siteUrl}/reference/openGraph/blog.webp`
 
 useSeoMeta({
-  title: article.title ? `${article.title} — Yappie` : 'Статья — Yappie',
+  title: article.title || 'Статья',
   description: article.description || '',
   keywords: article.category ? `${article.category}, ${article.cluster}` : '',
   author: 'Артём Селифанов',

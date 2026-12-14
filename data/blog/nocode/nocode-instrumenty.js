@@ -174,7 +174,8 @@ export default {
 
   <p>No-code экосистема позволяет решать большинство бизнес-задач без программиста: сайты, автоматизации, базы данных, простые приложения. Ключ — выбрать правильный инструмент под конкретную задачу, а не пытаться сделать всё одним сервисом.</p>
 
-  <h2 id="istochniki">Источники</h2>
+      <p>Если сайт, приложение или ИИ-автоматизацию нужно не просто спланировать, а реализовать, — посмотрите раздел <a href="/services/">«Услуги»</a>: комплексный маркетинг и разработка под ключ, от лендинга до системы привлечения клиентов.</p>
+<h2 id="istochniki">Источники</h2>
 
   <ul>
     <li><a href="https://tilda.cc" target="_blank" rel="noopener noreferrer">Tilda</a> · <a href="https://webflow.com" target="_blank" rel="noopener noreferrer">Webflow</a> · <a href="https://wix.com" target="_blank" rel="noopener noreferrer">Wix</a></li>

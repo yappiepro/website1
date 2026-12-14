@@ -228,6 +228,7 @@ export default {
 
 <p>Если хочется не разбираться самому, я и моя команда делаем сайты под ключ. Подробнее на странице <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>.</p>
 
+    <p>Практический следующий шаг по этой теме — обсудить задачу со студией разработки: <a href="/yappie/">Yappie</a> делает сайты, приложения и ИИ-решения для бизнеса.</p>
 <h2>Источники</h2>
 
 <ol>

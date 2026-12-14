@@ -321,7 +321,8 @@ def generate_weekly_report(df: pd.DataFrame) -&gt; str:
     </ol>
     <p>Большинство аналитиков, которые попробовали этот подход, не возвращаются к написанию SQL вручную для стандартных задач. Не потому что не умеют — а потому что незачем.</p>
     <p>Следующий шаг — автоматизировать отчётность через API и освободить несколько часов в неделю для реального анализа.</p>
-    <h2>Источники</h2>
+        <p>Практический следующий шаг по этой теме — обсудить задачу со студией разработки: <a href="/yappie/">Yappie</a> делает сайты, приложения и ИИ-решения для бизнеса.</p>
+<h2>Источники</h2>
     <ol>
     <li><a href="https://docs.anthropic.com" target="_blank" rel="noopener noreferrer">Anthropic API документация</a> — Claude API для аналитических задач</li>
     <li><a href="https://platform.openai.com/docs/assistants/tools/code-interpreter" target="_blank" rel="noopener noreferrer">OpenAI Code Interpreter</a> — анализ данных в ChatGPT</li>

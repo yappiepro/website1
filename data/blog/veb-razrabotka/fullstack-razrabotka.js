@@ -1,6 +1,6 @@
 export default {
   slug: 'fullstack-razrabotka',
-  title: 'Fullstack-разработка: кто такой fullstack-разработчик и стоит ли им становиться',
+  title: "Fullstack-разработка: кто такой fullstack-разработчик и его стек",
   description:
     'Полный гид по fullstack-разработке: MERN, MEAN, T3 стеки. Что должен уметь fullstack-разработчик, зарплаты и путь в профессию в 2027 году.',
   category: 'Веб-разработка',

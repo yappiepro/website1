@@ -47,7 +47,7 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 <p class="ftr-sub">МАРКЕТИНГ И ЦИФРОВОЕ<br>РАЗВИТИЕ БИЗНЕСА.</p>
 </div>
 <div class="ftr-contact">
-<div class="ftr-contact-label">СВЯЗАТЬСЯ НАПРЯМУЮ // CONTACT</div>
+<div class="ftr-contact-label">СВЯЗАТЬСЯ НАПРЯМУЮ</div>
 <a class="ftr-big" :href="tgSection('подвал')" target="_blank" rel="noopener"><b>TELEGRAM</b></a>
 <a class="ftr-big" :href="max" target="_blank" rel="noopener"><b>MAX</b></a>
 <a class="ftr-row" href="mailto:a9535487323@yandex.ru"><span>a9535487323@yandex.ru</span></a>

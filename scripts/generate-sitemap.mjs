@@ -82,3 +82,6 @@ writeFileSync(join(distDir, 'sitemap.xml'), sitemapIndexXml)
 console.log('✓ Generated sitemap-pages.xml with', pages.length, 'URLs')
 console.log('✓ Generated sitemap-blog.xml with', blogPages.length, 'URLs')
 console.log('✓ Generated sitemap.xml (sitemap index)')
+
+// llms-full.txt для ИИ-краулеров (public/ + dist/) — после записи sitemap, чтобы dist гарантированно существовал.
+await import('./generate-llms-full.mjs')

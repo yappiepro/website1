@@ -12,6 +12,7 @@
         <a
           :href="ctaLink"
           target="_blank"
+          @click="trackSocial(ctaLink)"
           class="group inline-flex items-center gap-3 px-10 py-5 text-base font-semibold text-gray-900 bg-white hover:bg-gray-100 rounded-2xl transition-all hover:-translate-y-1 animate-on-scroll delay-300"
         >
           {{ ctaButtonText }}
@@ -113,6 +114,7 @@
                 <a
                   :href="contact.href"
                   :target="contact.external ? '_blank' : undefined"
+                  @click="trackSocial(contact.href)"
                   class="transition-colors"
                   :class="linkColor"
                 >
@@ -147,6 +149,7 @@
                 :key="index"
                 :href="network.link"
                 target="_blank"
+                @click="trackSocial(network.link)"
                 :aria-label="network.name || network.icon"
                 class="inline-flex items-center justify-center px-4 py-3 bg-white/10 hover:bg-white/20 backdrop-blur-sm rounded-xl transition-all border border-white/20"
               >
@@ -178,6 +181,13 @@
 
 <script setup>
 import { computed } from 'vue'
+import { trackClick } from '~/utils/analytics'
+
+const trackSocial = (href = '') => {
+  const from = typeof window !== 'undefined' ? window.location.pathname : ''
+  if (href.includes('t.me/')) trackClick('click_telegram', { from_slug: from, place: 'footer' })
+  else if (href.includes('max.ru')) trackClick('click_max', { from_slug: from, place: 'footer' })
+}
 
 const props = defineProps({
   // Показывать CTA секцию

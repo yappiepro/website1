@@ -253,7 +253,7 @@
               />
             </div>
 
-            <div class="flex items-center gap-3 mb-4">
+            <div class="flex flex-wrap items-center gap-3 mb-4">
               <span
                 v-if="article?.category"
                 class="px-3 py-1 text-xs font-medium bg-violet-100 text-violet-700 rounded-full"
@@ -263,6 +263,13 @@
               <span class="text-sm text-gray-500">
                 {{ formatDate(article?.date) }}
               </span>
+              <span v-if="article?.updated && article.updated !== article.date" class="text-sm text-gray-500">
+                · Обновлено: {{ formatDate(article.updated) }}
+              </span>
+              <a href="/" class="flex items-center gap-2 group">
+                <img src="/main2/portrait-desk.webp" alt="Артём Селифанов" class="w-7 h-7 rounded-full object-cover" loading="lazy">
+                <span class="text-sm font-semibold text-gray-800 group-hover:text-violet-700 transition-colors">Артём Селифанов</span>
+              </a>
             </div>
 
             <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-tight">
@@ -294,6 +301,50 @@
             <div v-for="(item, idx) in faqItems" :key="idx" class="mb-5 last:mb-0">
               <h3 class="text-lg font-semibold text-gray-900 mb-2">{{ item.question }}</h3>
               <p class="text-gray-700 leading-relaxed">{{ item.answer }}</p>
+            </div>
+          </div>
+
+          <!-- Мобильный CTA (на десктопе CTA в правом сайдбаре) -->
+          <div class="lg:hidden mt-12 p-6 bg-gradient-to-br from-violet-50 to-blue-50 rounded-2xl border border-violet-200">
+            <h3 class="text-lg font-bold text-gray-900 mb-2">Нужна помощь {{ ctaTopic }}?</h3>
+            <p class="text-sm text-gray-600 mb-4 leading-relaxed">
+              {{ mobileCtaGroup === 'direct' ? 'Напишите мне в мессенджер — отвечу и подскажу по вашей ситуации' : 'Запишитесь на консультацию — разберём вашу ситуацию и наметим план действий' }}
+            </p>
+            <div v-if="mobileCtaGroup === 'dev'" class="flex flex-wrap gap-3">
+              <NuxtLink to="/services/" @click="trackClick('click_service_cta', { from_slug: article?.slug, to: '/services/' })" class="inline-flex items-center px-5 py-3 bg-blue-600 text-white rounded-xl font-medium shadow hover:bg-blue-700 transition-colors">Комплексный маркетинг</NuxtLink>
+              <NuxtLink to="/yappie/" @click="trackClick('click_service_cta', { from_slug: article?.slug, to: '/yappie/' })" class="inline-flex items-center px-5 py-3 bg-gray-900 text-white rounded-xl font-medium shadow hover:bg-gray-800 transition-colors">Обсудить разработку</NuxtLink>
+            </div>
+            <div v-else-if="mobileCtaGroup === 'content'" class="flex flex-wrap gap-3">
+              <NuxtLink to="/consultation/" @click="trackClick('click_service_cta', { from_slug: article?.slug, to: '/consultation/' })" class="inline-flex items-center px-5 py-3 bg-blue-600 text-white rounded-xl font-medium shadow hover:bg-blue-700 transition-colors">Записаться на консультацию</NuxtLink>
+              <NuxtLink to="/mentorship/" @click="trackClick('click_service_cta', { from_slug: article?.slug, to: '/mentorship/' })" class="inline-flex items-center px-5 py-3 bg-gray-900 text-white rounded-xl font-medium shadow hover:bg-gray-800 transition-colors">Менторство</NuxtLink>
+            </div>
+            <div v-else class="flex flex-wrap gap-3">
+              <a :href="ctaTelegramHref" target="_blank" rel="noopener noreferrer" @click="trackClick('click_telegram', { from_slug: article?.slug })" class="inline-flex items-center gap-2 px-5 py-3 bg-blue-600 text-white rounded-xl font-medium shadow hover:bg-blue-700 transition-colors">
+                <Icon name="fa-brands:telegram" class="w-5 h-5" /> Написать в Telegram
+              </a>
+              <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" @click="trackClick('click_max', { from_slug: article?.slug })" class="inline-flex items-center px-5 py-3 bg-gray-900 text-white rounded-xl font-medium shadow hover:bg-gray-800 transition-colors">Написать в MAX</a>
+            </div>
+          </div>
+
+          <!-- Об авторе -->
+          <div class="mt-12 pt-8 border-t border-gray-200">
+            <h2 class="text-2xl font-bold text-gray-900 mb-6">Об авторе</h2>
+            <div class="flex flex-col sm:flex-row gap-5 p-6 bg-gray-50 rounded-2xl border border-gray-200">
+              <img src="/main2/portrait-desk.webp" alt="Артём Селифанов — маркетинговый консультант" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0" loading="lazy">
+              <div>
+                <NuxtLink to="/" class="text-xl font-bold text-gray-900 hover:text-violet-700 transition-colors">Артём Селифанов</NuxtLink>
+                <p class="text-sm text-gray-600 leading-relaxed mt-2">
+                  Маркетинговый консультант и контент-стратег, основатель студии веб-разработки Yappie.
+                  Опыт в маркетинге и разработке с 2018 года, 45 000+ аудитории в соцсетях.
+                  Автор деловых сообществ «Бизнес Сетка» и «Нескучный Нетворкинг».
+                </p>
+                <div class="flex flex-wrap gap-3 mt-4">
+                  <a :href="ctaTelegramHref" target="_blank" rel="noopener noreferrer" @click="trackClick('click_telegram', { from_slug: article?.slug, place: 'author_block' })" class="inline-flex items-center gap-2 px-4 py-2.5 bg-blue-600 text-white text-sm font-medium rounded-xl hover:bg-blue-700 transition-colors">
+                    <Icon name="fa-brands:telegram" class="w-4 h-4" /> Написать в Telegram
+                  </a>
+                  <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" target="_blank" rel="noopener noreferrer" @click="trackClick('click_max', { from_slug: article?.slug, place: 'author_block' })" class="inline-flex items-center px-4 py-2.5 bg-gray-900 text-white text-sm font-medium rounded-xl hover:bg-gray-800 transition-colors">Написать в MAX</a>
+                </div>
+              </div>
             </div>
           </div>
 
@@ -371,6 +422,7 @@
               <NuxtLink
                 v-if="ctaGroup === 'A'"
                 to="/consultation/"
+                @click="trackClick('click_service_cta', { from_slug: article?.slug, to: '/consultation/' })"
                 class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
               >
                 Записаться на консультацию
@@ -378,6 +430,7 @@
               <NuxtLink
                 v-else-if="ctaGroup === 'B'"
                 to="/yappie/"
+                @click="trackClick('click_service_cta', { from_slug: article?.slug, to: '/yappie/' })"
                 class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
               >
                 Обсудить разработку
@@ -387,6 +440,7 @@
                   :href="ctaTelegramHref"
                   target="_blank"
                   rel="noopener noreferrer"
+                  @click="trackClick('click_telegram', { from_slug: article?.slug, place: 'sidebar_cta' })"
                   class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
                 >
                   <Icon name="fa-brands:telegram" class="w-5 h-5" />
@@ -396,7 +450,8 @@
                   href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk"
                   target="_blank"
                   rel="noopener noreferrer"
-                  class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-gray-900 text-white rounded-xl hover:bg-gray-800 transition-all font-medium shadow-lg shadow-gray-900/20 hover:shadow-xl hover:shadow-gray-900/30 hover:-translate-y-0.5"
+                  @click="trackClick('click_max', { from_slug: article?.slug, place: 'sidebar_cta' })"
+                  class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-gray-900 text-white rounded-xl hover:bg-gray-800 transition-all font-medium shadow-lg shadow-gray-900/30 hover:shadow-xl hover:shadow-gray-900/30 hover:-translate-y-0.5"
                 >
                   Написать в MAX
                 </a>
@@ -425,6 +480,7 @@ import { articles } from '~/data/blog.js'
 import ArticleTableOfContents from '~/components/blog/ArticleTableOfContents.vue'
 import Footer from '~/components/layout/Footer.vue'
 import { breadcrumbSchema, jsonLd, personSchema, siteUrl } from '~/utils/seo'
+import { trackClick } from '~/utils/analytics'
 
 const route = useRoute()
 
@@ -555,6 +611,12 @@ const faqItems = computed(() => {
   return []
 })
 
+// Число слов текста статьи без HTML — для микроразметки Article
+const wordCount = computed(() => {
+  const text = (article?.content || '').replace(/<[^>]+>/g, ' ').replace(/\s+/g, ' ').trim()
+  return text ? text.split(' ').length : 0
+})
+
 // CTA в сайдбаре по группе кластера статьи:
 // A — контент-маркетинг → /consultation; B — разработка сайтов → /yappie;
 // C — остальные темы → прямые кнопки Telegram + MAX.
@@ -563,6 +625,15 @@ const ctaGroup = computed(() => {
   if (article?.cluster === 'kontent-marketing') return 'A'
   if (article?.cluster && B_CLUSTERS.has(article.cluster)) return 'B'
   return 'C'
+})
+
+// Мобильный CTA (<lg) по кластеру: разработка/ИИ → /services/ + /yappie/;
+// контент/личный бренд/SEO → /consultation/ + /mentorship/; остальные → Telegram/MAX.
+const mobileCtaGroup = computed(() => {
+  const c = article?.cluster || ''
+  if (B_CLUSTERS.has(c) || c === 'iskusstvennyy-intellekt' || c === 'mobilnye-prilozheniya' || c === 'chat-boty') return 'dev'
+  if (['kontent-marketing', 'lichnyy-brend', 'seo', 'monetizatsiya-ekspertnosti'].includes(c)) return 'content'
+  return 'direct'
 })
 
 // Склонение темы в предложном падеже для заголовка «Нужна помощь в …?»
@@ -669,7 +740,10 @@ useHead(() => ({
         description: article.description,
         image: [imageUrl],
         datePublished: article.date,
-        dateModified: article.date,
+        dateModified: article.updated || article.date,
+        articleSection: article.category || article.cluster || undefined,
+        wordCount: wordCount.value || undefined,
+        keywords: article.keywords || undefined,
         author: { ...personSchema, url: `${siteUrl}/` },
         publisher: { '@id': `${siteUrl}/#organization` },
         mainEntityOfPage: { '@type': 'WebPage', '@id': canonicalUrl },

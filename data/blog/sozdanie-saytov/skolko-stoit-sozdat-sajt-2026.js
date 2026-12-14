@@ -93,7 +93,7 @@ export default {
 
 <h2>Когда стоит сначала разобрать задачу</h2>
 
-<p>Если вы пока не понимаете, какой сайт вам нужен, начните не с поиска подрядчика, а с разбора задачи: кто ваш клиент, какое действие вы хотите от него получить, что уже работает в вашем бизнесе. Это дешевле, чем переделывать сайт через полгода. Если хотите разобрать задачу вместе, можно <a href="https://artemselifanov.ru/consultation" target="_blank" rel="noopener noreferrer">записаться на консультацию</a>.</p>
+<p>Если вы пока не понимаете, какой сайт вам нужен, начните не с поиска подрядчика, а с разбора задачи: кто ваш клиент, какое действие вы хотите от него получить, что уже работает в вашем бизнесе. Это дешевле, чем переделывать сайт через полгода. Если хотите разобрать задачу вместе, можно <a href="https://artemselifanov.ru/consultation/" target="_blank" rel="noopener noreferrer">записаться на консультацию</a>.</p>
 
 <h2>Источники</h2>
 
@@ -107,6 +107,6 @@ export default {
 <li>vc.ru, «Честные цены на разработку сайта в 2026 году»: <a href="https://vc.ru/dev/2802478-chestnye-tseny-na-razrabotku-sayta" target="_blank" rel="noopener">https://vc.ru/dev/2802478-chestnye-tseny-na-razrabotku-sayta</a></li>
 </ol>
 
-<p>Внутренние ссылки: <a href="https://artemselifanov.ru/consultation" target="_blank" rel="noopener noreferrer">artemselifanov.ru/consultation</a>, <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a></p>
+<p>Внутренние ссылки: <a href="https://artemselifanov.ru/consultation/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/consultation</a>, <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a></p>
 `,
 }

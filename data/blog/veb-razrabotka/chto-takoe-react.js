@@ -122,7 +122,7 @@ export default {
 
 <p>Если вы делаете сложное интерактивное приложение или хотите пойти в разработку, React разумный выбор. Если нужна простая визитка, вам, скорее всего, хватит инструментов попроще.</p>
 
-<p>Если хотите, чтобы сайт или сервис под ваш проект разработали с учётом этих решений, посмотрите <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Про другие технологии читайте в <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
+<p>Если хотите, чтобы сайт или сервис под ваш проект разработали с учётом этих решений, посмотрите <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Про другие технологии читайте в <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
 
 <h2>Источники</h2>
 

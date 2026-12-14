@@ -169,7 +169,7 @@ useSeoMeta({
   ogTitle: 'Страница не найдена — 404',
   ogDescription: 'Страница не найдена. Вернитесь на главную или посмотрите популярные статьи.',
   ogType: 'error_page',
-  ogUrl: 'https://artemselifanov.ru/404',
+  ogUrl: 'https://artemselifanov.ru/404/',
   twitterCard: 'summary',
   twitterTitle: 'Страница не найдена — 404',
   twitterDescription: 'Страница, которую вы ищете, не существует'
@@ -177,7 +177,7 @@ useSeoMeta({
 
 useHead({
   link: [
-    { rel: 'canonical', href: 'https://artemselifanov.ru/404' }
+    { rel: 'canonical', href: 'https://artemselifanov.ru/404/' }
   ]
 })
 </script>

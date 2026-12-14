@@ -2,7 +2,7 @@
 const tg = 'https://t.me/artemselifanov'
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
 const included = ['АНАЛИЗ БИЗНЕСА И КОНКУРЕНТОВ','МАРКЕТИНГОВАЯ СТРАТЕГИЯ И ПОЗИЦИОНИРОВАНИЕ','КОНТЕНТ-МАРКЕТИНГ И ВЕДЕНИЕ ОДНОЙ СОЦСЕТИ','РАБОТА С САЙТОМ И ТОЧКАМИ КОНВЕРСИИ','ПРИВЛЕЧЕНИЕ АУДИТОРИИ И РЕКЛАМНЫЕ ИНСТРУМЕНТЫ','АВТОМАТИЗАЦИЯ И АНАЛИТИКА']
-useHead({ title: 'Комплексный маркетинг — 125 000 ₽/месяц | Артём Селифанов' })
+useHead({ title: 'Комплексный маркетинг — 125 000 ₽/месяц | Артём Селифанов', link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/services/' }] })
 </script>
 <template><div class="editorial">
   <header class="header"><a class="back-link" href="/main2/">← На главную</a><span>06 // КОМПЛЕКСНЫЙ МАРКЕТИНГ</span></header>

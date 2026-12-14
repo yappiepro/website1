@@ -226,7 +226,7 @@ export default {
 
 <p>Создать сайт с нуля может один человек, без программирования, и на это хватит нескольких недель. Главное не инструмент, а порядок: сначала решения, потом структура и тексты, потом дизайн и запуск. Юридические страницы и аналитика ставятся сразу, а не в конце.</p>
 
-<p>Если хочется не разбираться самому, я и моя команда делаем сайты под ключ. Подробнее на странице <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>.</p>
+<p>Если хочется не разбираться самому, я и моя команда делаем сайты под ключ. Подробнее на странице <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>.</p>
 
 <h2>Источники</h2>
 
@@ -240,6 +240,6 @@ export default {
 <li>Уведомление о cookie и 152-ФЗ: <a href="https://journal.sovcombank.ru/biznesu/zakon-o-personalnih-dannih-152-fz" target="_blank">Совкомбанк Журнал, закон о персональных данных 152-ФЗ</a></li>
 </ol>
 
-<p>Внутренняя ссылка: <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a></p>
+<p>Внутренняя ссылка: <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a></p>
 `,
 }

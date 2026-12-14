@@ -145,7 +145,7 @@ export default {
 
 <p>Создать сайт бесплатно реально, и для теста или визитки этого может хватить. Но бесплатность почти всегда означает поддомен, лимиты, рекламу и риск застрять на платформе. Если сайт нужен, чтобы зарабатывать, лучше заранее посчитать платный вариант, а не ждать, пока бесплатный начнёт мешать.</p>
 
-<p>Если хотите, чтобы сайт собрали под вашу задачу, есть вариант под ключ: <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>. Больше статей про сайты и личный бренд в <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
+<p>Если хотите, чтобы сайт собрали под вашу задачу, есть вариант под ключ: <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>. Больше статей про сайты и личный бренд в <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
 
 <h2>Источники</h2>
 
@@ -159,6 +159,6 @@ export default {
 <li>Триалы и базовые планы у платформ: <a href="https://vc.ru/top-raiting/2325166-konstruktor-saitov-besplatno" target="_blank">vc.ru, конструктор сайтов бесплатно, ТОП-10 в 2026 году</a></li>
 </ol>
 
-<p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog</a></p>
+<p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog</a></p>
 `,
 }

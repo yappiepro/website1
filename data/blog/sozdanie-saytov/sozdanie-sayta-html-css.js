@@ -65,8 +65,8 @@ export default {
     &lt;header&gt;
         &lt;nav&gt;
             &lt;a href="/"&gt;Главная&lt;/a&gt;
-            &lt;a href="/about"&gt;О нас&lt;/a&gt;
-            &lt;a href="/contacts"&gt;Контакты&lt;/a&gt;
+            &lt;a href="/about/"&gt;О нас&lt;/a&gt;
+            &lt;a href="/contacts/"&gt;Контакты&lt;/a&gt;
         &lt;/nav&gt;
     &lt;/header&gt;
 
@@ -130,7 +130,7 @@ export default {
 &lt;a href="https://example.com" target="_blank"&gt;Открыть в новой вкладке&lt;/a&gt;
 
 &lt;!-- Внутренняя ссылка --&gt;
-&lt;a href="/about"&gt;О компании&lt;/a&gt;
+&lt;a href="/about/"&gt;О компании&lt;/a&gt;
 
 &lt;!-- Изображение --&gt;
 &lt;img src="photo.jpg" alt="Описание изображения" width="800" height="600"&gt;

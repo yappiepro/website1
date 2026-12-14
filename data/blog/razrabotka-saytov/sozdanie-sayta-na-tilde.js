@@ -116,7 +116,7 @@ export default {
 
 <p>Tilda хорошо подходит для лендингов, визиток и небольших сайтов. Выбирайте тариф по количеству сайтов и нужному домену, заранее готовьте структуру и тексты, проверяйте форму и мобильную версию до запуска. Если задача выходит за рамки конструктора, переходите на Битрикс или WordPress.</p>
 
-<p>Если хотите, чтобы сайт на Tilda собрали под ключ, посмотрите <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Вопросы по задаче можно обсудить на <a href="https://artemselifanov.ru/consultation" target="_blank" rel="noopener noreferrer">консультации</a>.</p>
+<p>Если хотите, чтобы сайт на Tilda собрали под ключ, посмотрите <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Вопросы по задаче можно обсудить на <a href="https://artemselifanov.ru/consultation/" target="_blank" rel="noopener noreferrer">консультации</a>.</p>
 
 <h2>Источники</h2>
 
@@ -130,6 +130,6 @@ export default {
 <li>vc.ru, «Что такое Tilda: возможности, ограничения и для каких задач она подходит»: <a href="https://vc.ru/design/2905132-tilda-vozmozhnosti-i-ogranicheniya" target="_blank" rel="noopener">https://vc.ru/design/2905132-tilda-vozmozhnosti-i-ogranicheniya</a></li>
 </ol>
 
-<p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/consultation" target="_blank" rel="noopener noreferrer">artemselifanov.ru/consultation</a></p>
+<p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/consultation/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/consultation</a></p>
 `,
 }

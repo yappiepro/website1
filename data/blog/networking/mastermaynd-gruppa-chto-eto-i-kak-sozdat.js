@@ -299,11 +299,11 @@ export default {
 <li>Gladwell, Malcolm. <em>The Tipping Point</em>. Little, Brown and Company, 2000. — о силе малых групп и эффекте «коннекторов».</li>
 <li>Maxwell, John C. <em>The 17 Indisputable Laws of Teamwork</em>. Thomas Nelson, 2001. — о динамике малых групп и принципе синергии.</li>
 <li>Pink, Daniel H. <em>Drive: The Surprising Truth About What Motivates Us</em>. Riverhead Books, 2009. — о внутренней мотивации и автономии, которые поддерживает формат мастермайнда.</li>
-<li>Сайт Артёма Селифанова, раздел «Бизнес Сетка»: <a href="https://artemselifanov.ru/business" target="_blank">artemselifanov.ru/business</a></li>
+<li>Сайт Артёма Селифанова, раздел «Бизнес Сетка»: <a href="https://artemselifanov.ru/business/" target="_blank">artemselifanov.ru/business</a></li>
 </ol>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/kak-razvit-set-kontaktov">Как заводить полезные знакомства: принципы нетворкинга →</a></p>
-<p><strong>Назад:</strong> <a href="/blog">← Все статьи блога</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/kak-razvit-set-kontaktov/">Как заводить полезные знакомства: принципы нетворкинга →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/">← Все статьи блога</a></p>
 </div>`,
 }

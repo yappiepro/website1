@@ -163,7 +163,7 @@ export default {
 
 <p>Продвижение личного бренда в соцсетях это система, а не набор постов. Начните с позиционирования и одной цели, выберите площадку по аудитории, выстройте контент по рубрикам и растите органику регулярно. Платную рекламу подключайте, когда есть что показывать.</p>
 
-<p>Если хочется разобрать свою ситуацию и понять, с чего начать именно вам, посмотрите раздел про сообщество и менторство: <a href="https://artemselifanov.ru/networking" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a>. Про другие темы блога читайте в <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
+<p>Если хочется разобрать свою ситуацию и понять, с чего начать именно вам, посмотрите раздел про сообщество и менторство: <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a>. Про другие темы блога читайте в <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
 
 <h2>Источники</h2>
 
@@ -177,6 +177,6 @@ export default {
 <li>Реклама в Telegram и MAX в 2026 году: <a href="https://secrets.tbank.ru/blogi-kompanij/kak-biznesu-prodvigatsya-v-messendzhere-max/" target="_blank">Т-Банк Журнал, как бизнесу продвигаться в мессенджере MAX</a></li>
 </ol>
 
-<p>Внутренние ссылки: <a href="https://artemselifanov.ru/networking" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a>, <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog</a></p>
+<p>Внутренние ссылки: <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking</a>, <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog</a></p>
 `,
 }

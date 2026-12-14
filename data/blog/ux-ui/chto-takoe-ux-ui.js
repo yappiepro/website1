@@ -97,7 +97,7 @@ export default {
 
 <p>UX отвечает за то, как сайт работает для человека. UI отвечает за то, как это выглядит и ощущается. Для бизнеса важен результат: заявки, продажи, возвращающиеся посетители. Поэтому проверять сайт стоит на людях, а не на личном вкусе.</p>
 
-<p>Если нужен сайт, который собирают с учётом этих этапов, посмотрите <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Про другие темы читайте в <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
+<p>Если нужен сайт, который собирают с учётом этих этапов, посмотрите <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">страницу услуги</a>. Про другие темы читайте в <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">блоге</a>.</p>
 
 <h2>Источники</h2>
 
@@ -110,6 +110,6 @@ export default {
 <li>Sostav, «Трафик дорожает, а UX не в приоритете», 20 октября 2026 (ссылка уточняется)</li>
 </ol>
 
-<p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/blog" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog</a></p>
+<p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/blog/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog</a></p>
 `,
 }

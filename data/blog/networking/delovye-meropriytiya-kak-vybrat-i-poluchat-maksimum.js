@@ -351,12 +351,12 @@ export default {
 <li>Burg, Bob; Mann, John David. <em>The Go-Giver</em>. Portfolio/Penguin, 2007. — о философии ценности в деловых отношениях.</li>
 <li>Misner, Ivan. <em>Networking Like a Pro</em>. Entrepreneur Press, 2010. — практические техники делового нетворкинга от основателя BNI.</li>
 <li>Pink, Daniel H. <em>To Sell Is Human</em>. Riverhead Books, 2012. — о том, как строить контакт и убеждать без давления.</li>
-<li>Сайт Артёма Селифанова, раздел «Нескучный Нетворкинг»: <a href="https://artemselifanov.ru/networking" target="_blank">artemselifanov.ru/networking</a></li>
-<li>Сайт Артёма Селифанова, раздел «Бизнес Сетка»: <a href="https://artemselifanov.ru/business" target="_blank">artemselifanov.ru/business</a></li>
+<li>Сайт Артёма Селифанова, раздел «Нескучный Нетворкинг»: <a href="https://artemselifanov.ru/networking/" target="_blank">artemselifanov.ru/networking</a></li>
+<li>Сайт Артёма Селифанова, раздел «Бизнес Сетка»: <a href="https://artemselifanov.ru/business/" target="_blank">artemselifanov.ru/business</a></li>
 </ol>
 
 <div class="article-nav">
-<p><strong>Читать далее:</strong> <a href="/blog/mastermaynd-gruppa-chto-eto-i-kak-sozdat">Мастермайнд-группа: что это такое и как создать с нуля →</a></p>
-<p><strong>Назад:</strong> <a href="/blog">← Все статьи блога</a></p>
+<p><strong>Читать далее:</strong> <a href="/blog/mastermaynd-gruppa-chto-eto-i-kak-sozdat/">Мастермайнд-группа: что это такое и как создать с нуля →</a></p>
+<p><strong>Назад:</strong> <a href="/blog/">← Все статьи блога</a></p>
 </div>`,
 }

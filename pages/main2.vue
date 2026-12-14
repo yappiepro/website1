@@ -1,7 +1,7 @@
 <script setup>
 import { ref } from 'vue'
 const menu = ref(false)
-const selected = ref('ЗАЯВКА')
+const selected = ref('КОНТЕНТ')
 const details = ref(null)
 const tg = 'https://t.me/artemselifanov'
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
@@ -58,4 +58,5 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .case-image img{width:100%;height:100%;object-fit:cover;display:block}
 @media(max-width:800px){.editorial main>.screen,.editorial main>.contact{width:auto}.editorial .process-axis{height:auto;min-height:0}.process-axis .step{position:relative;left:auto;right:auto;top:auto;width:auto}}
 .editorial .screen h1{font-size:82px;line-height:.94}.editorial .screen h2{font-size:52px;line-height:1.02}@media(max-width:800px){.editorial .screen h1{font-size:50px}.editorial .screen h2{font-size:34px}}@media(max-width:480px){.editorial .screen h1{font-size:42px}.editorial .screen h2{font-size:30px}}
+.editorial #system .flow{justify-content:flex-start;gap:12px}.editorial #system .system-notes{display:none}.editorial main>.system-slider{display:block!important;order:3.1;max-width:1180px;padding-top:0;padding-bottom:24px;border-bottom:0}.editorial main>.system-slider .slider-card{border-top:0}.editorial .flow button{transition:background .2s ease,color .2s ease}.editorial .flow button.chosen{background:#2457ff;border-color:#2457ff;color:#fff}
 </style>

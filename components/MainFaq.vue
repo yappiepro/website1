@@ -13,12 +13,12 @@ const openFaq = ref(0)
 <template>
   <div class="mfaq">
     <div class="mfaq-head">
-      <div class="mfaq-label">FAQ // ЧАСТЫЕ ВОПРОСЫ</div>
+      <div class="mfaq-label">FAQ</div>
       <h2>Частые вопросы</h2>
     </div>
     <div class="mfaq-list">
       <div v-for="(f, i) in faq" :key="f.q" class="mfaq-item">
-        <button type="button" class="mfaq-q" :aria-expanded="openFaq === i" @click="openFaq = openFaq === i ? -1 : i"><span>0{{ i + 1 }} / {{ f.q }}</span><span class="mfaq-toggle">{{ openFaq === i ? '−' : '+' }}</span></button>
+        <button type="button" class="mfaq-q" :aria-expanded="openFaq === i" @click="openFaq = openFaq === i ? -1 : i"><span>{{ f.q }}</span><span class="mfaq-toggle">{{ openFaq === i ? '−' : '+' }}</span></button>
         <p v-if="openFaq === i" class="mfaq-a">{{ f.a }}</p>
       </div>
     </div>

@@ -57,7 +57,7 @@ const hasOverlap = computed(() => cfg.socials.platforms.some(p => socials[p].on)
 const showComplexHint = computed(() => hasOverlap.value && totals.value.monthly > 0)
 
 const shareText = computed(() => {
-  const parts = ['Здравствуйте! Хочу обсудить проект. Собрал состав в калькуляторе на сайте:', '']
+  const parts = ['Привет Артем, я с сайта (калькулятор), хочу обсудить свой проект.', 'Собрал состав в калькуляторе на сайте:', '']
   for (const l of lines.value) {
     const price = [l.once ? `разово ${fmt(l.once)}` : '', l.monthly ? `${fmt(l.monthly)}/мес` : ''].filter(Boolean).join(', ')
     parts.push(`• ${l.name} (${l.detail}) — ${price || 'по запросу'}`)

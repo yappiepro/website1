@@ -132,7 +132,7 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .service-cell:nth-child(2) .svc-arrow,.service-cell:nth-child(4) .svc-arrow{right:22px}
 .cell-05{grid-column:span 2;min-height:132px}
 .service-cell.featured{grid-column:span 2;background:var(--ink);color:#fff;border-radius:10px;border-top:0;margin-top:18px;padding:24px 26px 58px}
-.service-cell.featured:hover{background:#6b4a2f;color:#fff}
+.service-cell.featured:hover{background:#3a3a3a;color:#fff}
 .service-cell.featured .svc-top strong{text-transform:uppercase}
 .service-cell.featured .svc-price{font-weight:700}
 .service-cell.featured .svc-icons{left:26px;bottom:22px;color:#fff}

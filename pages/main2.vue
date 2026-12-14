@@ -41,7 +41,33 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
     <section id="process" class="screen process process-reference"><h2>От анализа<br>до реализации</h2><div class="process-axis"><article v-for="(s,i) in steps" :key="s[0]" :class="'step step-'+i"><b>{{s[0]}}</b><h3>{{s[1]}}</h3><p>{{s[2]}}</p><small><span v-for="item in s[3]" :key="item">• {{item}}</span></small></article><div class="axis-line"></div></div><div class="process-note"><b>КАЖДЫЙ ЭТАП ФИКСИРУЕТСЯ В СОГЛАШЕНИИ //</b><p>Прозрачный процесс, понятные промежуточные итоги и еженедельный контроль ключевых метрик.</p><div class="actions"><a class="black-btn" :href="tg">Обсудить задачу в Telegram →</a><a class="line-btn" :href="max">Написать в MAX</a></div></div></section>
     <section id="faq" class="screen faq"><MainFaq /></section>
     <section id="contacts" class="screen contact"><h2>Давайте обсудим,<br>как привлечь больше<br>клиентов в ваш бизнес</h2><p class="lead">Расскажите о своей задаче. Разберём текущую ситуацию, определим точки роста и обсудим подходящие инструменты продвижения.</p><div class="actions"><a class="black-btn" :href="tg">Обсудить задачу в Telegram →</a><a class="line-btn" :href="max">Написать в MAX →</a></div></section>
-  </main><footer><div class="footer-title">АРТЁМ<br>СЕЛИФАНОВ</div><h2>МАРКЕТИНГ И ЦИФРОВОЕ<br>РАЗВИТИЕ БИЗНЕСА.</h2><div class="footer-grid"><div><b>НАВИГАЦИЯ</b><p v-for="n in nav" :key="n[0]">{{n[0]}} // {{n[1]}}</p></div><div><b>УСЛУГИ И НАПРАВЛЕНИЯ</b><p>Контент-маркетинг и соцсети</p><p>Создание сайтов и посадочных страниц</p><p>SEO-продвижение и аналитика</p><p>Интернет-реклама и автоматизация</p></div></div><div class="contact-lines"><a :href="tg">TELEGRAM →</a><a :href="max">MAX →</a></div><small>© 2026 Артём Селифанов. Маркетинг, стратегия и цифровое развитие бизнеса. / MAIN2</small></footer>
+  </main><footer>
+<div class="ftr-top"><span>— SECTION 08 / ПОДВАЛ САЙТА</span><span class="ftr-line"></span><span>[ КОНЕЦ СТРАНИЦЫ // /MAIN2 ]</span></div>
+<div class="ftr-hero">
+<div>
+<div class="ftr-name">АРТЁМ<br>СЕЛИФАНОВ</div>
+<p class="ftr-sub">МАРКЕТИНГ И ЦИФРОВОЕ<br>РАЗВИТИЕ БИЗНЕСА.</p>
+</div>
+<div class="ftr-contact">
+<div class="ftr-contact-label">СВЯЗАТЬСЯ НАПРЯМУЮ // CONTACT</div>
+<a class="ftr-big" :href="tg" target="_blank" rel="noopener"><b>TELEGRAM →</b><span>t.me/artemselifanov</span></a>
+<a class="ftr-big" :href="max" target="_blank" rel="noopener"><b>MAX →</b><span>max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk</span></a>
+<a class="ftr-row" href="mailto:a9535487323@yandex.ru"><b>EMAIL →</b><span>a9535487323@yandex.ru</span></a>
+<a class="ftr-row" href="tel:+79535487323"><b>ТЕЛЕФОН →</b><span>+7 (953) 548-73-23</span></a>
+<p class="ftr-status"><span class="ftr-dot"></span>На связи • Ответ в течение дня</p>
+</div>
+</div>
+<div class="ftr-cols">
+<div class="ftr-col ftr-col-wide"><h4>РАЗДЕЛЫ САЙТА</h4><div class="ftr-links2">
+<div><a href="/">Главная</a><a href="/networking/">Нескучный Нетворкинг</a><a href="/business/">Бизнес Сетка</a><a href="/yappie/">Веб-разработка</a><a href="/study/">Фокус — Обучение</a><a href="/blog/">Блог</a><a href="/blog/cluster/lichnyy-brend/">Личный бренд</a></div>
+<div><a href="/blog/cluster/monetizatsiya-ekspertnosti/">Монетизация экспертизы</a><a href="/blog/cluster/networking/">Нетворкинг (блог)</a><a href="/services/seo-prodvizhenie/">SEO</a><a href="/services/sozdanie-sajtov/">Создание сайтов</a><a href="/blog/cluster/ux-ui/">UX/UI</a><a href="/mentorship/">Менторство</a><a href="/offer/">Оферта</a></div>
+</div></div>
+<div class="ftr-col"><h4>СООБЩЕСТВА</h4><a href="/networking/">Нескучный Нетворкинг</a><a href="/business/">Бизнес Сетка</a></div>
+<div class="ftr-col"><h4>СОЦСЕТИ</h4><a :href="tg" target="_blank" rel="noopener">Telegram</a><a href="https://www.youtube.com/@artemselifanov" target="_blank" rel="noopener">YouTube</a><a href="https://vk.ru/artselifanov" target="_blank" rel="noopener">VK</a><a href="https://tenchat.ru/artselifanov" target="_blank" rel="noopener">TenChat</a><a href="https://set.ki/ecaPSPa" target="_blank" rel="noopener">Сетка</a><a :href="max" target="_blank" rel="noopener">Max</a></div>
+<div class="ftr-col"><h4>ДОКУМЕНТЫ И РЕКВИЗИТЫ</h4><p>Артем Селифанов</p><p>ИП Селифанов А.В.</p><p>ОГРНИП: 323100000003767</p><p>ИНН: 100123594893</p><a href="/privacy/">Политика конфиденциальности</a><a href="/offer/">Договор оферты</a><a href="/cookie/">Cookie политика</a></div>
+</div>
+<div class="ftr-bottom"><span>© 2026 Артем Селифанов. Все права защищены.</span><span><a href="/privacy/">Политика конфиденциальности</a> • <a href="/offer/">Договор оферты</a> • <a href="/cookie/">Cookie политика</a> • SWISS EDITORIAL SYSTEM /MAIN2</span></div>
+</footer>
 </div></template>
 <style scoped>
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
@@ -181,4 +207,30 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .black-btn:hover{background:#2b2b2b}.line-btn:hover{background:#f0f0ee}.text-btn:hover{opacity:.7}
 @media(max-width:800px){.editorial #system>.system-slider{width:100vw;max-width:none;margin-left:calc(50% - 50vw)}}
 .svc-price{white-space:normal;text-align:right;max-width:62%}
+footer{padding:6px 0 0}
+.ftr-top{display:flex;align-items:center;gap:18px;font-size:11px;letter-spacing:.06em;font-weight:600;padding:20px 0 4px}
+.ftr-line{flex:1;border-top:1px solid var(--ink)}
+.ftr-hero{display:grid;grid-template-columns:1.05fr .95fr;gap:48px;padding:30px 0 42px}
+.ftr-name{font-size:clamp(54px,8.5vw,112px);line-height:.96;font-weight:800;letter-spacing:-.02em}
+.ftr-sub{font-size:19px;font-weight:800;line-height:1.3;margin:22px 0 0}
+.ftr-contact{border-top:1px solid var(--ink);padding-top:16px}
+.ftr-contact-label{font-size:11px;font-weight:700;letter-spacing:.06em;margin-bottom:4px}
+.ftr-contact a{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
+.ftr-big b{font-size:25px;font-weight:800;white-space:nowrap}
+.ftr-big span{font-size:14px;color:#333;overflow-wrap:anywhere}
+.ftr-row b{font-size:14px;font-weight:700;white-space:nowrap}
+.ftr-row span{font-size:14px}
+.ftr-status{font-size:12px;color:var(--muted);margin:14px 0 0;display:flex;align-items:center;gap:8px}
+.ftr-dot{width:7px;height:7px;border-radius:50%;background:#3aa655;display:inline-block;flex:none}
+.ftr-cols{display:grid;grid-template-columns:2fr 1fr 1fr 1.15fr;border-top:1px solid var(--ink)}
+.ftr-col{padding:22px 22px 20px 24px}
+.ftr-col:first-child{padding-left:0}
+.ftr-col+.ftr-col{border-left:1px solid var(--line)}
+.ftr-col h4{font-size:12px;font-weight:800;letter-spacing:.05em;margin:0 0 16px}
+.ftr-col a{display:block;font-size:14px;line-height:1.9;color:var(--ink);text-decoration:none}
+.ftr-col p{font-size:14px;line-height:1.9;margin:0}
+.ftr-links2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+.ftr-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding:18px 0 26px;font-size:12px;color:var(--muted)}
+.ftr-bottom a{color:var(--muted);text-decoration:none}
+@media(max-width:800px){.ftr-hero{grid-template-columns:1fr;gap:34px;padding-bottom:30px}.ftr-name{font-size:13vw}.ftr-cols{grid-template-columns:1fr 1fr}.ftr-col{padding:20px 16px 16px 0}.ftr-col:nth-child(even){border-left:1px solid var(--line);padding-left:16px}.ftr-col:nth-child(3){border-left:0;padding-left:0}.ftr-links2{gap:16px}.ftr-big b{font-size:21px}.ftr-bottom{flex-direction:column;gap:8px}}
 </style>

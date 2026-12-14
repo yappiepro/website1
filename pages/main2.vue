@@ -177,4 +177,5 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .step-1:after{left:129px;top:287px}
 .step-2:after{left:129px;top:-88px}
 .step-3:after{right:auto;left:129px;top:-398px}
+.hero .actions{margin-top:32px}
 </style>

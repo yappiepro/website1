@@ -137,7 +137,7 @@ useHead({ title: 'Комплексный маркетинг — 125 000 ₽/ме
   </footer>
 </div></template>
 <style scoped>
-.editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#2457ff;background:#f2f2ee;color:var(--ink);font-family:Manrope,Arial,sans-serif}
+.editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#2457ff;background:#fff;color:var(--ink);font-family:Manrope,Arial,sans-serif}
 .header{max-width:1180px;margin:auto;position:relative;height:72px;border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:12px}
 .brand{font-weight:800;color:inherit;text-decoration:none;line-height:1.4}
 .brand span{display:block;font-weight:400;color:#666}

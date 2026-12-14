@@ -170,4 +170,11 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 .svc-list span{display:block;font-size:12px;line-height:1.55}
 .stat-wide{grid-column:span 2}
 @media(max-width:800px){.proof-strip{grid-template-columns:1fr 1fr}.proof-item{border-bottom:1px solid var(--line)}.case-metrics b{font-size:28px}}
+.axis-line:before,.axis-line:after{top:0;transform:translateY(-50%);line-height:1}
+.axis-line:before{left:0}
+.axis-line:after{right:0}
+.step-0:after{right:auto;left:129px;top:562px}
+.step-1:after{left:129px;top:287px}
+.step-2:after{left:129px;top:-88px}
+.step-3:after{right:auto;left:129px;top:-398px}
 </style>

@@ -10,7 +10,7 @@ const socials = reactive(Object.fromEntries(cfg.socials.platforms.map(p => [p, {
 const botType = ref('')
 const ads = reactive(cfg.ads.systems.map(name => ({ name, on: false, campaigns: cfg.ads.campaignsRange.default })))
 const adBudget = ref(cfg.ads.budgetRange.default)
-const channels = reactive({ createTg: false, createMax: false, maintain: false, posts: cfg.channels.postsRange.default })
+const channels = reactive({ createTg: false, createMax: false, packVk: false })
 const site = reactive({ type: '', screens: cfg.site.landing.range.default, pages: cfg.site.multipage.range.default, products: cfg.site.shop.range.default, extras: Object.fromEntries(cfg.site.shopExtras.map(e => [e.id, false])) })
 const seo = reactive({ type: '', pages: cfg.seo.pagesRange.default })
 const copied = ref(false)
@@ -30,11 +30,7 @@ const lines = computed(() => {
   }
   if (channels.createTg) out.push({ name: 'Канал Telegram', detail: 'Создание и оформление', once: cfg.channels.createPrice, monthly: 0 })
   if (channels.createMax) out.push({ name: 'Канал MAX', detail: 'Создание и оформление', once: cfg.channels.createPrice, monthly: 0 })
-  if (channels.maintain) {
-    const count = Math.max(1, (channels.createTg ? 1 : 0) + (channels.createMax ? 1 : 0))
-    const per = cfg.channels.monthlyBase + Math.max(0, channels.posts - cfg.channels.basePosts) * cfg.channels.extraPostMonthly
-    out.push({ name: 'Ведение канала', detail: `${count} кан., ${channels.posts} публикаций/мес`, once: 0, monthly: count * per })
-  }
+  if (channels.packVk) out.push({ name: 'Сообщество ВКонтакте', detail: 'Оформление и упаковка', once: cfg.channels.createPrice, monthly: 0 })
   if (site.type === 'landing') {
     out.push({ name: 'Лендинг', detail: `${site.screens} экранов`, once: cfg.site.landing.base + Math.max(0, site.screens - cfg.site.landing.baseScreens) * cfg.site.landing.perScreen, monthly: 0 })
   } else if (site.type === 'multipage') {
@@ -57,7 +53,7 @@ const totals = computed(() => ({
   budget: ads.some(a => a.on) ? adBudget.value : 0,
 }))
 
-const hasOverlap = computed(() => cfg.socials.platforms.some(p => socials[p].on) || ads.some(a => a.on) || seo.type !== '' || channels.maintain)
+const hasOverlap = computed(() => cfg.socials.platforms.some(p => socials[p].on) || ads.some(a => a.on) || seo.type !== '' || channels.createTg || channels.createMax || channels.packVk)
 const showComplexHint = computed(() => hasOverlap.value && totals.value.monthly > 0)
 
 const shareText = computed(() => {
@@ -77,7 +73,7 @@ function reset() {
   botType.value = ''
   for (const a of ads) { a.on = false; a.campaigns = cfg.ads.campaignsRange.default }
   adBudget.value = cfg.ads.budgetRange.default
-  channels.createTg = false; channels.createMax = false; channels.maintain = false; channels.posts = cfg.channels.postsRange.default
+  channels.createTg = false; channels.createMax = false; channels.packVk = false
   site.type = ''; site.screens = cfg.site.landing.range.default; site.pages = cfg.site.multipage.range.default; site.products = cfg.site.shop.range.default
   for (const e of cfg.site.shopExtras) site.extras[e.id] = false
   seo.type = ''; seo.pages = cfg.seo.pagesRange.default
@@ -144,16 +140,12 @@ async function copyText() {
           </div>
         </section>
         <section class="calc-group">
-          <div class="calc-group-head"><span class="calc-num">04</span><h3>Мессенджеры и каналы</h3></div>
+          <div class="calc-group-head"><span class="calc-num">04</span><h3>Упаковка и запуск площадок с нуля</h3></div>
+          <p class="calc-hint">Разовая работа: оформление сообщества ВКонтакте, создание и настройка каналов Telegram и MAX. Ведение и контент публикуются в шаге 01.</p>
           <div class="chips">
+            <button type="button" class="chip" :class="{ on: channels.packVk }" :aria-pressed="channels.packVk" @click="channels.packVk = !channels.packVk">Сообщество ВКонтакте — оформить</button>
             <button type="button" class="chip" :class="{ on: channels.createTg }" :aria-pressed="channels.createTg" @click="channels.createTg = !channels.createTg">Канал Telegram — создать</button>
             <button type="button" class="chip" :class="{ on: channels.createMax }" :aria-pressed="channels.createMax" @click="channels.createMax = !channels.createMax">Канал MAX — создать</button>
-            <button type="button" class="chip" :class="{ on: channels.maintain }" :aria-pressed="channels.maintain" @click="channels.maintain = !channels.maintain">Ведение канала</button>
-          </div>
-          <div v-show="channels.maintain" class="range-row">
-            <span>Публикаций в месяц</span>
-            <input v-model.number="channels.posts" type="range" :min="cfg.channels.postsRange.min" :max="cfg.channels.postsRange.max" :step="cfg.channels.postsRange.step" aria-label="Публикации в канале">
-            <b>{{ channels.posts }}</b>
           </div>
         </section>
         <section class="calc-group">
@@ -221,7 +213,7 @@ async function copyText() {
           <a href="/services/kompleksnyj-marketing/">Подробнее о комплексном маркетинге →</a>
         </div>
         <div class="calc-cta">
-          <a class="calc-tg" :href="tgHref" target="_blank" rel="noopener">Обсудить мой проект</a>
+          <a class="calc-tg" :href="tgHref" target="_blank" rel="noopener">Обсудить задачу в Telegram</a>
           <a class="calc-line-btn" :href="maxUrl" target="_blank" rel="noopener">Обсудить в MAX</a>
           <div class="calc-cta-row">
             <button type="button" class="calc-copy" @click="copyText">{{ copied ? 'Скопировано ✓' : 'Скопировать расчёт' }}</button>
@@ -287,4 +279,5 @@ async function copyText() {
 @media(max-width:1000px){.opts{grid-template-columns:1fr 1fr}}
 @media(max-width:900px){.calc-grid{grid-template-columns:1fr}.calc-result{position:static}}
 @media(max-width:600px){.calc-head h2{font-size:32px}.opts{grid-template-columns:1fr}.range-row{flex-wrap:wrap}.range-row span{flex:1 0 100%}.range-row b{flex:0 0 auto}}
+.calc-line-price,.calc-totals,.calc-num,.range-row b{font-variant-numeric:tabular-nums}
 </style>

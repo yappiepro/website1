@@ -33,6 +33,7 @@ const pages = [
   { path: '/mentorship', priority: '0.8', changefreq: 'weekly' },
   { path: '/knowledge', priority: '0.8', changefreq: 'weekly' },
   { path: '/mice', priority: '0.8', changefreq: 'weekly' },
+  { path: '/services', priority: '0.8', changefreq: 'weekly' },
   { path: '/networking-rules', priority: '0.6', changefreq: 'monthly' },
   ...knowledgeRoutes.map((path) => ({ path, priority: '0.7', changefreq: 'weekly' })),
   ...knowledgePostRoutes.map((path) => ({ path, priority: '0.6', changefreq: 'weekly' })),

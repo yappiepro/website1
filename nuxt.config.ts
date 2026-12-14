@@ -165,6 +165,7 @@ export default defineNuxtConfig({
         '/part2',
         '/part3',
         '/mice',
+        '/services',
         ...knowledgeRoutes,
         ...knowledgePostRoutes,
         ...blogClusters,

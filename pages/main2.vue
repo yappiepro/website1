@@ -50,11 +50,10 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 </div>
 <div class="ftr-contact">
 <div class="ftr-contact-label">СВЯЗАТЬСЯ НАПРЯМУЮ // CONTACT</div>
-<a class="ftr-big" :href="tg" target="_blank" rel="noopener"><b>TELEGRAM →</b></a>
-<a class="ftr-big" :href="max" target="_blank" rel="noopener"><b>MAX →</b></a>
-<a class="ftr-row" href="mailto:a9535487323@yandex.ru"><b>EMAIL →</b><span>a9535487323@yandex.ru</span></a>
-<a class="ftr-row" href="tel:+79535487323"><b>ТЕЛЕФОН →</b><span>+7 (953) 548-73-23</span></a>
-<p class="ftr-status"><span class="ftr-dot"></span>На связи • Ответ в течение дня</p>
+<a class="ftr-big" :href="tg" target="_blank" rel="noopener"><b>TELEGRAM</b></a>
+<a class="ftr-big" :href="max" target="_blank" rel="noopener"><b>MAX</b></a>
+<a class="ftr-row" href="mailto:a9535487323@yandex.ru"><b>EMAIL</b><span>a9535487323@yandex.ru</span></a>
+<a class="ftr-row" href="tel:+79535487323"><span>+7 (953) 548-73-23</span></a>
 </div>
 </div>
 <div class="ftr-cols">
@@ -66,7 +65,7 @@ const openCase = (i) => { details.value = details.value === i ? null : i }
 <div class="ftr-col"><h4>СОЦСЕТИ</h4><a :href="tg" target="_blank" rel="noopener">Telegram</a><a href="https://www.youtube.com/@artemselifanov" target="_blank" rel="noopener">YouTube</a><a href="https://vk.ru/artselifanov" target="_blank" rel="noopener">VK</a><a href="https://tenchat.ru/artselifanov" target="_blank" rel="noopener">TenChat</a><a href="https://set.ki/ecaPSPa" target="_blank" rel="noopener">Сетка</a><a :href="max" target="_blank" rel="noopener">Max</a></div>
 <div class="ftr-col"><h4>ДОКУМЕНТЫ И РЕКВИЗИТЫ</h4><p>Артем Селифанов</p><p>ИП Селифанов А.В.</p><p>ОГРНИП: 323100000003767</p><p>ИНН: 100123594893</p><a href="/privacy/">Политика конфиденциальности</a><a href="/offer/">Договор оферты</a><a href="/cookie/">Cookie политика</a></div>
 </div>
-<div class="ftr-bottom"><span>© 2026 Артем Селифанов. Все права защищены.</span><span><a href="/privacy/">Политика конфиденциальности</a> • <a href="/offer/">Договор оферты</a> • <a href="/cookie/">Cookie политика</a> • SWISS EDITORIAL SYSTEM /MAIN2</span></div>
+<div class="ftr-bottom"><span>© 2026 Артем Селифанов. Все права защищены.</span><span><a href="/privacy/">Политика конфиденциальности</a> • <a href="/offer/">Договор оферты</a> • <a href="/cookie/">Cookie политика</a></span></div>
 </footer>
 </div></template>
 <style scoped>

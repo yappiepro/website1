@@ -147,6 +147,15 @@
         </div>
       </div>
 
+      <nav aria-label="Кластеры блога" class="max-w-4xl mx-auto mt-10 flex flex-wrap justify-center gap-2">
+        <a href="/blog/cluster/lichnyy-brend/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Личный бренд</a>
+        <a href="/blog/cluster/monetizatsiya-ekspertnosti/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Монетизация экспертизы</a>
+        <a href="/blog/cluster/networking/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Нетворкинг</a>
+        <a href="/blog/cluster/seo/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">SEO</a>
+        <a href="/blog/cluster/sozdanie-saytov/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Создание сайтов</a>
+        <a href="/blog/cluster/ux-ui/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">UX/UI</a>
+      </nav>
+
       <div class="mt-12 pt-8 border-t border-gray-200 text-center">
         <p class="text-sm text-gray-500 mb-2">
           Остались вопросы? <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="text-violet-600 hover:text-violet-700 font-medium">Напишите в Telegram</a>
@@ -165,7 +174,7 @@ const isMobileMenuOpen = ref(false)
 useSeoMeta({
   title: 'Страница не найдена — 404 | Артём Селифанов',
   description: 'Страница, которую вы ищете, не существует. Вернитесь на главную или посмотрите популярные статьи блога.',
-  robots: 'noindex, follow',
+  robots: 'noindex, nofollow',
   ogTitle: 'Страница не найдена — 404',
   ogDescription: 'Страница не найдена. Вернитесь на главную или посмотрите популярные статьи.',
   ogType: 'error_page',

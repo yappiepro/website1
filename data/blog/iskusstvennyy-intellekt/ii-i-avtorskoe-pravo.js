@@ -172,5 +172,6 @@ export default {
     <li><a href="https://sustainabletechpartner.com/topics/ai/generative-ai-lawsuit-timeline/" target="_blank" rel="noopener noreferrer">Generative AI Lawsuits Timeline — Sustainable Tech Partner</a> — хронология исков против ИИ-компаний</li>
     </ol>
     <p><em>Статья носит информационный характер и не является юридической консультацией. Актуальна на апрель 2026 года. Законодательство и судебная практика в области ИИ меняются быстро — для конкретных ситуаций обращайтесь к профильным юристам.</em></p>
-  `
+      <p>Если тема касается командной работы над продуктом, полезно понимать базовые методологии: в статье <a href="/blog/chto-takoe-agile-i-scrum/">«Что такое Agile и Scrum»</a> разложены роли, спринты и артефакты простыми словами.</p>
+`
 }

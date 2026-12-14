@@ -297,9 +297,14 @@
             </div>
           </div>
 
-          <!-- Блок «Читать также» -->
+          <!-- Блок «Читайте также» -->
           <div v-if="relatedArticles.length > 0" class="mt-12 pt-8 border-t border-gray-200">
-            <h2 class="text-2xl font-bold text-gray-900 mb-6">Читать также</h2>
+            <div class="flex flex-wrap items-baseline justify-between gap-2 mb-6">
+              <h2 class="text-2xl font-bold text-gray-900">Читайте также</h2>
+              <NuxtLink :to="`/blog/cluster/${article.cluster}/`" class="text-sm font-semibold text-violet-600 hover:text-violet-700">
+                Все статьи кластера «{{ getClusterName(article.cluster) }}» →
+              </NuxtLink>
+            </div>
             <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
               <NuxtLink
                 v-for="related in relatedArticles"
@@ -414,7 +419,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { formatDate, getRelatedArticles } from '~/data/blog-meta.js'
+import { formatDate, getClusterName, getRelatedArticles } from '~/data/blog-meta.js'
 import { loadArticleBySlug } from '~/data/blog-loaders.js'
 import { articles } from '~/data/blog.js'
 import ArticleTableOfContents from '~/components/blog/ArticleTableOfContents.vue'
@@ -598,7 +603,7 @@ const relatedArticles = computed(() => {
   if (!article) {
     return []
   }
-  return getRelatedArticles(article.slug, article.cluster, 3)
+  return getRelatedArticles(article.slug, article.cluster, 4)
 })
 
 // Популярные статьи (3 статьи, исключая текущую)

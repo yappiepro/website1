@@ -45,6 +45,15 @@ const articlesMeta = fullArticles.map((article) => ({
   imageAlt: article.imageAlt || null
 }))
 
+// Входящие контекстные ссылки из контента статей — приоритет перелинковки
+// «Читайте также» отдаётся статьям с наименьшим числом входящих ссылок.
+const inboundCounts = {}
+for (const a of fullArticles) {
+  for (const m of (a.content || '').matchAll(/href="\/blog\/([a-z0-9-]+)\/?"/g)) {
+    inboundCounts[m[1]] = (inboundCounts[m[1]] || 0) + 1
+  }
+}
+
 const metaOutput = `// Этот файл сгенерирован скриптом scripts/gen-blog-meta.mjs
 // Не редактируйте вручную — правьте исходные статьи и перегенерируйте файл.
 
@@ -53,6 +62,8 @@ export const articles = ${JSON.stringify(articlesMeta, null, 2)}
 export const clusterNames = ${JSON.stringify(clusterNames, null, 2)}
 
 export const clusterColors = ${JSON.stringify(clusterColors, null, 2)}
+
+export const inboundCounts = ${JSON.stringify(inboundCounts)}
 
 export function getArticleBySlug(slug) {
   return articles.find(a => a.slug === slug)
@@ -95,9 +106,10 @@ export function getRandomArticles(count = 10) {
   return shuffled.slice(0, count)
 }
 
-export function getRelatedArticles(currentSlug, cluster, limit = 3) {
+export function getRelatedArticles(currentSlug, cluster, limit = 4) {
   return articles
     .filter(a => a.slug !== currentSlug && a.cluster === cluster)
+    .sort((a, b) => ((inboundCounts[a.slug] || 0) - (inboundCounts[b.slug] || 0)) || (new Date(b.date || 0) - new Date(a.date || 0)))
     .slice(0, limit)
 }
 

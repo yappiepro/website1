@@ -144,5 +144,6 @@ export default {
     <ol><li><strong>Исследование «Как предприниматели выбирают консультантов и экспертов», HeadHunter Research, 2024</strong> — данные о роли репутации и рекомендаций при выборе специалиста.</li></ol>
     <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Нескучный Нетворкинг — сообщество для развития личного бренда.</strong> <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking/</a></li></ol>
-  `
+      <p>Эта тема напрямую связана с продажами услуг: пошаговая стратегия — в материале <a href="/blog/kak-prodat-svoi-uslugi/">«Как продавать свои услуги»</a>.</p>
+`
 }

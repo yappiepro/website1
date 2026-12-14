@@ -1,6 +1,5 @@
 import { articles } from '../data/blog.js'
-import { topics } from '../data/knowledge/topics.js'
-import { readFileSync, writeFileSync } from 'fs'
+import { writeFileSync } from 'fs'
 import { fileURLToPath } from 'url'
 import { dirname, join } from 'path'
 
@@ -15,14 +14,9 @@ const blogClusters = Array.from(
   new Set(articles.map((article) => article.cluster).filter(Boolean))
 ).map((cluster) => `/blog/cluster/${cluster}`)
 
-const knowledgeRoutes = topics.map((topic) => `/knowledge/${topic.slug}`)
-const postsData = JSON.parse(readFileSync(new URL('../data/knowledge/posts-data.json', import.meta.url), 'utf-8'))
-const knowledgePostRoutes = postsData
-  .map((post) => post?.id)
-  .filter((id) => id !== null && id !== undefined)
-  .map((id) => `/knowledge/post/${id}`)
-
 // Страницы
+// Раздел /knowledge/ намеренно исключён из sitemap: страницы закрыты noindex,follow,
+// чтобы не размывать краулинговый бюджет (ссылки с них продолжают передавать вес на /blog/).
 const pages = [
   { path: '/', priority: '1.0', changefreq: 'daily' },
   { path: '/networking', priority: '0.8', changefreq: 'weekly' },
@@ -31,12 +25,10 @@ const pages = [
   { path: '/study', priority: '0.8', changefreq: 'weekly' },
   { path: '/consultation', priority: '0.8', changefreq: 'weekly' },
   { path: '/mentorship', priority: '0.8', changefreq: 'weekly' },
-  { path: '/knowledge', priority: '0.8', changefreq: 'weekly' },
   { path: '/mice', priority: '0.8', changefreq: 'weekly' },
   { path: '/services', priority: '0.8', changefreq: 'weekly' },
+  { path: '/offer', priority: '0.8', changefreq: 'weekly' },
   { path: '/networking-rules', priority: '0.6', changefreq: 'monthly' },
-  ...knowledgeRoutes.map((path) => ({ path, priority: '0.7', changefreq: 'weekly' })),
-  ...knowledgePostRoutes.map((path) => ({ path, priority: '0.6', changefreq: 'weekly' })),
 ]
 
 // Блог

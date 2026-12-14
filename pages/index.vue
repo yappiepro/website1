@@ -873,18 +873,18 @@
             </NuxtLink>
 
             <NuxtLink
-              to="/knowledge/"
+              to="/blog/cluster/lichnyy-brend/"
               class="card-animate delay-300 group p-8 bg-white border-2 border-gray-200 rounded-[2rem] hover:border-orange-300 hover:shadow-xl transition-all hover:-translate-y-2"
             >
               <div class="w-16 h-16 bg-gray-100 rounded-2xl flex items-center justify-center mb-6">
                 <Icon name="fa-solid:book-open" class="w-8 h-8 text-gray-700" />
               </div>
-              <h3 class="text-2xl font-bold mb-3">База знаний</h3>
+              <h3 class="text-2xl font-bold mb-3">Личный бренд</h3>
               <p class="text-sm text-gray-600 leading-relaxed mb-6">
-                220+ постов о личном бренде, контенте и продвижении
+                Статьи кластера: личный бренд, позиционирование и монетизация экспертизы
               </p>
               <div class="flex items-center gap-2 text-xs font-bold uppercase tracking-wide">
-                <span>Изучить материалы</span>
+                <span>Читать статьи кластера</span>
                 <Icon
                   name="fa-solid:arrow-right"
                   class="w-4 h-4 transition-transform group-hover:translate-x-2"
@@ -892,6 +892,21 @@
               </div>
             </NuxtLink>
           </div>
+
+          <nav aria-label="Кластеры блога и услуги" class="flex flex-wrap items-center justify-center gap-2 mt-8">
+            <NuxtLink to="/blog/" class="px-4 py-2 bg-violet-600 text-white text-sm font-bold rounded-full hover:bg-violet-700 transition-colors">Блог — все статьи</NuxtLink>
+            <NuxtLink to="/blog/cluster/lichnyy-brend/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Личный бренд</NuxtLink>
+            <NuxtLink to="/blog/cluster/monetizatsiya-ekspertnosti/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Монетизация экспертизы</NuxtLink>
+            <NuxtLink to="/blog/cluster/networking/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Нетворкинг</NuxtLink>
+            <NuxtLink to="/blog/cluster/seo/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">SEO</NuxtLink>
+            <NuxtLink to="/blog/cluster/sozdanie-saytov/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Создание сайтов</NuxtLink>
+            <NuxtLink to="/blog/cluster/ux-ui/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">UX/UI</NuxtLink>
+            <NuxtLink to="/mentorship/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Менторство</NuxtLink>
+            <NuxtLink to="/offer/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Оферта</NuxtLink>
+            <NuxtLink to="/networking/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Нетворкинг</NuxtLink>
+            <NuxtLink to="/study/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Обучение</NuxtLink>
+            <NuxtLink to="/yappie/" class="px-4 py-2 bg-gray-100 text-gray-800 text-sm font-semibold rounded-full hover:bg-gray-200 transition-colors">Веб-разработка</NuxtLink>
+          </nav>
 
           <!-- Секция 3: Полный цикл -->
           <div class="py-12 border-t border-gray-100 animate-on-scroll">

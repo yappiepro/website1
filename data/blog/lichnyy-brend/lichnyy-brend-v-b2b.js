@@ -159,5 +159,6 @@ export default {
     <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Как обоснованно повышать цены на свои услуги.</strong> <a href="https://artemselifanov.ru/blog/tsena-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/tsena-eksperta/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Бизнес Сетка — закрытый клуб и мастермайнд для предпринимателей.</strong> <a href="https://artemselifanov.ru/business/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/business/</a></li></ol>
-  `
+      <p>Эта тема напрямую связана с продажами услуг: пошаговая стратегия — в материале <a href="/blog/kak-prodat-svoi-uslugi/">«Как продавать свои услуги»</a>.</p>
+`
 }

@@ -140,5 +140,6 @@ export default {
     <li><a href="https://intuitionlabs.ai/articles/anthropic-claude-4-llm-evolution" target="_blank" rel="noopener noreferrer">Anthropic Claude 4 Evolution — IntuitionLabs</a> — контекст развития моделей</li>
     </ol>
     <p><em>Статья написана в апреле 2026 года. Рынок ИИ обновляется ежемесячно — проверяйте актуальные данные на <a href="https://lmarena.ai" target="_blank" rel="noopener noreferrer">lmarena.ai</a> и <a href="https://lmcouncil.ai" target="_blank" rel="noopener noreferrer">lmcouncil.ai</a>.</em></p>
-  `
+      <p>Если тема касается командной работы над продуктом, полезно понимать базовые методологии: в статье <a href="/blog/chto-takoe-agile-i-scrum/">«Что такое Agile и Scrum»</a> разложены роли, спринты и артефакты простыми словами.</p>
+`
 }

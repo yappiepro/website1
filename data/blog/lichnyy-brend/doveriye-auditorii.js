@@ -160,5 +160,6 @@ export default {
     <ol><li>Артём Селифанов. <strong>Личный бренд в соцсетях: с чего начать.</strong> <a href="https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Как обоснованно повышать цены на свои услуги.</strong> <a href="https://artemselifanov.ru/blog/tsena-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/tsena-eksperta/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Нескучный Нетворкинг — сообщество для личного бренда.</strong> <a href="https://artemselifanov.ru/networking/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/networking/</a></li></ol>
-  `
+      <p>Эта тема напрямую связана с продажами услуг: пошаговая стратегия — в материале <a href="/blog/kak-prodat-svoi-uslugi/">«Как продавать свои услуги»</a>.</p>
+`
 }

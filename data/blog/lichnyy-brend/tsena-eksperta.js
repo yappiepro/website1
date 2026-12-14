@@ -150,5 +150,6 @@ export default {
     <ol><li>Артём Селифанов. <strong>Позиционирование эксперта: как найти нишу.</strong> <a href="https://artemselifanov.ru/blog/pozitsionirovanie-eksperta/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/pozitsionirovanie-eksperta/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Как стать экспертом в нише: путь от специалиста к признанному авторитету.</strong> <a href="https://artemselifanov.ru/blog/ekspert-v-niche/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/ekspert-v-niche/</a></li></ol>
     <ol><li>Артём Селифанов. <strong>Личный бренд в соцсетях: с чего начать.</strong> <a href="https://artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/blog/lichnyy-brend-v-socsetyah/</a></li></ol>
-  `
+      <p>Эта тема напрямую связана с продажами услуг: пошаговая стратегия — в материале <a href="/blog/kak-prodat-svoi-uslugi/">«Как продавать свои услуги»</a>.</p>
+`
 }

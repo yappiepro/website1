@@ -446,5 +446,6 @@ export default {
     </ol>
     
     <p><em>Статья актуальна на апрель 2026 года. Тарифы и возможности GigaChat обновляются — актуальные цены проверяйте на <a href="https://developers.sber.ru/portal/products/gigachat" target="_blank" rel="noopener noreferrer">developers.sber.ru</a>.</em></p>
-  `
+      <p>Смежная тема: разработка без кода — см. материал <a href="/blog/chto-takoe-nocode/">«Что такое no-code и low-code»</a>: когда продуктовые гипотезы быстрее проверять без запуска классической разработки.</p>
+`
 }

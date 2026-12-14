@@ -1201,10 +1201,10 @@ function toggleFaq(index) {
                 сложному. Никакой воды, только практика и реальный опыт.
               </p>
               <NuxtLink
-                href="/knowledge/"
+                href="/blog/cluster/networking/"
                 class="inline-flex items-center gap-3 px-8 py-4 bg-[#EA6D3A] hover:bg-[#EA6D3A]/90 text-white font-bold rounded-xl transition-all text-lg"
               >
-                <span>ПОГРУЗИТЬСЯ В БАЗУ ЗНАНИЙ</span>
+                <span>ЧИТАТЬ СТАТЬИ О НЕТВОРКИНГЕ</span>
                 <ArrowRight class="w-5 h-5" />
               </NuxtLink>
             </div>

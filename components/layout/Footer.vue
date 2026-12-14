@@ -56,6 +56,46 @@
                   Блог
                 </NuxtLink>
               </li>
+              <li>
+                <NuxtLink to="/blog/cluster/lichnyy-brend/" class="transition-colors" :class="linkColor">
+                  Личный бренд
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/blog/cluster/monetizatsiya-ekspertnosti/" class="transition-colors" :class="linkColor">
+                  Монетизация экспертизы
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/blog/cluster/networking/" class="transition-colors" :class="linkColor">
+                  Нетворкинг (блог)
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/blog/cluster/seo/" class="transition-colors" :class="linkColor">
+                  SEO
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/blog/cluster/sozdanie-saytov/" class="transition-colors" :class="linkColor">
+                  Создание сайтов
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/blog/cluster/ux-ui/" class="transition-colors" :class="linkColor">
+                  UX/UI
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/mentorship/" class="transition-colors" :class="linkColor">
+                  Менторство
+                </NuxtLink>
+              </li>
+              <li>
+                <NuxtLink to="/offer/" class="transition-colors" :class="linkColor">
+                  Оферта
+                </NuxtLink>
+              </li>
             </ul>
           </div>
 

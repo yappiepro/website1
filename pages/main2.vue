@@ -243,15 +243,18 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 .editorial main>#quiz{order:3}.editorial main>#system{order:4}.editorial main>#cases{order:5}.editorial main>#case-detail{order:6}.editorial main>#services{order:7}.editorial main>#calculator{order:8}.editorial main>.social-platforms{order:9}.editorial main>#about{order:10}.editorial main>#process{order:11}.editorial main>#faq{order:12}.editorial main>#contacts{order:13}
 .editorial{overflow-x:clip;overflow-y:visible}
 :global(html),:global(body){overflow-x:clip!important;background:#111}
-.header-main{position:sticky;top:0;z-index:60;background:#fff;width:100%;max-width:none;margin:0;height:auto;min-height:0;padding:24px max(18px,calc((100vw - 1180px)/2));align-items:center;box-sizing:border-box}
+.header-main{position:sticky;top:0;z-index:60;background:linear-gradient(rgba(255,255,255,.62),rgba(255,255,255,.48));backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);border-bottom:1px solid rgba(17,17,17,.06);box-shadow:inset 0 1px 0 rgba(255,255,255,.6);width:100%;max-width:none;margin:0;height:auto;min-height:0;padding:24px max(18px,calc((100vw - 1180px)/2));align-items:center;box-sizing:border-box}
 footer{margin-bottom:0}
 .header-nav{display:flex;gap:26px;margin-left:auto;margin-right:28px}
 .header-nav a{color:inherit;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap}
 .header-nav a:hover{text-decoration:underline;text-underline-offset:4px}
-.menu-backdrop{position:fixed;inset:0;z-index:65;background:rgba(17,17,17,.28);animation:menu-fade .2s ease both}
+.menu-backdrop{position:fixed;inset:0;z-index:65;background:rgba(17,17,17,.18);animation:menu-fade .2s ease both}
 @keyframes menu-in{from{transform:translateX(100%)}to{transform:none}}
 @keyframes menu-fade{from{opacity:0}to{opacity:1}}
-.menu{top:0;right:0;left:auto;bottom:0;height:100dvh;width:min(340px,86vw);z-index:70;background:#fff;padding:24px;border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(17,17,17,.08);box-sizing:border-box;animation:menu-in .28s ease both}
+.menu{top:0;right:0;left:auto;bottom:0;height:100dvh;width:min(340px,86vw);z-index:70;background:linear-gradient(135deg,rgba(255,255,255,.72),rgba(255,255,255,.55));backdrop-filter:blur(22px) saturate(1.5);-webkit-backdrop-filter:blur(22px) saturate(1.5);padding:24px;border-left:1px solid rgba(255,255,255,.55);box-shadow:-16px 0 40px rgba(17,17,17,.12),inset 1px 0 0 rgba(255,255,255,.65);box-sizing:border-box;animation:menu-in .28s ease both}
+.menu-button{background:rgba(255,255,255,.35);border:1px solid rgba(17,17,17,.08);border-radius:999px;padding:8px 16px;backdrop-filter:blur(12px) saturate(1.4);-webkit-backdrop-filter:blur(12px) saturate(1.4);cursor:pointer}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.header-main,.menu{background:rgba(255,255,255,.88)}}
+@media(prefers-reduced-motion:reduce){.menu,.menu-backdrop{animation:none}}
 .menu .header{height:auto;min-height:0;padding:0 0 16px;align-items:center}
 .menu .header b{font-size:14px;letter-spacing:.02em}
 .menu .header button{background:none;border:0;font:inherit;font-size:12px;padding:0;cursor:pointer}

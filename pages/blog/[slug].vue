@@ -247,8 +247,9 @@
                   { label: 'Блог', href: '/blog/' },
                   {
                     label: article?.category || 'Статья',
-                    href: article?.cluster ? `/blog/?cluster=${article.cluster}` : undefined,
+                    href: article?.cluster ? `/blog/cluster/${article.cluster}/` : undefined,
                   },
+                  { label: article?.title || 'Статья' },
                 ]"
               />
             </div>
@@ -377,6 +378,27 @@
               </NuxtLink>
             </div>
           </div>
+
+          <!-- Навигация между статьями: предыдущая / следующая по порядку блога -->
+          <nav v-if="prevArticle || nextArticle" class="mt-12 pt-8 border-t border-gray-200 grid grid-cols-1 sm:grid-cols-2 gap-4" aria-label="Статьи блога">
+            <NuxtLink
+              v-if="prevArticle"
+              :to="`/blog/${prevArticle.slug}/`"
+              class="group p-4 bg-gray-50 hover:bg-gray-100 rounded-xl border border-gray-200 hover:border-violet-300 transition-all"
+            >
+              <span class="text-xs font-medium text-violet-600 block mb-2">← Предыдущая статья</span>
+              <span class="text-base font-semibold text-gray-900 group-hover:text-violet-700 line-clamp-2 block">{{ prevArticle.title }}</span>
+            </NuxtLink>
+            <span v-else></span>
+            <NuxtLink
+              v-if="nextArticle"
+              :to="`/blog/${nextArticle.slug}/`"
+              class="group p-4 bg-gray-50 hover:bg-gray-100 rounded-xl border border-gray-200 hover:border-violet-300 transition-all text-right"
+            >
+              <span class="text-xs font-medium text-violet-600 block mb-2">Следующая статья →</span>
+              <span class="text-base font-semibold text-gray-900 group-hover:text-violet-700 line-clamp-2 block">{{ nextArticle.title }}</span>
+            </NuxtLink>
+          </nav>
         </div>
       </article>
 
@@ -689,6 +711,11 @@ const popularArticles = computed(() => {
   })
   return sorted.slice(0, 3)
 })
+
+// Предыдущая и следующая статьи по порядку блога (data/blog.js)
+const articleIndex = computed(() => articles.findIndex(a => a.slug === article?.slug))
+const prevArticle = computed(() => (articleIndex.value > 0 ? articles[articleIndex.value - 1] : null))
+const nextArticle = computed(() => (articleIndex.value >= 0 && articleIndex.value < articles.length - 1 ? articles[articleIndex.value + 1] : null))
 
 if (!article) {
   throw createError({

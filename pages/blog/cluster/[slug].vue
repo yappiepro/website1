@@ -161,6 +161,21 @@
             ← Вернуться к блогу
           </NuxtLink>
         </div>
+
+        <!-- Другие разделы блога -->
+        <nav v-if="otherClusters.length" class="mt-14 pt-8 border-t border-gray-200" aria-label="Разделы блога">
+          <h2 class="text-xl font-bold text-gray-900 mb-4">Разделы блога</h2>
+          <div class="flex flex-wrap gap-2">
+            <NuxtLink
+              v-for="([slug, name]) in otherClusters"
+              :key="slug"
+              :to="`/blog/cluster/${slug}/`"
+              class="px-3 py-1.5 rounded-full bg-gray-100 hover:bg-violet-100 text-sm text-gray-700 transition-colors"
+            >
+              {{ name }}
+            </NuxtLink>
+          </div>
+        </nav>
       </div>
     </main>
   </div>
@@ -183,6 +198,9 @@ const clusterColor = computed(() => clusterColors[clusterSlug] || 'violet')
 
 // Получаем статьи кластера
 const clusterArticles = computed(() => getArticlesByCluster(clusterSlug))
+
+// Остальные разделы блога (для перекрёстной навигации между кластерами)
+const otherClusters = computed(() => Object.entries(clusterNames).filter(([slug]) => slug !== clusterSlug))
 
 // Функция для получения классов цвета
 function getColorClasses(color) {

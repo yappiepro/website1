@@ -150,6 +150,7 @@ export default defineNuxtConfig({
       routes: [
         '/',
         '/404',
+        '/admin/seo',
         // '/offline',
         '/_robots.txt',
         '/blog',

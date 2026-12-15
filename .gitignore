@@ -52,6 +52,7 @@ Thumbs.db
 !package-lock.json
 !tsconfig.json
 !composer.json
+!data/seo-pages.json
 
 # Old/duplicate project directories
 main Selifanov/

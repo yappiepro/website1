@@ -242,8 +242,9 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 .editorial main>#quiz{order:2}
 .editorial main>#quiz{order:3}.editorial main>#system{order:4}.editorial main>#cases{order:5}.editorial main>#case-detail{order:6}.editorial main>#services{order:7}.editorial main>#calculator{order:8}.editorial main>.social-platforms{order:9}.editorial main>#about{order:10}.editorial main>#process{order:11}.editorial main>#faq{order:12}.editorial main>#contacts{order:13}
 .editorial{overflow-x:clip;overflow-y:visible}
-:global(html),:global(body){overflow-x:clip!important}
+:global(html),:global(body){overflow-x:clip!important;background:#111}
 .header-main{position:sticky;top:0;z-index:60;background:#fff;width:100%;max-width:none;margin:0;height:auto;min-height:0;padding:24px max(18px,calc((100vw - 1180px)/2));align-items:center;box-sizing:border-box}
+footer{margin-bottom:0}
 .header-nav{display:flex;gap:26px;margin-left:auto;margin-right:28px}
 .header-nav a{color:inherit;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap}
 .header-nav a:hover{text-decoration:underline;text-underline-offset:4px}

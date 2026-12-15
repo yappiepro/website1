@@ -1,6 +1,7 @@
 export default {
   slug: 'bazy-dannyh',
   title: 'Базы данных: SQL vs NoSQL — что выбрать для веб-разработки в 2027',
+  h1: "Базы данных: SQL vs NoSQL — что выбрать для веб-разработки в 2027",
   description:
     'SQL и NoSQL базы данных: отличия, плюсы и минусы, когда что выбрать для веб-проекта. Сравнение PostgreSQL, MongoDB, Redis и других.',
   category: 'Веб-разработка',

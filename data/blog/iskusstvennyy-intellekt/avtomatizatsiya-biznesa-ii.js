@@ -1,6 +1,7 @@
 export default {
   slug: 'avtomatizatsiya-biznesa-ii',
   title: "Автоматизация бизнеса с ИИ: n8n, Make, Zapier — гайд 2027",
+  h1: "Автоматизация бизнеса с ИИ: n8n, Make, Zapier — гайд 2027",
   description:
     'Как автоматизировать бизнес-процессы с помощью ИИ и no-code инструментов: n8n, Make, Zapier. Реальные сценарии, примеры автоматизаций и с чего начать.',
   category: 'Искусственный интеллект',

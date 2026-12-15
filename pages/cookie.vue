@@ -64,7 +64,7 @@
         <!-- Секция 2: Cookie политика -->
         <section class="border-t border-gray-200 pt-12">
           <header class="mb-8">
-            <h1 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Политика использования файлов Cookie</h1>
+            <h2 class="text-3xl sm:text-4xl font-bold text-gray-900 mb-2">Политика использования файлов Cookie</h2>
             <p class="text-gray-500">Сайт artemselifanov.ru</p>
             <p class="text-gray-500">Последнее обновление: март 2026 г.</p>
           </header>

@@ -1,6 +1,7 @@
 export default {
   slug: 'platformy-dlya-sozdaniya-saytov',
   title: "Платформы для создания сайтов: Tilda, Wix, WordPress — сравнение",
+  h1: "Платформы для создания сайтов: Tilda, Wix, WordPress — сравнение",
   description:
     'Сравнение платформ для создания сайтов: Tilda, Wix, WordPress, 1С-Битрикс. Плюсы, минусы, цены и как выбрать подходящую.',
   category: 'Создание сайтов',

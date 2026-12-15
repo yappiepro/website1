@@ -1,6 +1,7 @@
 export default {
   slug: 'publikatsiya-v-app-store',
   title: "Как опубликовать приложение в App Store и Google Play в 2027",
+  h1: "Как опубликовать приложение в App Store и Google Play в 2027",
   description:
     'Пошаговое руководство по публикации мобильного приложения в App Store и Google Play в 2027 году: требования, процесс, типичные ошибки.',
   category: 'Мобильные приложения',

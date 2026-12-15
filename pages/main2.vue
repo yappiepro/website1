@@ -243,8 +243,8 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 .editorial main>#quiz{order:3}.editorial main>#system{order:4}.editorial main>#cases{order:5}.editorial main>#case-detail{order:6}.editorial main>#services{order:7}.editorial main>#calculator{order:8}.editorial main>.social-platforms{order:9}.editorial main>#about{order:10}.editorial main>#process{order:11}.editorial main>#faq{order:12}.editorial main>#contacts{order:13}
 .editorial{overflow-x:clip;overflow-y:visible}
 :global(html),:global(body){overflow-x:clip!important}
-.header-main{position:sticky;top:0;z-index:60;background:#fff}
-.menu{top:0;right:0;left:0;bottom:auto;height:auto;max-height:100dvh;z-index:70;background:#fff;padding:24px 5vw;border-bottom:1px solid var(--line)}
+.header-main{position:sticky;top:0;z-index:60;background:#fff;width:100%;max-width:none;margin:0;height:auto;min-height:0;padding:24px max(18px,calc((100vw - 1180px)/2));align-items:center;box-sizing:border-box}
+.menu{top:0;right:0;left:0;bottom:auto;height:auto;max-height:100dvh;z-index:70;background:#fff;padding:24px max(18px,calc((100vw - 1180px)/2));border-bottom:1px solid var(--line)}
 .menu .header{height:auto;min-height:0;padding:0 0 16px;align-items:center}
 .menu .header b{font-size:14px;letter-spacing:.02em}
 .menu .header button{background:none;border:0;font:inherit;font-size:12px;padding:0;cursor:pointer}

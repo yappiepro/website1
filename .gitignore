@@ -62,3 +62,8 @@ deployed-site.md
 
 # SEO tracking (local only, not committed)
 /SEO/
+
+# Local tooling artifacts (not committed)
+gh_*/
+*Coverage*/
+github-login.md

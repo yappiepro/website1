@@ -9,7 +9,7 @@ const details = ref(null)
 const tg = 'https://t.me/artemselifanov'
 const tgSection = (section) => `${tg}?text=${encodeURIComponent(`Привет Артем, я с сайта (${section}), хочу обсудить свой проект.`)}`
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
-const nav = [['01','Главная','#top'],['02','Система маркетинга','#system'],['03','Кейсы и результаты','#case-detail'],['04','Обо мне','#about'],['05','Услуги и цены','/services/'],['06','Контакты','#contacts']]
+const nav = [['01','Главная','#top'],['02','Система маркетинга','#system'],['03','Кейсы и результаты','#case-detail'],['04','Обо мне','#about'],['05','Услуги и цены','#services'],['06','Контакты','#contacts']]
 const problems = ['Сайт не приводит заявки','Соцсети не продают','Реклама расходует бюджет','Инструменты работают разрозненно']
 const services = [['01','Контент-маркетинг и соцсети','от 60 000 ₽ за одну соцсеть, кроме YouTube и Instagram','/services/kontent-marketing-i-socseti/'],['02','Создание сайтов','от 50 000 ₽','/services/sozdanie-sajtov/'],['03','SEO-продвижение','от 50 000 ₽','/services/seo-prodvizhenie/'],['04','Интернет-реклама','от 40 000 ₽','/services/internet-reklama/'],['05','Автоматизация и чат-боты','Интеграции CRM','/services/avtomatizaciya-i-chat-boty/'],['06','Комплексный маркетинг','125 000 ₽ / месяц','/services/kompleksnyj-marketing/']]
 const serviceIcons = {
@@ -24,8 +24,8 @@ useHead({ link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/main2/' }]
 const openCase = (i) => { details.value = details.value === i ? null : i }
 </script>
 <template><div id="top" class="editorial">
-  <header class="header header-main"><a class="name" href="#top">АРТЁМ СЕЛИФАНОВ</a><span>01 // INTRODUCTION</span><button class="menu-button" @click="menu=true">МЕНЮ [ ≡ ]</button></header>
-  <div v-if="menu" class="menu"><header class="header"><b>АРТЁМ СЕЛИФАНОВ</b><button @click="menu=false">ЗАКРЫТЬ [ × ]</button></header><a v-for="n in nav" :key="n[0]" :href="n[2]" @click="menu=false"><b>{{ n[0] }}</b><strong>{{ n[1] }}</strong><small>• {{ n[1] === 'Главная' ? 'ПЕРВЫЙ ЭКРАН' : 'СТРУКТУРА И ИНСТРУМЕНТЫ' }}</small></a><div class="menu-contact"><a :href="tgSection('меню')">TELEGRAM →</a><a :href="max">MAX →</a></div></div>
+  <header class="header header-main"><a class="name" href="#top">АРТЁМ СЕЛИФАНОВ</a><span>01 // INTRODUCTION</span><nav class="header-nav"><a href="/services/">Услуги</a><a href="/blog/">Блог</a><a href="/services/sozdanie-sajtov/">Сайты</a><a href="/services/kompleksnyj-marketing/">Маркетинг</a><a href="/services/internet-reklama/">Реклама</a></nav><button class="menu-button" @click="menu=true">МЕНЮ [ ≡ ]</button></header>
+  <div v-if="menu" class="menu-backdrop" @click="menu=false"></div><div v-if="menu" class="menu"><header class="header"><b>АРТЁМ СЕЛИФАНОВ</b><button @click="menu=false">ЗАКРЫТЬ [ × ]</button></header><a v-for="n in nav" :key="n[0]" :href="n[2]" @click="menu=false"><b>{{ n[0] }}</b><strong>{{ n[1] }}</strong><small>• {{ n[1] === 'Главная' ? 'ПЕРВЫЙ ЭКРАН' : 'СТРУКТУРА И ИНСТРУМЕНТЫ' }}</small></a><div class="menu-contact"><a :href="tgSection('меню')">TELEGRAM →</a><a :href="max">MAX →</a></div></div>
   <main>
     <section class="screen social-platforms platforms-ref"><h2>Площадки, на которых<br>есть ваша аудитория</h2><p class="lead">Каждая площадка решает свою задачу: реклама приводит холодный трафик, контент греет и прогревает, мессенджеры доводят до заявки. Выбираем связку под вашу нишу и бюджет.</p><div class="plat-subhead"><span>СОЦИАЛЬНЫЕ СЕТИ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-socials"><article class="plat-card"><header><h3>ВКонтакте</h3><span class="plat-icon">VK</span></header><p class="plat-desc"><b>Быстрый запуск рекламы и локальный спрос.</b> Таргет по гео и интересам, сообщества и товары приводят заявки уже в первые недели.</p></article><article class="plat-card"><header><h3>Telegram</h3><span class="plat-icon"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z" fill="currentColor"/></svg></span></header><p class="plat-desc"><b>Прогрев тёплой аудитории и продажи через экспертный контент.</b> Посты и воронки с ботом собирают заявки без рекламного бюджета.</p></article><article class="plat-card"><header><h3>Дзен</h3><span class="plat-icon">✦</span></header><p class="plat-desc"><b>Органический охват без прямого бюджета.</b> Статьи и обзоры приводят читателей, которые уже ищут решение своей задачи.</p></article><article class="plat-card"><header><h3>TenChat</h3><span class="plat-icon">T</span></header><p class="plat-desc"><b>B2B-связи и деловая репутация.</b> Партнёры, заказчики и рекомендации внутри профессионального сообщества.</p></article><article class="plat-card"><header><h3>Сетка</h3><span class="plat-icon">S</span></header><p class="plat-desc"><b>Экспертность и личный бренд.</b> Полезные связи со специалистами и предпринимателями без рекламных затрат.</p></article></div><div class="plat-subhead"><span>МЕССЕНДЖЕРЫ И КАНАЛЫ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-msg"><article class="plat-card"><header><h3>MAX</h3><span class="plat-icon">◯</span></header><p class="plat-desc"><b>Дополнительный канал в российской цифровой среде.</b> Подписчики мессенджера и прямое взаимодействие с аудиторией.</p></article><article class="plat-card"><header><h3>Threads</h3><span class="plat-icon">@</span></header><p class="plat-desc"><b>Узнаваемость через короткие публикации и обсуждения.</b> Личный бренд, который растёт на мнениях и живом диалоге.</p></article></div><p class="plat-statement">Выбираем каналы на основе целей бизнеса — а не просто присутствуем везде.</p></section>
     
@@ -244,7 +244,13 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 .editorial{overflow-x:clip;overflow-y:visible}
 :global(html),:global(body){overflow-x:clip!important}
 .header-main{position:sticky;top:0;z-index:60;background:#fff;width:100%;max-width:none;margin:0;height:auto;min-height:0;padding:24px max(18px,calc((100vw - 1180px)/2));align-items:center;box-sizing:border-box}
-.menu{top:0;right:0;left:0;bottom:auto;height:auto;max-height:100dvh;z-index:70;background:#fff;padding:24px max(18px,calc((100vw - 1180px)/2));border-bottom:1px solid var(--line)}
+.header-nav{display:flex;gap:26px;margin-left:auto;margin-right:28px}
+.header-nav a{color:inherit;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap}
+.header-nav a:hover{text-decoration:underline;text-underline-offset:4px}
+.menu-backdrop{position:fixed;inset:0;z-index:65;background:rgba(17,17,17,.28);animation:menu-fade .2s ease both}
+@keyframes menu-in{from{transform:translateX(100%)}to{transform:none}}
+@keyframes menu-fade{from{opacity:0}to{opacity:1}}
+.menu{top:0;right:0;left:auto;bottom:0;height:100dvh;width:min(340px,86vw);z-index:70;background:#fff;padding:24px;border-left:1px solid var(--line);box-shadow:-12px 0 32px rgba(17,17,17,.08);box-sizing:border-box;animation:menu-in .28s ease both}
 .menu .header{height:auto;min-height:0;padding:0 0 16px;align-items:center}
 .menu .header b{font-size:14px;letter-spacing:.02em}
 .menu .header button{background:none;border:0;font:inherit;font-size:12px;padding:0;cursor:pointer}
@@ -253,5 +259,5 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 .menu>a strong{font-size:20px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
 .menu>a small{display:none}
 .menu-contact{margin-top:12px;padding:16px 0 0;gap:24px;font-size:13px}
-@media(max-width:800px){.menu{padding:24px 18px}.menu>a{grid-template-columns:32px 1fr;padding:11px 0}.menu>a b{font-size:11px}.menu>a strong{font-size:18px}}
+@media(max-width:800px){.header-nav{display:none}.menu{padding:24px 18px}.menu>a{grid-template-columns:32px 1fr;padding:11px 0}.menu>a b{font-size:11px}.menu>a strong{font-size:18px}}
 </style>

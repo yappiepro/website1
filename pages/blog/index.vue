@@ -177,6 +177,21 @@
             </p>
           </header>
 
+          <!-- Разделы блога: страницы кластеров (ссылки для обхода, не фильтры) -->
+          <nav class="mb-8" aria-label="Разделы блога">
+            <div class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3">Разделы блога</div>
+            <div class="flex flex-wrap gap-2">
+              <NuxtLink
+                v-for="cluster in clusters"
+                :key="cluster"
+                :to="`/blog/cluster/${cluster}/`"
+                class="px-3 py-1.5 rounded-full border border-gray-300 bg-white text-sm text-gray-700 hover:border-violet-400 hover:text-violet-700 transition-colors"
+              >
+                {{ getClusterName(cluster) }} ({{ getArticlesByCluster(cluster).length }})
+              </NuxtLink>
+            </div>
+          </nav>
+
           <!-- Мобильные фильтры -->
           <div class="lg:hidden flex flex-wrap gap-2 mb-6">
             <button

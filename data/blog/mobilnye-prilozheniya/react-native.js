@@ -1,6 +1,7 @@
 export default {
   slug: 'react-native',
   title: 'React Native vs Flutter: что выбрать для мобильного приложения в 2027',
+  h1: "React Native vs Flutter: что выбрать для мобильного приложения в 2027",
   description:
     'Подробное сравнение React Native и Flutter в 2027 году: производительность, стоимость, экосистема, когда что выбрать для мобильного приложения.',
   category: 'Мобильные приложения',

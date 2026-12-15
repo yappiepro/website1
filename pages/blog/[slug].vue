@@ -274,7 +274,7 @@
             </div>
 
             <h1 class="text-2xl sm:text-3xl md:text-4xl font-bold text-gray-900 mb-4 leading-tight">
-              {{ article?.title }}
+              {{ article?.h1 || article?.title }}
             </h1>
 
             <p class="text-base sm:text-lg text-gray-600 leading-relaxed">

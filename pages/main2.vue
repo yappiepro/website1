@@ -244,4 +244,14 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 .editorial{overflow-x:clip;overflow-y:visible}
 :global(html),:global(body){overflow-x:clip!important}
 .header-main{position:sticky;top:0;z-index:60;background:#fff}
+.menu{top:0;right:0;left:0;bottom:auto;height:auto;max-height:100dvh;z-index:70;background:#fff;padding:24px 5vw;border-bottom:1px solid var(--line)}
+.menu .header{height:auto;min-height:0;padding:0 0 16px;align-items:center}
+.menu .header b{font-size:14px;letter-spacing:.02em}
+.menu .header button{background:none;border:0;font:inherit;font-size:12px;padding:0;cursor:pointer}
+.menu>a{grid-template-columns:36px 1fr;gap:0 12px;padding:12px 0}
+.menu>a b{font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
+.menu>a strong{font-size:20px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
+.menu>a small{display:none}
+.menu-contact{margin-top:12px;padding:16px 0 0;gap:24px;font-size:13px}
+@media(max-width:800px){.menu{padding:24px 18px}.menu>a{grid-template-columns:32px 1fr;padding:11px 0}.menu>a b{font-size:11px}.menu>a strong{font-size:18px}}
 </style>

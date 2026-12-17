@@ -29,9 +29,9 @@ export const calculatorConfig = {
     postsRange: { min: 4, max: 30, step: 2, default: 10 },
   },
   site: {
-    landing: { base: 50000, baseScreens: 5, perScreen: 2500, range: { min: 1, max: 15, step: 1, default: 5 } },
+    landing: { base: 50000, baseScreens: 5, perScreen: 6000, range: { min: 1, max: 15, step: 1, default: 5 } },
     multipage: { base: 50000, basePages: 5, perPage: 4000, range: { min: 1, max: 50, step: 1, default: 10 } },
-    shop: { base: 120000, baseProducts: 50, perProduct: 500, range: { min: 10, max: 500, step: 10, default: 100 } },
+    shop: { base: 150000, baseProducts: 200, perProduct: 35, range: { min: 10, max: 10000, step: 10, default: 100 } },
     shopExtras: [
       { id: 'pay', name: 'Онлайн-оплата', price: 20000 },
       { id: 'filters', name: 'Фильтры каталога', price: 25000 },

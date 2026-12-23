@@ -151,7 +151,6 @@ export default defineNuxtConfig({
         '/',
         '/main2',
         '/blog-telegram',
-        '/telegram-blog',
         '/404',
         '/admin/seo',
         // '/offline',

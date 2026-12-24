@@ -1,11 +1,5 @@
 <template>
-  <NuxtPage>
-    <template #default="{ Component }">
-      <Transition name="page" mode="out-in">
-        <Component :is="Component" />
-      </Transition>
-    </template>
-  </NuxtPage>
+  <NuxtPage />
   <LoadingBar />
   <CookieBanner />
   <GoogleAnalytics />

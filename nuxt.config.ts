@@ -161,7 +161,6 @@ export default defineNuxtConfig({
         // '/offline',
         '/_robots.txt',
         '/blog',
-        '/blog2',
         '/consultation',
         '/mentorship',
         '/networking',

@@ -261,11 +261,11 @@
               >
                 {{ article.category }}
               </span>
-              <span class="text-sm text-gray-500">
-                {{ formatDate(article?.date) }}
-              </span>
               <span v-if="article?.updated && article.updated !== article.date" class="text-sm text-gray-500">
-                · Обновлено: {{ formatDate(article.updated) }}
+                Обновлено: <time :datetime="article.updated">{{ formatDate(article.updated) }}</time>
+              </span>
+              <span v-if="article?.date" class="text-sm text-gray-500">
+                Опубликовано: <time :datetime="article.date">{{ formatDate(article.date) }}</time>
               </span>
               <a href="/" class="flex items-center gap-2 group">
                 <img src="/main2/portrait-desk.webp" alt="Артём Селифанов" class="w-7 h-7 rounded-full object-cover" loading="lazy">
@@ -742,6 +742,7 @@ useSeoMeta({
   ogImage: imageUrl,
   ogImageUrl: imageUrl,
   articlePublishedTime: article.date || '',
+  articleModifiedTime: article.updated || article.date || '',
   articleSection: article.category || '',
   twitterCard: 'summary_large_image',
   twitterTitle: article.title || '',

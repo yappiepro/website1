@@ -26,7 +26,7 @@ export default defineNuxtConfig({
   css: ['~/assets/css/tailwind.css'],
 
   // Игнорировать папку scripts при сборке
-  ignore: ['scripts/**'],
+  ignore: ['scripts/**', 'website1/**'],
 
   // Отключаем Nuxt Link Checker для production сборки
   // Ошибки 500 при пререндеринге — ложные (проблема проверки ссылок во время генерации)
@@ -51,6 +51,11 @@ export default defineNuxtConfig({
   vite: {
     base: import.meta.env.DEV ? '/' : '/',
     plugins: [tailwindcss()],
+    server: {
+      watch: {
+        ignored: ['**/website1/**'],
+      },
+    },
     build: {
       sourcemap: false,
       cssCodeSplit: true,
@@ -156,6 +161,7 @@ export default defineNuxtConfig({
         // '/offline',
         '/_robots.txt',
         '/blog',
+        '/blog2',
         '/consultation',
         '/mentorship',
         '/networking',
@@ -175,6 +181,13 @@ export default defineNuxtConfig({
         '/services/internet-reklama',
         '/services/avtomatizaciya-i-chat-boty',
         '/services/kompleksnyj-marketing',
+        '/services/personal-brand-promotion',
+        '/services/marketing-strategy',
+        '/services/marketing-audit',
+        '/services/sozdanie-sajtov-petrozavodsk',
+        '/services/vk-advertising',
+        '/services/sales-funnel',
+        '/services/avtomatizaciya-biznes-processov',
         ...knowledgeRoutes,
         ...knowledgePostRoutes,
         ...blogClusters,

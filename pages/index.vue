@@ -1,15 +1,14 @@
 <script setup>
-import { ref } from 'vue'
 import { jsonLd, siteUrl } from '~/utils/seo'
 import ServiceCalculator from '~/components/ServiceCalculator.vue'
 import MainFaq from '~/components/MainFaq.vue'
 import QuizDiag from '~/components/QuizDiag.vue'
 import SystemArchitecture from '~/components/SystemArchitecture.vue'
-const menu = ref(false)
+import SiteHeader from '~/components/SiteHeader.vue'
+import SiteFooter from '~/components/SiteFooter.vue'
 const tg = 'https://t.me/artemselifanov'
 const tgSection = (section) => `${tg}?text=${encodeURIComponent(`Привет Артем, я с сайта (${section}), хочу обсудить свой проект.`)}`
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
-const nav = [['01','Главная','#top'],['02','Система маркетинга','#system'],['03','Кейсы и результаты','#case-detail'],['04','Обо мне','#about'],['05','Услуги и цены','#services'],['06','Контакты','#contacts']]
 const problems = ['Сайт не приводит заявки','Соцсети не продают','Реклама расходует бюджет','Инструменты работают разрозненно']
 const services = [['01','Контент-маркетинг и соцсети','от 60 000 ₽ за одну соцсеть, кроме YouTube и Instagram','/services/kontent-marketing-i-socseti/'],['02','Создание сайтов','от 50 000 ₽','/services/sozdanie-sajtov/'],['03','SEO-продвижение','от 50 000 ₽','/services/seo-prodvizhenie/'],['04','Интернет-реклама','от 40 000 ₽','/services/internet-reklama/'],['05','Автоматизация и чат-боты','Интеграции CRM','/services/avtomatizaciya-i-chat-boty/'],['06','Комплексный маркетинг','125 000 ₽ / месяц','/services/kompleksnyj-marketing/']]
 const serviceIcons = {
@@ -21,24 +20,24 @@ const serviceIcons = {
 '06': `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="3.2"/><path d="M12 5V3M12 21v-2M5 12H3M21 12h-2M7 7 5.6 5.6M18.4 18.4 17 17M17 7l1.4-1.4M5.6 18.4 7 17"/><path d="M5.5 12a6.5 6.5 0 0 1 11-4.6M18.5 12a6.5 6.5 0 0 1-11 4.6"/><path d="M16.8 4.6v3h-3M7.2 19.4v-3h3"/></svg><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="13" r="2"/><path d="M12 7v4M10.5 14.5 6.5 17.5M13.5 14.5l4 3"/></svg><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg>`}
 const steps = [['01','ЗНАКОМСТВО','Обсуждаем бизнес, задачи и цели.',['Первая встреча на созвоне','Разбор текущего состояния и амбиций','Фиксация ожиданий и KPI']],['02','АНАЛИЗ','Изучаем текущий маркетинг и точки роста.',['Аудит существующих каналов','Исследование конкурентной среды','Поиск скрытого потенциала продаж']],['03','СТРАТЕГИЯ','Определяем приоритеты и инструменты.',['Выбор оптимальной связки','План работ, этапы и ресурсы','Прогноз стоимости привлечения']],['04','РЕАЛИЗАЦИЯ','Запускаем работу и оцениваем результаты.',['Запуск, оптимизация, масштабирование','Еженедельная аналитика лидов','Прозрачные регулярные отчёты']]]
 useSeoMeta({
-  title: 'Отдел маркетинга для бизнеса без найма в штат | Артём Селифанов',
+  title: 'Внешний отдел маркетинга для бизнеса | Артём Селифанов',
   description:
-    'Системный маркетинг для бизнеса: контент, реклама, сайт, автоматизация и аналитика. Артём Селифанов — маркетинговый консультант.',
+    'Комплексный маркетинг для бизнеса: стратегия, сайт, SEO, реклама, контент и аналитика. Артём Селифанов выстраивает систему привлечения клиентов от 125 000 ₽ в месяц.',
   keywords:
-    'личный бренд, продвижение эксперта, контент-маркетинг, нетворкинг, позиционирование эксперта, Артём Селифанов, Telegram-канал, упаковка профиля, стратегия продвижения, личный бренд телеграм, продвижение в telegram, личный бренд для предпринимателя, упаковка эксперта, контент стратегия, личный маркетинг, продвижение услуг, эксперт телеграм, личный бренд с нуля, монетизация блога, личный бренд 2026, нетворкинг для бизнеса, личный бренд психолог, личный бренд юрист, личный бренд маркетолог, продвижение консультанта, личный бренд коуч, telegram продвижение, личный бренд цена, упаковка соцсетей, позиционирование бренда, личный бренд стратегия, контент план телеграм, личный бренд стоимость',
+    'внешний отдел маркетинга, комплексный маркетинг для бизнеса, маркетинг под ключ, стратегия маркетинга, SEO продвижение, создание сайтов, интернет-реклама, контент-маркетинг, аналитика маркетинга, Артём Селифанов',
   author: 'Артём Селифанов',
   robots: 'index, follow',
-  ogTitle: 'Отдел маркетинга для бизнеса без найма в штат | Артём Селифанов',
+  ogTitle: 'Внешний отдел маркетинга для бизнеса | Артём Селифанов',
   ogDescription:
-    'Системный маркетинг для бизнеса: контент, реклама, сайт, автоматизация и аналитика. Артём Селифанов — маркетинговый консультант.',
+    'Комплексный маркетинг для бизнеса: стратегия, сайт, SEO, реклама, контент и аналитика. Артём Селифанов выстраивает систему привлечения клиентов от 125 000 ₽ в месяц.',
   ogType: 'website',
   ogLocale: 'ru_RU',
   ogUrl: 'https://artemselifanov.ru/',
   ogImage: 'https://artemselifanov.ru/reference/openGraph/opengraph_index.webp',
   twitterCard: 'summary_large_image',
-  twitterTitle: 'Отдел маркетинга для бизнеса без найма в штат | Артём Селифанов',
+  twitterTitle: 'Внешний отдел маркетинга для бизнеса | Артём Селифанов',
   twitterDescription:
-    'Системный маркетинг для бизнеса: контент, реклама, сайт, автоматизация и аналитика. Артём Селифанов — маркетинговый консультант.',
+    'Комплексный маркетинг для бизнеса: стратегия, сайт, SEO, реклама, контент и аналитика. Артём Селифанов выстраивает систему привлечения клиентов от 125 000 ₽ в месяц.',
   twitterUrl: 'https://artemselifanov.ru/',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/opengraph_index.webp',
 })
@@ -54,9 +53,9 @@ useHead({
         '@type': 'WebPage',
         '@id': `${siteUrl}/#webpage`,
         url: `${siteUrl}/`,
-        name: 'Отдел маркетинга для бизнеса без найма в штат | Артём Селифанов',
+        name: 'Внешний отдел маркетинга для бизнеса | Артём Селифанов',
         description:
-          'Системный маркетинг для бизнеса: контент, реклама, сайт, автоматизация и аналитика. Артём Селифанов — маркетинговый консультант.',
+          'Комплексный маркетинг для бизнеса: стратегия, сайт, SEO, реклама, контент и аналитика. Артём Селифанов выстраивает систему привлечения клиентов от 125 000 ₽ в месяц.',
         inLanguage: 'ru-RU',
         isPartOf: { '@id': `${siteUrl}/#website` },
         about: { '@id': `${siteUrl}/#person` },
@@ -66,15 +65,14 @@ useHead({
 })
 </script>
 <template><div id="top" class="editorial">
-  <header class="header header-main"><a class="name" href="#top">АРТЁМ СЕЛИФАНОВ</a><span>01 // ВВЕДЕНИЕ</span><nav class="header-nav"><a href="/services/">Услуги</a><a href="/blog/">Блог</a><a href="/services/sozdanie-sajtov/">Сайты</a><a href="/services/kompleksnyj-marketing/">Маркетинг</a><a href="/services/internet-reklama/">Реклама</a></nav><button class="menu-button" @click="menu=true">МЕНЮ [ ≡ ]</button></header>
-  <div v-if="menu" class="menu-backdrop" @click="menu=false"></div><div v-if="menu" class="menu"><header class="header"><b>АРТЁМ СЕЛИФАНОВ</b><button @click="menu=false">ЗАКРЫТЬ [ × ]</button></header><a v-for="n in nav" :key="n[0]" :href="n[2]" @click="menu=false"><b>{{ n[0] }}</b><strong>{{ n[1] }}</strong><small>• {{ n[1] === 'Главная' ? 'ПЕРВЫЙ ЭКРАН' : 'СТРУКТУРА И ИНСТРУМЕНТЫ' }}</small></a><div class="menu-contact"><a :href="tgSection('меню')">TELEGRAM →</a><a :href="max">MAX →</a></div></div>
+  <SiteHeader home />
   <main>
     <section class="screen social-platforms platforms-ref"><h2>Площадки, на которых<br>есть ваша аудитория</h2><p class="lead">Каждая площадка решает свою задачу: реклама приводит холодный трафик, контент греет и прогревает, мессенджеры доводят до заявки. Выбираем связку под вашу нишу и бюджет.</p><div class="plat-subhead"><span>СОЦИАЛЬНЫЕ СЕТИ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-socials"><article class="plat-card"><header><h3>ВКонтакте</h3><span class="plat-icon">VK</span></header><p class="plat-desc"><b>Быстрый запуск рекламы и локальный спрос.</b> Таргет по гео и интересам, сообщества и товары приводят заявки уже в первые недели.</p></article><article class="plat-card"><header><h3>Telegram</h3><span class="plat-icon"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z" fill="currentColor"/></svg></span></header><p class="plat-desc"><b>Прогрев тёплой аудитории и продажи через экспертный контент.</b> Посты и воронки с ботом собирают заявки без рекламного бюджета.</p></article><article class="plat-card"><header><h3>Дзен</h3><span class="plat-icon">✦</span></header><p class="plat-desc"><b>Органический охват без прямого бюджета.</b> Статьи и обзоры приводят читателей, которые уже ищут решение своей задачи.</p></article><article class="plat-card"><header><h3>TenChat</h3><span class="plat-icon">T</span></header><p class="plat-desc"><b>B2B-связи и деловая репутация.</b> Партнёры, заказчики и рекомендации внутри профессионального сообщества.</p></article><article class="plat-card"><header><h3>Сетка</h3><span class="plat-icon">S</span></header><p class="plat-desc"><b>Экспертность и личный бренд.</b> Полезные связи со специалистами и предпринимателями без рекламных затрат.</p></article></div><div class="plat-subhead"><span>МЕССЕНДЖЕРЫ И КАНАЛЫ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-msg"><article class="plat-card"><header><h3>MAX</h3><span class="plat-icon">◯</span></header><p class="plat-desc"><b>Дополнительный канал в российской цифровой среде.</b> Подписчики мессенджера и прямое взаимодействие с аудиторией.</p></article><article class="plat-card"><header><h3>Threads</h3><span class="plat-icon">@</span></header><p class="plat-desc"><b>Узнаваемость через короткие публикации и обсуждения.</b> Личный бренд, который растёт на мнениях и живом диалоге.</p></article></div><p class="plat-statement">Выбираем каналы на основе целей бизнеса — а не просто присутствуем везде.</p></section>
 
     <section id="case-detail" class="screen case-detail"><h2>Запуск системы привлечения,<br>квалификации и конверсии клиентов<br>для юридического центра</h2><div class="case-context">СФЕРА: <b>Банкротство физических лиц</b><br>ПЕРИОД: <b>3 месяца</b> · РЕГИОН: <b>Карелия</b> · ФОРМАТ: <b>Комплексный маркетинг</b></div><div class="case-metrics"><b>25 <small>привлечённых лидов</small></b><b>8 <small>заключённых договоров</small></b><b>1,2 млн ₽ <small>объём заключённых договоров</small></b><b>32% <small>конверсия лидов в договоры</small></b></div><div class="case-columns"><div><h3>ПРОБЛЕМА</h3><p>Юридический центр получал переходы в социальные сети, но они не превращались в обращения: около 1 000 переходов в сообщество не дали ни одной заявки.</p><p>Аудит показал: проблема не в трафике. Фактическая конверсия менеджера из первичного обращения в договор составляла около 10% при ожидаемых руководителем 80%, а обращения ждали ответа от 12 до 48 часов — часть потенциальных клиентов уходила к конкурентам.</p><p>Бизнес терял клиентов на каждом шаге — от первого перехода до заключения договора.</p><div class="case-placeholders"><img src="/main2/case-vk.webp" alt="Сообщество юридического центра ВКонтакте после перезапуска" loading="lazy"><img src="/main2/case-site.webp" alt="Сайт юридического центра после редизайна" loading="lazy"></div></div><div><h3>ЧТО СДЕЛАЛИ</h3><p><b>Аналитика и стратегия.</b> Аудит соцсетей, анализ ниши и конкурентов, сформировали УТП и проверили интерес аудитории к предложениям через контент.</p><p><b>Перезапуск сообщества.</b> Новое оформление и структура: понятный оффер, быстрое меню, кнопки обращения и закреплённый пост с акцией. Сообщество стало точкой привлечения клиентов.</p><p><b>Контент-маркетинг.</b> Около 90 публикаций за три месяца и две фотосессии: контент одновременно информировал аудиторию и тестировал предложения.</p><p><b>Автоматизация обращений.</b> Чат-бот с диагностикой ситуации собирал и квалифицировал информацию о потребности клиента; менеджер и руководитель сразу получали уведомление с параметрами обращения.</p><p><b>Сайт, реклама и новые каналы.</b> Разработали сайт юридического центра и запустили таргетированную рекламу (аудитории конкурентов собрали через TargetHunter). Создали и упаковали канал в MAX как дополнительную площадку для коммуникации с аудиторией.</p><div class="case-results"><h3>РЕЗУЛЬТАТЫ</h3><p>• <b>1 200 000 ₽</b> — заключённые договоры: 8 из 25 лидов.<br>• <b>32%</b> — конверсия лидов в договоры.<br>• Около 90 публикаций, две фотосессии и перезапущенное сообщество с удобной навигацией.<br>• Чат-бот для диагностики ситуации клиента и квалификации обращений.<br>• Новый сайт, запущенная реклама и канал в MAX.</p><h3>ГЛАВНЫЙ ВЫВОД</h3><p>Бизнес терял клиентов не только до обращения, но и после него — из-за неочевидного предложения и низкой конверсии при обработке обращений.</p><p>Перестроили путь от первого знакомства с центром до квалифицированного обращения — и продвижение начало приносить не трафик, а договоры.</p></div></div></div></section>
 
 
-    <section class="screen hero"><h1>Отдел маркетинга<br>для вашего бизнеса<br>без найма в штат</h1><div class="portrait"><img src="/main2/portrait-studio.webp" alt="Артём Селифанов"></div><p class="lead">Одна площадка, реклама, посадочная или бот и аналитика каждую неделю. 125&nbsp;000 ₽ в месяц</p><div class="actions"><a class="black-btn" :href="tgSection('главный экран')">Написать в Telegram</a><a class="line-btn" :href="max">MAX</a></div></section><section class="screen proof-strip"><div class="proof-item"><b>6 лет</b><span>в системе поддержки предпринимательства</span></div><div class="proof-item"><b>55 000+</b><span>совокупной аудитории собственных площадок</span></div><div class="proof-item"><b>200+</b><span>обучений и мероприятий</span></div><div class="proof-item"><b>в 3,2 раза</b><span>рост конверсии лидов в договоры в кейсе</span></div></section><QuizDiag />
+    <section class="screen hero"><h1>Внешний отдел маркетинга<br>для вашего бизнеса<br>без найма в штат</h1><div class="portrait"><img src="/main2/portrait-studio.webp" alt="Артём Селифанов"></div><p class="lead">Одна площадка, реклама, посадочная или бот и аналитика каждую неделю. 125&nbsp;000 ₽ в месяц</p><div class="actions"><a class="black-btn" :href="tgSection('главный экран')">Написать в Telegram</a><a class="line-btn" :href="max">MAX</a></div></section><section class="screen proof-strip"><div class="proof-item"><b>6 лет</b><span>в системе поддержки предпринимательства</span></div><div class="proof-item"><b>55 000+</b><span>совокупной аудитории собственных площадок</span></div><div class="proof-item"><b>200+</b><span>обучений и мероприятий</span></div><div class="proof-item"><b>в 3,2 раза</b><span>рост конверсии лидов в договоры в кейсе</span></div></section><QuizDiag />
     <section id="cases" class="screen evidence"><h2>РЕЗУЛЬТАТЫ<br>ВАЖНЕЕ ОБЕЩАНИЙ.</h2><div class="evidence-grid"><div><div class="case-image"><img src="/main2/networking-group.webp" alt="Участники нетворкинг-встречи перед проектором" loading="lazy"></div><p class="caption">01. ЦИФРОВЫЕ КАНАЛЫ / МЕТРИКИ<br>• 8 социальных сетей<br>• 55 000+ подписчиков<br>• 2,5 млн+ охват VK</p></div><div class="stats"><b>6 ЛЕТ <small>Опыт в поддержке предпринимательства</small></b><b>40+ <small>Бизнес-миссий</small></b><b>200+ <small>Мероприятий и обучений</small></b><b>x 2.3 раза <small>Средний рост заявок</small></b></div></div></section>
     <SystemArchitecture />
     <section id="services" class="screen services"><h2>Инструменты для<br>развития бизнеса</h2><div class="service-grid"><a v-for="s in services" :key="s[0]" :href="s[3]" :class="['service-cell', 'cell-'+s[0], {featured:s[0]==='06'}]"><span v-if="s[0]==='06'" class="svc-badge">Рекомендуемый формат</span><span class="svc-top"><strong>{{s[1]}}</strong><span class="svc-price">{{s[2]}}</span></span><span v-if="s[0]==='06'" class="svc-list"><span>• Стратегия и ведение 1 площадки</span><span>• Настройка и ведение рекламы</span><span>• Доработка посадочной страницы или бота</span><span>• Ежемесячная ответственность</span><span>• Аудит отдела продаж</span></span><span class="svc-icons" v-html="serviceIcons[s[0]]"></span><span v-if="s[0]==='06'" class="svc-more">Подробнее о комплексной услуге →</span><span v-else class="svc-arrow">→</span></a></div><a class="svc-request" href="#calculator">Запросить индивидуальный расчёт стоимости →</a></section>
@@ -83,31 +81,7 @@ useHead({
     <section id="process" class="screen process process-reference"><h2>От анализа<br>до реализации</h2><div class="process-axis"><article v-for="(s,i) in steps" :key="s[0]" :class="'step step-'+i"><b>{{s[0]}}</b><h3>{{s[1]}}</h3><p>{{s[2]}}</p><small><span v-for="item in s[3]" :key="item">• {{item}}</span></small></article><div class="axis-line"></div></div><div class="process-note"><b>КАЖДЫЙ ЭТАП ФИКСИРУЕТСЯ В СОГЛАШЕНИИ //</b><p>Прозрачный процесс, понятные промежуточные итоги и еженедельный контроль ключевых метрик.</p><div class="actions"><a class="black-btn" :href="tgSection('процесс')">Обсудить задачу в Telegram →</a><a class="line-btn" :href="max">Написать в MAX</a></div></div></section>
     <section id="faq" class="screen faq"><MainFaq /></section>
     <section id="contacts" class="screen contact"><h2>Давайте обсудим,<br>как привлечь больше<br>клиентов в ваш бизнес</h2><p class="lead">Расскажите о своей задаче. Разберём текущую ситуацию, определим точки роста и обсудим подходящие инструменты продвижения.</p><div class="actions"><a class="black-btn" :href="tgSection('контакты')">Обсудить задачу в Telegram →</a><a class="line-btn" :href="max">Написать в MAX →</a></div></section>
-  </main><footer>
-<div class="ftr-hero">
-<div>
-<div class="ftr-name">АРТЁМ<br>СЕЛИФАНОВ</div>
-<p class="ftr-sub">МАРКЕТИНГ И ЦИФРОВОЕ<br>РАЗВИТИЕ БИЗНЕСА.</p>
-</div>
-<div class="ftr-contact">
-<div class="ftr-contact-label">СВЯЗАТЬСЯ НАПРЯМУЮ</div>
-<a class="ftr-big" :href="tgSection('подвал')" target="_blank" rel="noopener"><b>TELEGRAM</b></a>
-<a class="ftr-big" :href="max" target="_blank" rel="noopener"><b>MAX</b></a>
-<a class="ftr-row" href="mailto:a9535487323@yandex.ru"><span>a9535487323@yandex.ru</span></a>
-<a class="ftr-row" href="tel:+79535487323"><span>+7 (953) 548-73-23</span></a>
-</div>
-</div>
-<div class="ftr-cols">
-<div class="ftr-col ftr-col-wide"><h4>РАЗДЕЛЫ САЙТА</h4><div class="ftr-links2">
-<div><a href="/">Главная</a><a href="/networking/">Нескучный Нетворкинг</a><a href="/business/">Бизнес Сетка</a><a href="/yappie/">Веб-разработка</a><a href="/study/">Фокус — Обучение</a><a href="/blog/">Блог</a><a href="/blog/cluster/lichnyy-brend/">Личный бренд</a></div>
-<div><a href="/blog/cluster/monetizatsiya-ekspertnosti/">Монетизация экспертизы</a><a href="/blog/cluster/networking/">Нетворкинг (блог)</a><a href="/services/seo-prodvizhenie/">SEO</a><a href="/services/sozdanie-sajtov/">Создание сайтов</a><a href="/blog/cluster/ux-ui/">UX/UI</a><a href="/mentorship/">Менторство</a><a href="/offer/">Оферта</a></div>
-</div></div>
-<div class="ftr-col"><h4>СООБЩЕСТВА</h4><a href="/networking/">Нескучный Нетворкинг</a><a href="/business/">Бизнес Сетка</a></div>
-<div class="ftr-col"><h4>СОЦСЕТИ</h4><a :href="tgSection('подвал')" target="_blank" rel="noopener">Telegram</a><a href="https://www.youtube.com/@artemselifanov" target="_blank" rel="noopener">YouTube</a><a href="https://vk.ru/artselifanov" target="_blank" rel="noopener">VK</a><a href="https://tenchat.ru/artselifanov" target="_blank" rel="noopener">TenChat</a><a href="https://set.ki/ecaPSPa" target="_blank" rel="noopener">Сетка</a><a :href="max" target="_blank" rel="noopener">Max</a></div>
-<div class="ftr-col"><h4>ДОКУМЕНТЫ И РЕКВИЗИТЫ</h4><p>Артем Селифанов</p><p>ИП Селифанов А.В.</p><p>ОГРНИП: 323100000003767</p><p>ИНН: 100123594893</p><a href="/privacy/">Политика конфиденциальности</a><a href="/offer/">Договор оферты</a><a href="/cookie/">Cookie политика</a></div>
-</div>
-<div class="ftr-bottom"><span>© 2026 Артем Селифанов. Все права защищены.</span><span><a href="/privacy/">Политика конфиденциальности</a> • <a href="/offer/">Договор оферты</a> • <a href="/cookie/">Cookie политика</a></span></div>
-</footer>
+  </main><SiteFooter />
 </div></template>
 <style scoped>
 @import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');

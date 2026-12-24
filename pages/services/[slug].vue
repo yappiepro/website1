@@ -1,6 +1,10 @@
 <script setup>
 import { trackClick } from '~/utils/analytics'
 import { jsonLd, siteUrl } from '~/utils/seo'
+import SiteHeader from '~/components/SiteHeader.vue'
+import SiteFooter from '~/components/SiteFooter.vue'
+import ServiceEditorialPage from '~/components/ServiceEditorialPage.vue'
+import { editorialServicePages, extraServiceMeta } from '~/data/editorial-service-pages'
 const tg = 'https://t.me/artemselifanov'
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
 
@@ -128,15 +132,41 @@ const services = {
       price: null,
     },
   },
+  'marketing-strategy': {
+    num: '07', title: 'Маркетинговая стратегия', note: 'Стоимость по запросу',
+    desc: 'Стратегия продвижения бизнеса: аудитория, позиционирование, приоритеты, каналы и последовательность действий.', sections: [], price: 'Стоимость по запросу', priceNote: 'Стоимость зависит от объёма анализа и задач проекта.', faq: { question: 'Что входит в маркетинговую стратегию?', answer: 'Анализ бизнеса, аудитории, предложения, каналов и план дальнейших действий.' }, schema: { name: 'Маркетинговая стратегия', description: 'Разработка маркетинговой стратегии для бизнеса.', price: null },
+  },
+  'marketing-audit': {
+    num: '08', title: 'Маркетинговый аудит', note: 'Стоимость по запросу',
+    desc: 'Анализ маркетинга, рекламных каналов, сайта и коммуникаций компании.', sections: [], price: 'Стоимость по запросу', priceNote: 'Стоимость определяется после обсуждения объёма анализа.', faq: { question: 'Что входит в маркетинговый аудит?', answer: 'Состав анализа зависит от задач и текущих данных компании.' }, schema: { name: 'Маркетинговый аудит', description: 'Анализ маркетинга бизнеса и рекомендации по развитию.', price: null },
+  },
+  'sozdanie-sajtov-petrozavodsk': {
+    num: '09', title: 'Разработка сайтов в Петрозаводске', note: 'от 80 000 ₽',
+    desc: 'Создание сайтов для предпринимателей и компаний Петрозаводска и Карелии.', sections: [], price: 'от 80 000 ₽', priceNote: 'Стоимость зависит от формата и объёма проекта.', faq: { question: 'Можно ли заказать сайт удалённо?', answer: 'Да, обсуждение и разработка могут проходить онлайн.' }, schema: { name: 'Разработка сайтов в Петрозаводске', description: 'Создание сайтов для бизнеса в Петрозаводске.', price: '80000' },
+  },
+  'vk-advertising': {
+    num: '10', title: 'Настройка рекламы ВКонтакте', note: 'от 40 000 ₽',
+    desc: 'Настройка и ведение рекламных кампаний во ВКонтакте для продвижения товаров, услуг и бизнеса.', sections: [], price: 'от 40 000 ₽', priceNote: 'Рекламный бюджет оплачивается отдельно.', faq: { question: 'Сколько стоит настройка рекламы ВКонтакте?', answer: 'Работа специалиста начинается от 40 000 ₽. Рекламный бюджет согласуется отдельно.' }, schema: { name: 'Настройка рекламы ВКонтакте', description: 'Настройка и ведение рекламы в VK Ads.', price: '40000' },
+  },
+  'sales-funnel': {
+    num: '11', title: 'Разработка воронки продаж', note: 'Стоимость по запросу',
+    desc: 'Проектирование пути клиента от первого контакта с компанией до обращения и покупки.', sections: [], price: 'Стоимость по запросу', priceNote: 'Стоимость зависит от каналов и объёма внедрения.', faq: { question: 'Что такое воронка продаж?', answer: 'Последовательность этапов от знакомства клиента с предложением до обращения и покупки.' }, schema: { name: 'Разработка воронки продаж', description: 'Проектирование пути клиента и системы привлечения обращений.', price: null },
+  },
+  'avtomatizaciya-biznes-processov': {
+    num: '12', title: 'Автоматизация бизнес-процессов', note: 'Стоимость по запросу',
+    desc: 'Автоматизация повторяющихся задач и интеграция цифровых инструментов для сокращения ручной работы.', sections: [], price: 'Стоимость по запросу', priceNote: 'Стоимость зависит от сложности процесса и интеграций.', faq: { question: 'Какие процессы можно автоматизировать?', answer: 'Заявки, уведомления, перенос данных, напоминания и другие повторяющиеся операции.' }, schema: { name: 'Автоматизация бизнес-процессов', description: 'Автоматизация повторяющихся задач и интеграция цифровых инструментов.', price: null },
+  },
 }
 const slug = String(useRoute().params.slug)
 const service = services[slug]
+const editorialPage = editorialServicePages[slug]
+const customMeta = extraServiceMeta[slug]
 if (!service) {
   throw createError({ statusCode: 404, statusMessage: 'Услуга не найдена' })
 }
 useSeoMeta({
-  title: `${service.title} | Артём Селифанов`,
-  description: `${service.title} — ${service.note}. ${service.desc}`,
+  title: customMeta?.title || `${service.title} | Артём Селифанов`,
+  description: customMeta?.description || `${service.title} — ${service.note}. ${service.desc}`,
   robots: 'index, follow',
 })
 useHead({
@@ -147,12 +177,9 @@ useHead({
 })
 </script>
 <template>
-  <div class="editorial">
-    <header class="header">
-      <a class="brand" href="/">АРТЁМ СЕЛИФАНОВ /<br>МАРКЕТИНГОВЫЙ КОНСУЛЬТАНТ<span>› СИСТЕМНЫЙ МАРКЕТИНГ</span></a>
-      <nav class="nav"><a href="/">Главная</a><a href="/services/">Услуги [+]</a><a href="/main2/#cases">Кейсы</a><a href="/main2/#contacts">Контакты</a></nav>
-      <div class="header-right"><span class="route">ROUTE:<br>/services/{{ slug }}</span><a class="contact-btn" :href="tg" @click="trackClick('click_service_cta', { from_slug: `/services/${slug}/`, to: 'telegram' })">[ СВЯЗАТЬСЯ › ]</a></div>
-    </header>
+  <ServiceEditorialPage v-if="editorialPage" :page="editorialPage" />
+  <div v-else class="editorial">
+    <SiteHeader />
     <main>
       <section class="screen hero">
         <div class="crumbs">{{ service.num }} // УСЛУГА</div>
@@ -204,10 +231,7 @@ useHead({
         </div>
       </section>
     </main>
-    <footer class="footer">
-      <span>© 2026 АРТЁМ СЕЛИФАНОВ • МАРКЕТИНГ И ЦИФРОВОЕ РАЗВИТИЕ БИЗНЕСА</span>
-      <span><a href="/privacy/">Политика конфиденциальности</a> • <a href="/offer/">Условия оказания услуг</a> • ОГРНИП 318100100018542</span>
-    </footer>
+    <SiteFooter />
   </div>
 </template>
 <style scoped>

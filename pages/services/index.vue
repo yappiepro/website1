@@ -1,6 +1,8 @@
 <script setup>
 import { jsonLd, siteUrl } from '~/utils/seo'
 import { trackClick } from '~/utils/analytics'
+import SiteHeader from '~/components/SiteHeader.vue'
+import SiteFooter from '~/components/SiteFooter.vue'
 const tg = 'https://t.me/artemselifanov'
 const services = [
   { num: '01', icon: 'content', title: 'Контент-маркетинг и соцсети', desc: 'Ведение социальных сетей, контент-стратегия и системное привлечение аудитории.', price: 'От 60 000 ₽', href: '/services/kontent-marketing-i-socseti/' },
@@ -21,11 +23,7 @@ useHead({
 })
 </script>
 <template><div class="editorial">
-  <header class="header">
-    <a class="brand" href="/">АРТЁМ СЕЛИФАНОВ /<br>МАРКЕТИНГОВЫЙ КОНСУЛЬТАНТ<span>› СИСТЕМНЫЙ МАРКЕТИНГ</span></a>
-    <nav class="nav"><a href="/">Главная</a><a href="/services/">Услуги [+]</a><a href="/main2/#cases">Кейсы</a><a href="/main2/#contacts">Контакты</a></nav>
-    <div class="header-right"><span class="route">ROUTE:<br>/services</span><a class="contact-btn" :href="tg" @click="trackClick('click_service_cta', { from_slug: '/services/', to: 'telegram' })">[ СВЯЗАТЬСЯ › ]</a></div>
-  </header>
+  <SiteHeader />
   <main>
     <section class="screen">
       <div class="crumbs">01 // SERVICES</div>
@@ -56,10 +54,7 @@ useHead({
       </div>
     </section>
   </main>
-  <footer class="footer">
-    <span>© 2026 АРТЁМ СЕЛИФАНОВ • МАРКЕТИНГ И ЦИФРОВОЕ РАЗВИТИЕ БИЗНЕСА</span>
-    <span><a href="/privacy/">Политика конфиденциальности</a> • <a href="/offer/">Условия оказания услуг</a> • ОГРНИП 318100100018542</span>
-  </footer>
+  <SiteFooter />
 </div></template>
 <style scoped>
 .editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#2457ff;background:#fff;color:var(--ink);font-family:Manrope,Arial,sans-serif}

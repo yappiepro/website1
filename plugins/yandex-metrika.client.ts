@@ -19,13 +19,33 @@ export default defineNuxtPlugin((nuxtApp) => {
     w.ym = ymStub
   }
 
-  const existingScript = document.querySelector(`script[data-ym-id="${metrikaId}"]`)
-  if (!existingScript) {
+  // Queue the initial hit immediately and load analytics after interaction or idle time.
+  let loadTimer: number | undefined
+  const interactions = ['pointerdown', 'scroll', 'keydown'] as const
+  const loadMetrika = () => {
+    window.clearTimeout(loadTimer)
+    for (const event of interactions) window.removeEventListener(event, loadMetrika)
+    if (document.querySelector(`script[data-ym-id="${metrikaId}"]`)) return
     const script = document.createElement('script')
     script.async = true
     script.src = `https://mc.yandex.ru/metrika/tag.js?id=${metrikaId}`
     script.dataset.ymId = String(metrikaId)
     document.head.appendChild(script)
+  }
+  const scheduleMetrika = () => {
+    loadTimer = window.setTimeout(() => {
+      if ('requestIdleCallback' in window) {
+        window.requestIdleCallback(loadMetrika, { timeout: 2000 })
+      } else {
+        loadMetrika()
+      }
+    }, 5000)
+  }
+  for (const event of interactions) window.addEventListener(event, loadMetrika, { passive: true })
+  if (document.readyState === 'complete') {
+    scheduleMetrika()
+  } else {
+    window.addEventListener('load', scheduleMetrika, { once: true })
   }
 
   w.ym(metrikaId, 'init', {

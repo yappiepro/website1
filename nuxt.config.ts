@@ -36,8 +36,6 @@ export default defineNuxtConfig({
 
   modules: [
     '@nuxt/icon',
-    '@nuxtjs/fontaine',
-    '@nuxt/fonts',
     '@vueuse/nuxt',
     '@vite-pwa/nuxt',
   ],
@@ -73,40 +71,19 @@ export default defineNuxtConfig({
     },
   },
 
+  // Inline styles needed for the initial render to avoid a blocking CSS request.
+  features: {
+    inlineStyles: true,
+  },
+
   // Оптимизация CSS
   experimental: {
-    inlineSSRStyles: true,
     appManifest: false,
     renderJsonPayloads: true,
     islands: true,
     viewTransition: false,
     // Отключаем payload pre-fetching для SSG
     payloadExtraction: false,
-  },
-
-  // Fontaine - оптимизация шрифтов без CLS
-  fontaine: {
-    fonts: ['Manrope'],
-    fallbacks: {
-      Manrope: ['Arial', 'sans-serif'],
-    },
-  },
-
-  // Nuxt Fonts - оптимизация и хостинг шрифтов
-  fonts: {
-    defaults: {
-      preload: false,
-      display: 'swap',
-      subset: 'cyrillic',
-    },
-    families: [
-      {
-        name: 'Manrope',
-        provider: 'google',
-        weights: [400, 500, 600, 700, 800],
-        styles: ['normal'],
-      },
-    ],
   },
 
   // VueUse - композируемые утилиты
@@ -250,6 +227,7 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#7c3aed' },
       ],
       link: [
+        { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/manrope-cyrillic.woff2', crossorigin: 'anonymous' },
         // Favicon для разных устройств
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
         { rel: 'apple-touch-icon', sizes: '180x180', href: '/favicons/apple-touch-icon.png' },
@@ -336,7 +314,7 @@ export default defineNuxtConfig({
     },
     workbox: {
       // navigateFallback: '/offline',
-      globPatterns: ['**/*.{js,css,txt,png,ico,svg,webp,json,woff,woff2}'],
+      globPatterns: ['_nuxt/**/*.{js,css,woff,woff2}', 'favicon.ico'],
       // Исключаем дубли 404 из precache: /404 и /404.html нормализуются в один URL
       globIgnores: ['**/404.html', '**/404/index.html', '**/404', '**/images/blog/**'],
       maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,

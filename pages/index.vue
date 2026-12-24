@@ -1,9 +1,8 @@
 <script setup>
 import { jsonLd, siteUrl } from '~/utils/seo'
-import ServiceCalculator from '~/components/ServiceCalculator.vue'
-import MainFaq from '~/components/MainFaq.vue'
-import QuizDiag from '~/components/QuizDiag.vue'
 import SystemArchitecture from '~/components/SystemArchitecture.vue'
+import MainFaq from '~/components/MainFaq.vue'
+import ServiceCalculator from '~/components/ServiceCalculator.vue'
 import SiteHeader from '~/components/SiteHeader.vue'
 import SiteFooter from '~/components/SiteFooter.vue'
 const tg = 'https://t.me/artemselifanov'
@@ -43,7 +42,17 @@ useSeoMeta({
 })
 
 useHead({
-  link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/' }],
+  link: [
+    { rel: 'canonical', href: 'https://artemselifanov.ru/' },
+    {
+      rel: 'preload',
+      as: 'image',
+      href: '/main2/portrait-studio.webp',
+      imagesrcset: '/main2/portrait-studio-432.webp 432w, /main2/portrait-studio-640.webp 640w, /main2/portrait-studio.webp 864w',
+      imagesizes: '(max-width: 480px) 80vw, (max-width: 800px) 65vw, 360px',
+      fetchpriority: 'high',
+    },
+  ],
   script: [
     {
       key: 'home-webpage-schema',
@@ -67,24 +76,97 @@ useHead({
 <template><div id="top" class="editorial">
   <SiteHeader home />
   <main>
+    <section class="screen hero"><h1>Внешний отдел маркетинга<br>для вашего бизнеса<br>без найма в штат</h1><div class="portrait"><img src="/main2/portrait-studio.webp" srcset="/main2/portrait-studio-432.webp 432w, /main2/portrait-studio-640.webp 640w, /main2/portrait-studio.webp 864w" sizes="(max-width: 480px) 80vw, (max-width: 800px) 65vw, 360px" width="864" height="1152" fetchpriority="high" decoding="async" alt="Артём Селифанов"></div><p class="lead">Одна площадка, реклама, посадочная или бот и аналитика каждую неделю. 125&nbsp;000 ₽ в месяц</p><div class="actions"><a class="black-btn" :href="tgSection('главный экран')">Написать в Telegram</a><a class="line-btn" :href="max">MAX</a></div></section><section class="screen proof-strip"><div class="proof-item"><b>6 лет</b><span>в системе поддержки предпринимательства</span></div><div class="proof-item"><b>55 000+</b><span>совокупной аудитории собственных площадок</span></div><div class="proof-item"><b>200+</b><span>обучений и мероприятий</span></div><div class="proof-item"><b>в 3,2 раза</b><span>рост конверсии лидов в договоры в кейсе</span></div></section><QuizDiag />
     <section class="screen social-platforms platforms-ref"><h2>Площадки, на которых<br>есть ваша аудитория</h2><p class="lead">Каждая площадка решает свою задачу: реклама приводит холодный трафик, контент греет и прогревает, мессенджеры доводят до заявки. Выбираем связку под вашу нишу и бюджет.</p><div class="plat-subhead"><span>СОЦИАЛЬНЫЕ СЕТИ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-socials"><article class="plat-card"><header><h3>ВКонтакте</h3><span class="plat-icon">VK</span></header><p class="plat-desc"><b>Быстрый запуск рекламы и локальный спрос.</b> Таргет по гео и интересам, сообщества и товары приводят заявки уже в первые недели.</p></article><article class="plat-card"><header><h3>Telegram</h3><span class="plat-icon"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z" fill="currentColor"/></svg></span></header><p class="plat-desc"><b>Прогрев тёплой аудитории и продажи через экспертный контент.</b> Посты и воронки с ботом собирают заявки без рекламного бюджета.</p></article><article class="plat-card"><header><h3>Дзен</h3><span class="plat-icon">✦</span></header><p class="plat-desc"><b>Органический охват без прямого бюджета.</b> Статьи и обзоры приводят читателей, которые уже ищут решение своей задачи.</p></article><article class="plat-card"><header><h3>TenChat</h3><span class="plat-icon">T</span></header><p class="plat-desc"><b>B2B-связи и деловая репутация.</b> Партнёры, заказчики и рекомендации внутри профессионального сообщества.</p></article><article class="plat-card"><header><h3>Сетка</h3><span class="plat-icon">S</span></header><p class="plat-desc"><b>Экспертность и личный бренд.</b> Полезные связи со специалистами и предпринимателями без рекламных затрат.</p></article></div><div class="plat-subhead"><span>МЕССЕНДЖЕРЫ И КАНАЛЫ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-msg"><article class="plat-card"><header><h3>MAX</h3><span class="plat-icon">◯</span></header><p class="plat-desc"><b>Дополнительный канал в российской цифровой среде.</b> Подписчики мессенджера и прямое взаимодействие с аудиторией.</p></article><article class="plat-card"><header><h3>Threads</h3><span class="plat-icon">@</span></header><p class="plat-desc"><b>Узнаваемость через короткие публикации и обсуждения.</b> Личный бренд, который растёт на мнениях и живом диалоге.</p></article></div><p class="plat-statement">Выбираем каналы на основе целей бизнеса — а не просто присутствуем везде.</p></section>
 
-    <section id="case-detail" class="screen case-detail"><h2>Запуск системы привлечения,<br>квалификации и конверсии клиентов<br>для юридического центра</h2><div class="case-context">СФЕРА: <b>Банкротство физических лиц</b><br>ПЕРИОД: <b>3 месяца</b> · РЕГИОН: <b>Карелия</b> · ФОРМАТ: <b>Комплексный маркетинг</b></div><div class="case-metrics"><b>25 <small>привлечённых лидов</small></b><b>8 <small>заключённых договоров</small></b><b>1,2 млн ₽ <small>объём заключённых договоров</small></b><b>32% <small>конверсия лидов в договоры</small></b></div><div class="case-columns"><div><h3>ПРОБЛЕМА</h3><p>Юридический центр получал переходы в социальные сети, но они не превращались в обращения: около 1 000 переходов в сообщество не дали ни одной заявки.</p><p>Аудит показал: проблема не в трафике. Фактическая конверсия менеджера из первичного обращения в договор составляла около 10% при ожидаемых руководителем 80%, а обращения ждали ответа от 12 до 48 часов — часть потенциальных клиентов уходила к конкурентам.</p><p>Бизнес терял клиентов на каждом шаге — от первого перехода до заключения договора.</p><div class="case-placeholders"><img src="/main2/case-vk.webp" alt="Сообщество юридического центра ВКонтакте после перезапуска" loading="lazy"><img src="/main2/case-site.webp" alt="Сайт юридического центра после редизайна" loading="lazy"></div></div><div><h3>ЧТО СДЕЛАЛИ</h3><p><b>Аналитика и стратегия.</b> Аудит соцсетей, анализ ниши и конкурентов, сформировали УТП и проверили интерес аудитории к предложениям через контент.</p><p><b>Перезапуск сообщества.</b> Новое оформление и структура: понятный оффер, быстрое меню, кнопки обращения и закреплённый пост с акцией. Сообщество стало точкой привлечения клиентов.</p><p><b>Контент-маркетинг.</b> Около 90 публикаций за три месяца и две фотосессии: контент одновременно информировал аудиторию и тестировал предложения.</p><p><b>Автоматизация обращений.</b> Чат-бот с диагностикой ситуации собирал и квалифицировал информацию о потребности клиента; менеджер и руководитель сразу получали уведомление с параметрами обращения.</p><p><b>Сайт, реклама и новые каналы.</b> Разработали сайт юридического центра и запустили таргетированную рекламу (аудитории конкурентов собрали через TargetHunter). Создали и упаковали канал в MAX как дополнительную площадку для коммуникации с аудиторией.</p><div class="case-results"><h3>РЕЗУЛЬТАТЫ</h3><p>• <b>1 200 000 ₽</b> — заключённые договоры: 8 из 25 лидов.<br>• <b>32%</b> — конверсия лидов в договоры.<br>• Около 90 публикаций, две фотосессии и перезапущенное сообщество с удобной навигацией.<br>• Чат-бот для диагностики ситуации клиента и квалификации обращений.<br>• Новый сайт, запущенная реклама и канал в MAX.</p><h3>ГЛАВНЫЙ ВЫВОД</h3><p>Бизнес терял клиентов не только до обращения, но и после него — из-за неочевидного предложения и низкой конверсии при обработке обращений.</p><p>Перестроили путь от первого знакомства с центром до квалифицированного обращения — и продвижение начало приносить не трафик, а договоры.</p></div></div></div></section>
+    <section id="case-detail" class="screen case-detail">
+      <h2>Запуск системы привлечения, квалификации и конверсии клиентов для юридического центра</h2>
+      <div class="case-context">
+        <span>Сфера: <b>Банкротство физических лиц</b></span>
+        <span>Период: <b>3 месяца</b></span>
+        <span>Регион: <b>Карелия</b></span>
+        <span>Формат: <b>Комплексный маркетинг</b></span>
+      </div>
+      <div class="case-metrics">
+        <b>25 <small>привлечённых лидов</small></b>
+        <b>8 <small>заключённых договоров</small></b>
+        <b>1,2 млн ₽ <small>объём заключённых договоров</small></b>
+        <b>32% <small>конверсия лидов в договоры</small></b>
+      </div>
+      <div class="case-columns">
+        <div class="case-problem">
+          <h3>Проблема</h3>
+          <p>Юридический центр получал переходы в социальные сети, но они не превращались в обращения: около 1 000 переходов в сообщество не дали ни одной заявки.</p>
+          <p>Аудит показал: проблема не в трафике. Фактическая конверсия менеджера из первичного обращения в договор составляла около 10% при ожидаемых руководителем 80%, а обращения ждали ответа от 12 до 48 часов — часть потенциальных клиентов уходила к конкурентам.</p>
+          <p>Бизнес терял клиентов на каждом шаге — от первого перехода до заключения договора.</p>
+          <div class="case-placeholders">
+            <figure>
+              <a href="/main2/case-vk.webp" target="_blank" rel="noopener">
+                <img src="/main2/case-vk.webp" width="1200" height="894" decoding="async" alt="Сообщество юридического центра ВКонтакте после перезапуска" loading="lazy">
+              </a>
+              <figcaption>Сообщество ВКонтакте после перезапуска</figcaption>
+            </figure>
+            <figure>
+              <a href="/main2/case-site.webp" target="_blank" rel="noopener">
+                <img src="/main2/case-site.webp" width="1200" height="590" decoding="async" alt="Сайт юридического центра после редизайна" loading="lazy">
+              </a>
+              <figcaption>Сайт юридического центра после редизайна</figcaption>
+            </figure>
+          </div>
+        </div>
+        <div class="case-actions">
+          <h3>Что сделали</h3>
+          <div>
+            <h4>Аналитика и стратегия</h4>
+            <p>Аудит соцсетей, анализ ниши и конкурентов, сформировали УТП и проверили интерес аудитории к предложениям через контент.</p>
+          </div>
+          <div>
+            <h4>Перезапуск сообщества</h4>
+            <p>Новое оформление и структура: понятный оффер, быстрое меню, кнопки обращения и закреплённый пост с акцией. Сообщество стало точкой привлечения клиентов.</p>
+          </div>
+          <div>
+            <h4>Контент-маркетинг</h4>
+            <p>Около 90 публикаций за три месяца и две фотосессии: контент одновременно информировал аудиторию и тестировал предложения.</p>
+          </div>
+          <div>
+            <h4>Автоматизация обращений</h4>
+            <p>Чат-бот с диагностикой ситуации собирал и квалифицировал информацию о потребности клиента. Менеджер и руководитель сразу получали уведомление с параметрами обращения.</p>
+          </div>
+          <div>
+            <h4>Сайт, реклама и новые каналы</h4>
+            <p>Разработали сайт юридического центра и запустили таргетированную рекламу (аудитории конкурентов собрали через TargetHunter). Создали и упаковали канал в MAX как дополнительную площадку для коммуникации с аудиторией.</p>
+          </div>
+        </div>
+      </div>
+      <div class="case-results">
+        <h3>Результаты</h3>
+        <ul>
+          <li><b>1 200 000 ₽</b> — заключённые договоры: 8 из 25 лидов.</li>
+          <li><b>32%</b> — конверсия лидов в договоры.</li>
+          <li>Около 90 публикаций, две фотосессии и перезапущенное сообщество с удобной навигацией.</li>
+          <li>Чат-бот для диагностики ситуации клиента и квалификации обращений.</li>
+          <li>Новый сайт, запущенная реклама и канал в MAX.</li>
+        </ul>
+      </div>
+      <div class="case-conclusion">
+        <h3>Главный вывод</h3>
+        <p>Бизнес терял клиентов не только до обращения, но и после него — из-за неочевидного предложения и низкой конверсии при обработке обращений.</p>
+        <p>Перестроили путь от первого знакомства с центром до квалифицированного обращения — и продвижение начало приносить не трафик, а договоры.</p>
+      </div>
+    </section>
 
 
-    <section class="screen hero"><h1>Внешний отдел маркетинга<br>для вашего бизнеса<br>без найма в штат</h1><div class="portrait"><img src="/main2/portrait-studio.webp" alt="Артём Селифанов"></div><p class="lead">Одна площадка, реклама, посадочная или бот и аналитика каждую неделю. 125&nbsp;000 ₽ в месяц</p><div class="actions"><a class="black-btn" :href="tgSection('главный экран')">Написать в Telegram</a><a class="line-btn" :href="max">MAX</a></div></section><section class="screen proof-strip"><div class="proof-item"><b>6 лет</b><span>в системе поддержки предпринимательства</span></div><div class="proof-item"><b>55 000+</b><span>совокупной аудитории собственных площадок</span></div><div class="proof-item"><b>200+</b><span>обучений и мероприятий</span></div><div class="proof-item"><b>в 3,2 раза</b><span>рост конверсии лидов в договоры в кейсе</span></div></section><QuizDiag />
-    <section id="cases" class="screen evidence"><h2>РЕЗУЛЬТАТЫ<br>ВАЖНЕЕ ОБЕЩАНИЙ.</h2><div class="evidence-grid"><div><div class="case-image"><img src="/main2/networking-group.webp" alt="Участники нетворкинг-встречи перед проектором" loading="lazy"></div><p class="caption">01. ЦИФРОВЫЕ КАНАЛЫ / МЕТРИКИ<br>• 8 социальных сетей<br>• 55 000+ подписчиков<br>• 2,5 млн+ охват VK</p></div><div class="stats"><b>6 ЛЕТ <small>Опыт в поддержке предпринимательства</small></b><b>40+ <small>Бизнес-миссий</small></b><b>200+ <small>Мероприятий и обучений</small></b><b>x 2.3 раза <small>Средний рост заявок</small></b></div></div></section>
+    <section id="cases" class="screen evidence"><h2>РЕЗУЛЬТАТЫ<br>ВАЖНЕЕ ОБЕЩАНИЙ.</h2><div class="evidence-grid"><div><div class="case-image"><img src="/main2/networking-group-960.webp" width="960" height="720" decoding="async" alt="Участники нетворкинг-встречи перед проектором" loading="lazy"></div><p class="caption">01. ЦИФРОВЫЕ КАНАЛЫ / МЕТРИКИ<br>• 8 социальных сетей<br>• 55 000+ подписчиков<br>• 2,5 млн+ охват VK</p></div><div class="stats"><b>6 ЛЕТ <small>Опыт в поддержке предпринимательства</small></b><b>40+ <small>Бизнес-миссий</small></b><b>200+ <small>Мероприятий и обучений</small></b><b>x 2.3 раза <small>Средний рост заявок</small></b></div></div></section>
     <SystemArchitecture />
     <section id="services" class="screen services"><h2>Инструменты для<br>развития бизнеса</h2><div class="service-grid"><NuxtLink v-for="s in services" :key="s[0]" :to="s[3]" :aria-label="`Подробнее об услуге «${s[1]}»`" :class="['service-cell', 'cell-'+s[0], {featured:s[0]==='06'}]"><span v-if="s[0]==='06'" class="svc-badge">Рекомендуемый формат</span><span class="svc-top"><strong>{{s[1]}}</strong><span class="svc-price">{{s[2]}}</span></span><span v-if="s[0]==='06'" class="svc-list"><span>• Стратегия и ведение 1 площадки</span><span>• Настройка и ведение рекламы</span><span>• Доработка посадочной страницы или бота</span><span>• Ежемесячная ответственность</span><span>• Аудит отдела продаж</span></span><span class="svc-icons" v-html="serviceIcons[s[0]]"></span><span v-if="s[0]==='06'" class="svc-more">Подробнее о комплексной услуге →</span><span v-else class="svc-arrow">Подробнее →</span></NuxtLink></div><a class="svc-request" href="#calculator">Запросить индивидуальный расчёт стоимости →</a></section>
     <section id="calculator" class="screen calculator"><ServiceCalculator /></section>
-    <section id="about" class="screen about"><h2>Маркетинг начинается<br>с понимания бизнеса</h2><div class="about-grid"><div class="portrait"><img src="/main2/about-portrait.webp" alt="Артём Селифанов"></div><div><p>Я не сапожник без сапог. Сам развиваю собственные проекты, веду социальные сети, работаю с сайтом, использую чат-боты и мессенджеры, тестирую разные способы привлечения аудитории. Всё, что предлагаю клиентам, проверяю на практике в собственном продвижении.</p><p>Шесть лет я руководил Центром поддержки предпринимательства Республики Карелия. За это время поработал с сотнями предпринимателей, изучил разные бизнес-модели и увидел, с какими задачами компании сталкиваются на самом деле. Проводил обучение по разработке бизнес-планов, помогал оценивать идеи и готовить проекты к запуску.</p><p>Сегодня я применяю этот опыт уже как независимый маркетолог: развиваю собственные площадки, помогаю бизнесу находить аудиторию, выстраивать продвижение и превращать цифровые инструменты в работающую систему. Не просто советую, что делать, а сам прохожу этот путь и отвечаю за практическую реализацию.</p></div></div><div class="expstats"><div class="expstats-top"><div class="expstats-big"><div class="expstats-num">55 000+</div><p>совокупная аудитория собственных страниц, сообществ и каналов в социальных сетях и мессенджерах</p></div><div class="expstats-side"><h3>МОЙ ОПЫТ<br>В ЦИФРАХ.</h3></div></div><div class="expstats-grid"><div class="stat-cell"><span class="stat-label">ВКОНТАКТЕ</span><b>11 000 подписчиков</b><small>охват 2,5 млн.</small></div><div class="stat-cell"><span class="stat-label">СЕТКА</span><b>34 000 участников</b><small>сообщество «Нескучный Нетворкинг»</small></div><div class="stat-cell"><span class="stat-label">TENCHAT</span><b>6 000 подписчиков</b></div><div class="stat-cell"><span class="stat-label">TELEGRAM</span><b>1 300 подписчиков</b><small>3 канала суммарно</small></div><div class="stat-cell stat-wide"><span class="stat-label">MAX</span><b>280 подписчиков</b><small>личная страница и 3 канала</small></div><div class="stat-cell"><span class="stat-label">ДЗЕН</span><b>572 472</b><small>охват аудитории</small></div><div class="stat-cell"><span class="stat-label">THREADS</span><b>800 подписчиков</b></div></div><p class="expstats-note">* Совокупная оценка аудитории всех площадок. Подписчики на разных платформах могут пересекаться.</p></div></section>
+    <section id="about" class="screen about"><h2>Маркетинг начинается<br>с понимания бизнеса</h2><div class="about-grid"><div class="portrait"><img src="/main2/about-portrait-520.webp" width="520" height="520" loading="lazy" decoding="async" alt="Артём Селифанов"></div><div><p>Я не сапожник без сапог. Сам развиваю собственные проекты, веду социальные сети, работаю с сайтом, использую чат-боты и мессенджеры, тестирую разные способы привлечения аудитории. Всё, что предлагаю клиентам, проверяю на практике в собственном продвижении.</p><p>Шесть лет я руководил Центром поддержки предпринимательства Республики Карелия. За это время поработал с сотнями предпринимателей, изучил разные бизнес-модели и увидел, с какими задачами компании сталкиваются на самом деле. Проводил обучение по разработке бизнес-планов, помогал оценивать идеи и готовить проекты к запуску.</p><p>Сегодня я применяю этот опыт уже как независимый маркетолог: развиваю собственные площадки, помогаю бизнесу находить аудиторию, выстраивать продвижение и превращать цифровые инструменты в работающую систему. Не просто советую, что делать, а сам прохожу этот путь и отвечаю за практическую реализацию.</p></div></div><div class="expstats"><div class="expstats-top"><div class="expstats-big"><div class="expstats-num">55 000+</div><p>совокупная аудитория собственных страниц, сообществ и каналов в социальных сетях и мессенджерах</p></div><div class="expstats-side"><h3>МОЙ ОПЫТ<br>В ЦИФРАХ.</h3></div></div><div class="expstats-grid"><div class="stat-cell"><span class="stat-label">ВКОНТАКТЕ</span><b>11 000 подписчиков</b><small>охват 2,5 млн.</small></div><div class="stat-cell"><span class="stat-label">СЕТКА</span><b>34 000 участников</b><small>сообщество «Нескучный Нетворкинг»</small></div><div class="stat-cell"><span class="stat-label">TENCHAT</span><b>6 000 подписчиков</b></div><div class="stat-cell"><span class="stat-label">TELEGRAM</span><b>1 300 подписчиков</b><small>3 канала суммарно</small></div><div class="stat-cell stat-wide"><span class="stat-label">MAX</span><b>280 подписчиков</b><small>личная страница и 3 канала</small></div><div class="stat-cell"><span class="stat-label">ДЗЕН</span><b>572 472</b><small>охват аудитории</small></div><div class="stat-cell"><span class="stat-label">THREADS</span><b>800 подписчиков</b></div></div><p class="expstats-note">* Совокупная оценка аудитории всех площадок. Подписчики на разных платформах могут пересекаться.</p></div></section>
     <section id="process" class="screen process process-reference"><h2>От анализа<br>до реализации</h2><div class="process-axis"><article v-for="(s,i) in steps" :key="s[0]" :class="'step step-'+i"><b>{{s[0]}}</b><h3>{{s[1]}}</h3><p>{{s[2]}}</p><small><span v-for="item in s[3]" :key="item">• {{item}}</span></small></article><div class="axis-line"></div></div><div class="process-note"><b>КАЖДЫЙ ЭТАП ФИКСИРУЕТСЯ В СОГЛАШЕНИИ //</b><p>Прозрачный процесс, понятные промежуточные итоги и еженедельный контроль ключевых метрик.</p><div class="actions"><a class="black-btn" :href="tgSection('процесс')">Обсудить задачу в Telegram →</a><a class="line-btn" :href="max">Написать в MAX</a></div></div></section>
     <section id="faq" class="screen faq"><MainFaq /></section>
     <section id="contacts" class="screen contact"><h2>Давайте обсудим,<br>как привлечь больше<br>клиентов в ваш бизнес</h2><p class="lead">Расскажите о своей задаче. Разберём текущую ситуацию, определим точки роста и обсудим подходящие инструменты продвижения.</p><div class="actions"><a class="black-btn" :href="tgSection('контакты')">Обсудить задачу в Telegram →</a><a class="line-btn" :href="max">Написать в MAX →</a></div></section>
   </main><SiteFooter />
 </div></template>
 <style scoped>
-@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
 .editorial{--bg:#f4f3ef;--ink:#111;--muted:#656565;--line:#c8c8c3;background:var(--bg);color:var(--ink);font-family:Manrope,Arial,sans-serif;overflow:hidden}.header,.screen,footer{max-width:1180px;margin:auto;position:relative;z-index:1}.header{height:94px;display:flex;align-items:flex-start;justify-content:space-between;padding:27px 0;font-size:12px}.header span{margin-left:auto;margin-right:55px}.name{font-weight:800;line-height:1.05;color:inherit;text-decoration:none}.menu-button,.menu-head button{background:none;border:0;font:inherit}.screen{padding:42px 0 75px}.meta{font-size:12px;color:#666;display:flex;justify-content:space-between;border-bottom:1px solid var(--line);padding-bottom:10px;margin-bottom:55px}.meta span{font-size:11px}.screen label{font-size:12px;display:block;margin-bottom:18px}.screen h1,.screen h2{font-size:68px;line-height:.98;letter-spacing:-.07em;margin:0 0 28px;font-weight:800}.hero h1{max-width:900px}.lead{font-size:17px;line-height:1.45;max-width:760px}.micro{font-size:12px;color:var(--muted);margin:18px 0 38px}.portrait{width:360px;background:#ddd;border:1px solid var(--line);margin-left:auto}.portrait img{width:100%;display:block}.portrait small{display:block;padding:8px;font-size:10px}.hero .portrait{position:absolute;right:0;top:28px}.hero .lead,.hero .actions,.hero .micro{max-width:650px}.actions{display:flex;gap:14px;flex-wrap:wrap}.black-btn,.line-btn{display:inline-block;border:1px solid var(--ink);border-radius:24px;padding:12px 22px;text-decoration:none;color:inherit;font-size:14px}.black-btn{background:var(--ink);color:#fff}.hero .actions{margin-bottom:20px}.evidence-grid,.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:30px}.case-image{height:310px;background:#d8d8d4;border:1px solid var(--line);display:flex;align-items:center;justify-content:center;color:#777;font-size:12px}.caption{font-size:12px;line-height:1.7}.stats{border-top:1px solid var(--ink)}.stats b{display:flex;justify-content:space-between;align-items:center;font-size:38px;border-bottom:1px solid var(--line);padding:11px 0}.stats small{font-size:13px;font-weight:400;text-align:right}.stats p{font-size:13px;line-height:1.6}.text-btn{border:0;background:none;text-decoration:underline;padding:15px 0;font-weight:700}.detail,.selected-note{border:1px solid var(--line);padding:16px;font-size:13px}.system .lead{margin-bottom:45px}.flow{display:flex;align-items:center;justify-content:space-between;margin:35px 0}.flow button{background:none;border:1px solid var(--ink);border-radius:5px;padding:11px 17px;font:inherit}.flow .chosen{background:var(--ink);color:#fff}.flow i{font-style:normal}.system-notes{display:grid;grid-template-columns:1fr 1fr}.system-notes article{border:1px solid var(--line);padding:16px}.system-notes p{font-size:12px}.services h2{margin-bottom:35px}.service-list{border-top:1px solid var(--ink)}.service-list a{display:grid;grid-template-columns:70px 1fr 230px;border-bottom:1px solid var(--line);padding:14px 0;font-size:14px;color:inherit;text-decoration:none}.service-list a strong{font-weight:600}.service-list a span{text-align:right}.service-list .featured{font-weight:800}.complex{background:var(--ink);color:#fff;padding:14px 18px;display:flex;justify-content:space-between;align-items:center;font-size:13px}.complex .line-btn{border-color:#fff;color:#fff}.about h2{margin-bottom:55px}.about-grid .portrait{margin:0;width:100%;max-width:520px}.about-grid .lead{font-size:19px}.facts{display:grid;grid-template-columns:repeat(3,1fr);margin:35px 0;border-top:1px solid var(--ink);border-bottom:1px solid var(--ink)}.facts b{font-size:48px;padding:18px;border-right:1px solid var(--line)}.facts b:last-child{border:0}.facts small{display:block;font-size:12px;font-weight:400;line-height:1.3}.timeline{display:grid;grid-template-columns:repeat(4,1fr);gap:18px}.timeline h3{grid-column:1/-1;font-size:12px}.timeline div{border-top:1px solid var(--ink);padding-top:12px}.timeline b,.timeline strong{display:block}.timeline p{font-size:12px}.steps{display:grid;grid-template-columns:repeat(4,1fr);gap:20px;position:relative}.steps:before{content:'';position:absolute;top:35px;left:0;right:0;border-top:1px solid var(--ink)}.steps article{position:relative;padding-top:45px}.steps b{font-size:60px;background:var(--bg);padding-right:10px}.steps h3{font-size:16px}.steps small{font-size:11px;line-height:1.6}.contact{padding-bottom:100px}.contact h2{max-width:800px}.contact .lead{margin-bottom:30px}.menu{position:fixed;inset:0;z-index:10;background:var(--bg);padding:0 5vw;overflow:auto}.menu .header{max-width:none}.menu-label{font-size:12px;padding:45px 0 20px}.menu>a{display:grid;grid-template-columns:100px 1fr;align-items:center;border-top:1px solid var(--line);padding:20px 0;text-decoration:none;color:inherit}.menu>a b{font-size:50px}.menu>a strong{font-size:46px}.menu>a small{grid-column:2;font-size:11px}.menu-contact{border-top:1px solid var(--ink);margin-top:20px;padding:20px 0;display:flex;gap:35px}.menu-contact a{color:inherit;text-decoration:none;font-weight:700}footer{padding:60px 0 30px}.footer-title{font-size:96px;font-weight:800;line-height:.82;letter-spacing:-.08em}.footer-grid{display:grid;grid-template-columns:1fr 1fr;border-top:1px solid var(--ink);margin-top:60px;padding-top:20px;gap:30px}.footer-grid b{font-size:11px}.footer-grid p{font-size:13px}.contact-lines{border-top:1px solid var(--ink);margin-top:40px;padding:20px 0;display:flex;flex-direction:column;gap:10px}.contact-lines a{font-size:25px;color:inherit;text-decoration:none}.footer-grid+ .contact-lines+small{font-size:11px;color:var(--muted)}
 @media(max-width:800px){.header,.screen,footer{margin-left:18px;margin-right:18px}.header{height:72px;padding:20px 0}.header span{display:none}.screen{padding-top:28px;padding-bottom:48px}.screen h1,.screen h2{font-size:42px}.hero{padding-top:28px}.hero .portrait{position:relative;top:auto;right:auto;width:65%;margin:0 0 30px auto}.hero h1{max-width:100%}.lead{font-size:15px}.meta{margin-bottom:35px}.evidence-grid,.about-grid{grid-template-columns:1fr}.case-image{height:220px}.flow{flex-wrap:wrap;gap:7px;justify-content:flex-start}.flow i{display:none}.system-notes{grid-template-columns:1fr}.service-list a{grid-template-columns:42px 1fr;gap:7px}.service-list a span{grid-column:2;text-align:left}.complex{display:block}.complex .line-btn{margin-top:15px}.facts{grid-template-columns:1fr}.facts b{border-right:0;border-bottom:1px solid var(--line);font-size:38px}.timeline{grid-template-columns:1fr 1fr}.steps{grid-template-columns:1fr 1fr}.steps:before{display:none}.footer-title{font-size:58px}.footer-grid{grid-template-columns:1fr}.menu>a{grid-template-columns:60px 1fr}.menu>a b{font-size:32px}.menu>a strong{font-size:28px}}
 @media(max-width:480px){.screen h1,.screen h2{font-size:35px}.hero .portrait{width:80%}.actions{flex-direction:column;align-items:stretch}.actions a{text-align:center}.stats b{font-size:30px}.stats small{font-size:11px}.timeline,.steps{grid-template-columns:1fr}.menu>a strong{font-size:24px}}
@@ -146,7 +228,7 @@ useHead({
 .service-cell:nth-child(2) .svc-icons,.service-cell:nth-child(4) .svc-icons{left:26px}
 .svc-arrow{position:absolute;right:4px;bottom:20px;font-size:13px;font-weight:600;color:var(--ink)}
 .service-cell:nth-child(2) .svc-arrow,.service-cell:nth-child(4) .svc-arrow{right:22px}
-.service-cell:nth-child(1) .svc-arrow:hover,.service-cell:nth-child(2) .svc-arrow:hover,.service-cell:nth-child(3) .svc-arrow:hover,.service-cell:nth-child(4) .svc-arrow:hover{color:#EA6D3A}
+.service-cell:nth-child(1) .svc-arrow:hover,.service-cell:nth-child(2) .svc-arrow:hover,.service-cell:nth-child(3) .svc-arrow:hover,.service-cell:nth-child(4) .svc-arrow:hover{color:var(--highlight-orange)}
 .cell-05{grid-column:span 2;min-height:132px}
 .service-cell.featured{grid-column:span 2;background:var(--ink);color:#fff;border-radius:10px;border-top:0;margin-top:18px;padding:24px 26px 58px}
 .service-cell.featured:hover{background:#3a3a3a;color:#fff}
@@ -155,7 +237,7 @@ useHead({
 .service-cell.featured .svc-icons{left:26px;bottom:22px;color:#fff}
 .svc-more{position:absolute;right:26px;bottom:22px;font-size:13px;font-weight:600}
 .svc-request{display:block;text-align:right;margin-top:16px;color:var(--ink);font-size:13px;font-weight:600;text-decoration:none}
-.svc-request:hover{text-decoration:underline;text-underline-offset:4px;color:#EA6D3A}
+.svc-request:hover{text-decoration:underline;text-underline-offset:4px;color:var(--highlight-orange)}
 .expstats{border-top:1px solid var(--ink);margin-top:36px;background:#fff;color:var(--ink)}
 .expstats-top{display:grid;grid-template-columns:1.6fr 1fr;border-bottom:1px solid var(--line)}
 .expstats-big{padding:26px 26px 26px 0}
@@ -227,7 +309,7 @@ footer{padding:6px 0 0}
 .ftr-contact{border-top:1px solid var(--ink);padding-top:16px}
 .ftr-contact-label{font-size:11px;font-weight:700;letter-spacing:.06em;margin-bottom:4px}
 .ftr-contact a{display:flex;align-items:baseline;gap:14px;padding:13px 0;border-top:1px solid var(--line);text-decoration:none;color:var(--ink)}
-.ftr-contact a:hover{color:#EA6D3A}
+.ftr-contact a:hover{color:var(--highlight-orange)}
 .ftr-big b{font-size:25px;font-weight:800;white-space:nowrap}
 .ftr-big span{font-size:14px;color:#333;overflow-wrap:anywhere}
 .ftr-row b{font-size:14px;font-weight:700;white-space:nowrap}
@@ -240,7 +322,7 @@ footer{padding:6px 0 0}
 .ftr-col+.ftr-col{border-left:1px solid var(--line)}
 .ftr-col h4{font-size:12px;font-weight:800;letter-spacing:.05em;margin:0 0 16px}
 .ftr-col a{display:block;font-size:14px;line-height:1.9;color:var(--ink);text-decoration:none}
-.ftr-col a:hover{color:#EA6D3A}
+.ftr-col a:hover{color:var(--highlight-orange)}
 .ftr-col p{font-size:14px;line-height:1.9;margin:0}
 .ftr-links2{display:grid;grid-template-columns:1fr 1fr;gap:24px}
 .ftr-bottom{display:flex;justify-content:space-between;gap:18px;flex-wrap:wrap;border-top:1px solid var(--line);padding:18px 0 26px;font-size:12px;color:var(--muted)}
@@ -266,7 +348,7 @@ footer{background:#111;color:#fff;width:100vw;max-width:none;margin-left:calc(50
 footer{margin-bottom:0}
 .header-nav{display:flex;gap:26px;margin-left:auto;margin-right:28px}
 .header-nav a{color:inherit;text-decoration:none;font-weight:600;font-size:13px;white-space:nowrap}
-.header-nav a:hover{text-decoration:underline;text-underline-offset:4px;color:#EA6D3A}
+.header-nav a:hover{text-decoration:underline;text-underline-offset:4px;color:var(--highlight-orange)}
 .menu-backdrop{position:fixed;inset:0;z-index:65;background:rgba(17,17,17,.18);animation:menu-fade .2s ease both}
 @keyframes menu-in{from{transform:translateX(100%)}to{transform:none}}
 @keyframes menu-fade{from{opacity:0}to{opacity:1}}
@@ -278,10 +360,149 @@ footer{margin-bottom:0}
 .menu .header b{font-size:14px;letter-spacing:.02em}
 .menu .header button{background:none;border:0;font:inherit;font-size:12px;padding:0;cursor:pointer}
 .menu>a{grid-template-columns:36px 1fr;gap:0 12px;padding:12px 0}
-.menu>a:hover{color:#EA6D3A}
+.menu>a:hover{color:var(--highlight-orange)}
 .menu>a b{font-size:12px;font-weight:700;color:var(--muted);font-variant-numeric:tabular-nums}
 .menu>a strong{font-size:20px;line-height:1.2;font-weight:700;letter-spacing:-.01em}
 .menu>a small{display:none}
 .menu-contact{margin-top:12px;padding:16px 0 0;gap:24px;font-size:13px}
 @media(max-width:800px){.header-nav{display:none}.menu{padding:24px 18px}.menu>a{grid-template-columns:32px 1fr;padding:11px 0}.menu>a b{font-size:11px}.menu>a strong{font-size:18px}}
+
+/* Case study reading layout */
+#case-detail .case-context {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 24px;
+  font-size: 15px;
+  line-height: 1.5;
+}
+#case-detail .case-columns {
+  grid-template-columns: minmax(0, .95fr) minmax(0, 1.05fr);
+  gap: clamp(32px, 5vw, 72px);
+  align-items: start;
+}
+#case-detail .case-columns h3, #case-detail .case-results h3, #case-detail .case-conclusion h3 {
+  font-size: 26px;
+  line-height: 1.2;
+  font-weight: 800;
+  letter-spacing: -.035em;
+  margin: 0 0 18px;
+}
+#case-detail .case-columns p, #case-detail .case-results li, #case-detail .case-conclusion p {
+  font-size: 18px;
+  line-height: 1.65;
+  font-weight: 400;
+  margin: 0 0 16px;
+  max-width: 62ch;
+}
+#case-detail .case-actions > div + div {
+  margin-top: 20px;
+}
+#case-detail .case-actions h4 {
+  font-size: 19px;
+  line-height: 1.3;
+  font-weight: 800;
+  margin: 0 0 5px;
+}
+#case-detail .case-actions p { margin-bottom: 0; }
+#case-detail .case-placeholders {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: start;
+  gap: 14px;
+}
+#case-detail .case-placeholders figure { margin: 0; }
+#case-detail .case-placeholders img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+#case-detail .case-placeholders figcaption {
+  font-size: 13px;
+  line-height: 1.45;
+  color: var(--muted);
+  margin-top: 6px;
+}
+#case-detail .case-metrics small { font-size: 14px; line-height: 1.4; }
+#case-detail .case-results {
+  max-width: 1120px;
+  margin: 32px 0 0;
+  padding-top: 24px;
+  border-top: 1px solid var(--line);
+}
+#case-detail .case-results ul {
+  list-style: disc;
+  padding-left: 24px;
+  margin: 0;
+}
+#case-detail .case-results li { margin-bottom: 8px; }
+#case-detail .case-conclusion {
+  border-left: 3px solid #2457ff;
+  padding: 4px 0 4px 20px;
+  margin-top: 28px;
+  max-width: 800px;
+}
+#case-detail .case-conclusion p:last-child { margin-bottom: 0; }
+@media (max-width: 800px) {
+  #case-detail .case-columns { grid-template-columns: 1fr; gap: 24px; }
+  #case-detail .case-columns p, #case-detail .case-results li, #case-detail .case-conclusion p { font-size: 16px; }
+  #case-detail .case-columns h3, #case-detail .case-results h3, #case-detail .case-conclusion h3 { font-size: 23px; }
+  #case-detail .case-metrics small { font-size: 13px; }
+}
+
+/* Highlight the most important information on the home page. */
+.editorial {
+  --highlight-orange: #e95008;
+
+  --highlight-ink: #171717;
+  --highlight-pale: #fff5ef;
+}
+#case-detail .case-metrics {
+  background: var(--highlight-pale);
+  border: 1px solid #eadfd9;
+  border-radius: 12px;
+  overflow: hidden;
+}
+#case-detail .case-metrics > b {
+  color: var(--ink);
+  padding: 22px 18px;
+  border-color: #eadfd9;
+}
+#case-detail .case-metrics small { color: #505050; }
+#case-detail .case-conclusion {
+  background: var(--highlight-pale);
+  border-left: 4px solid var(--highlight-orange);
+  border-radius: 0 12px 12px 0;
+  padding: 22px 24px;
+}
+#case-detail .case-conclusion h3 { color: var(--highlight-ink); }
+#services .service-cell.featured {
+  background: var(--highlight-pale);
+  border: 1px solid #eadfd9;
+  border-radius: 12px;
+  color: var(--ink);
+  padding-left: 18px;
+  padding-right: 18px;
+}
+#services .service-cell.featured .svc-badge {
+  color: var(--highlight-ink);
+  border-color: #ddd;
+}
+#services .service-cell.featured:hover { background: #fff0e8; }
+#process .process-note {
+  background: #191919;
+  border-top: 5px solid var(--highlight-orange);
+  color: white;
+  border-radius: 12px;
+  padding: clamp(20px, 3vw, 36px);
+}
+#process .process-note b { font-size: 15px; color: white; }
+#process .process-note p { font-size: 17px; line-height: 1.5; margin: 10px 0 16px; }
+#process .process-note .black-btn { background: white; border-color: white; color: #171717; }
+#process .process-note .line-btn { color: white; border-color: white; }
+#process .process-note a:focus-visible { outline: 2px solid white; outline-offset: 3px; }
+@media (max-width: 800px) {
+  #case-detail .case-metrics > b { padding: 16px 12px; }
+  #case-detail .case-metrics > b:nth-child(2n) { border-right: 0; }
+  #case-detail .case-conclusion { padding: 18px; }
+}
 </style>

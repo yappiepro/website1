@@ -77,7 +77,7 @@ useHead({
   <SiteHeader home />
   <main>
     <section class="screen hero"><h1>Внешний отдел маркетинга<br>для вашего бизнеса<br>без найма в штат</h1><div class="portrait"><img src="/main2/portrait-studio.webp" srcset="/main2/portrait-studio-432.webp 432w, /main2/portrait-studio-640.webp 640w, /main2/portrait-studio.webp 864w" sizes="(max-width: 480px) 80vw, (max-width: 800px) 65vw, 360px" width="864" height="1152" fetchpriority="high" decoding="async" alt="Артём Селифанов"></div><p class="lead">Одна площадка, реклама, посадочная или бот и аналитика каждую неделю. 125&nbsp;000 ₽ в месяц</p><div class="actions"><a class="black-btn" :href="tgSection('главный экран')">Написать в Telegram</a><a class="line-btn" :href="max">MAX</a></div></section><section class="screen proof-strip"><div class="proof-item"><b>6 лет</b><span>в системе поддержки предпринимательства</span></div><div class="proof-item"><b>55 000+</b><span>совокупной аудитории собственных площадок</span></div><div class="proof-item"><b>200+</b><span>обучений и мероприятий</span></div><div class="proof-item"><b>в 3,2 раза</b><span>рост конверсии лидов в договоры в кейсе</span></div></section><QuizDiag />
-    <section class="screen social-platforms platforms-ref"><h2>Площадки, на которых<br>есть ваша аудитория</h2><p class="lead">Каждая площадка решает свою задачу: реклама приводит холодный трафик, контент греет и прогревает, мессенджеры доводят до заявки. Выбираем связку под вашу нишу и бюджет.</p><div class="plat-subhead"><span>СОЦИАЛЬНЫЕ СЕТИ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-socials"><article class="plat-card"><header><h3>ВКонтакте</h3><span class="plat-icon">VK</span></header><p class="plat-desc"><b>Быстрый запуск рекламы и локальный спрос.</b> Таргет по гео и интересам, сообщества и товары приводят заявки уже в первые недели.</p></article><article class="plat-card"><header><h3>Telegram</h3><span class="plat-icon"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z" fill="currentColor"/></svg></span></header><p class="plat-desc"><b>Прогрев тёплой аудитории и продажи через экспертный контент.</b> Посты и воронки с ботом собирают заявки без рекламного бюджета.</p></article><article class="plat-card"><header><h3>Дзен</h3><span class="plat-icon">✦</span></header><p class="plat-desc"><b>Органический охват без прямого бюджета.</b> Статьи и обзоры приводят читателей, которые уже ищут решение своей задачи.</p></article><article class="plat-card"><header><h3>TenChat</h3><span class="plat-icon">T</span></header><p class="plat-desc"><b>B2B-связи и деловая репутация.</b> Партнёры, заказчики и рекомендации внутри профессионального сообщества.</p></article><article class="plat-card"><header><h3>Сетка</h3><span class="plat-icon">S</span></header><p class="plat-desc"><b>Экспертность и личный бренд.</b> Полезные связи со специалистами и предпринимателями без рекламных затрат.</p></article></div><div class="plat-subhead"><span>МЕССЕНДЖЕРЫ И КАНАЛЫ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-msg"><article class="plat-card"><header><h3>MAX</h3><span class="plat-icon">◯</span></header><p class="plat-desc"><b>Дополнительный канал в российской цифровой среде.</b> Подписчики мессенджера и прямое взаимодействие с аудиторией.</p></article><article class="plat-card"><header><h3>Threads</h3><span class="plat-icon">@</span></header><p class="plat-desc"><b>Узнаваемость через короткие публикации и обсуждения.</b> Личный бренд, который растёт на мнениях и живом диалоге.</p></article></div><p class="plat-statement">Выбираем каналы на основе целей бизнеса — а не просто присутствуем везде.</p></section>
+    <section class="screen social-platforms platforms-ref"><h2>Площадки, на которых<br>есть ваша аудитория</h2><p class="lead">Каждая площадка решает свою задачу: реклама приводит холодный трафик, контент греет и прогревает, мессенджеры доводят до заявки. Выбираем связку под вашу нишу и бюджет.</p><div class="plat-subhead"><span>СОЦИАЛЬНЫЕ СЕТИ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-socials"><article class="plat-card"><header><h3>ВКонтакте</h3><span class="plat-icon platform-vk" aria-hidden="true">VK</span></header><p class="plat-desc"><b>Быстрый запуск рекламы и локальный спрос.</b> Таргет по гео и интересам, сообщества и товары приводят заявки уже в первые недели.</p></article><article class="plat-card"><header><h3>Telegram</h3><span class="plat-icon platform-telegram" aria-hidden="true"><svg viewBox="0 0 24 24" width="13" height="13" aria-hidden="true"><path d="M2 21l21-9L2 3v7l15 2-15 2z" fill="currentColor"/></svg></span></header><p class="plat-desc"><b>Прогрев тёплой аудитории и продажи через экспертный контент.</b> Посты и воронки с ботом собирают заявки без рекламного бюджета.</p></article><article class="plat-card"><header><h3>Дзен</h3><span class="plat-icon platform-dzen" aria-hidden="true">✦</span></header><p class="plat-desc"><b>Органический охват без прямого бюджета.</b> Статьи и обзоры приводят читателей, которые уже ищут решение своей задачи.</p></article><article class="plat-card"><header><h3>TenChat</h3><span class="plat-icon platform-tenchat" aria-hidden="true">T</span></header><p class="plat-desc"><b>B2B-связи и деловая репутация.</b> Партнёры, заказчики и рекомендации внутри профессионального сообщества.</p></article><article class="plat-card"><header><h3>Сетка</h3><span class="plat-icon platform-setka" aria-hidden="true">С</span></header><p class="plat-desc"><b>Экспертность и личный бренд.</b> Полезные связи со специалистами и предпринимателями без рекламных затрат.</p></article></div><div class="plat-subhead"><span>МЕССЕНДЖЕРЫ И КАНАЛЫ</span><span class="plat-line"></span></div><div class="plat-grid plat-grid-msg"><article class="plat-card"><header><h3>MAX</h3><span class="plat-icon platform-max" aria-hidden="true">◯</span></header><p class="plat-desc"><b>Дополнительный канал в российской цифровой среде.</b> Подписчики мессенджера и прямое взаимодействие с аудиторией.</p></article><article class="plat-card"><header><h3>Threads</h3><span class="plat-icon platform-threads" aria-hidden="true">@</span></header><p class="plat-desc"><b>Узнаваемость через короткие публикации и обсуждения.</b> Личный бренд, который растёт на мнениях и живом диалоге.</p></article></div><p class="plat-statement">Выбираем каналы на основе целей бизнеса — а не просто присутствуем везде.</p></section>
 
     <section id="case-detail" class="screen case-detail">
       <h2>Запуск системы привлечения, квалификации и конверсии клиентов для юридического центра</h2>
@@ -451,10 +451,10 @@ footer{margin-bottom:0}
 
 /* Highlight the most important information on the home page. */
 .editorial {
-  --highlight-orange: #e95008;
+  --highlight-orange: #d44100;
 
-  --highlight-ink: #171717;
-  --highlight-pale: #fff5ef;
+  --highlight-ink: white;
+  --highlight-pale: var(--highlight-orange);
 }
 #case-detail .case-metrics {
   background: var(--highlight-pale);
@@ -463,11 +463,11 @@ footer{margin-bottom:0}
   overflow: hidden;
 }
 #case-detail .case-metrics > b {
-  color: var(--ink);
+  color: white;
   padding: 22px 18px;
   border-color: #eadfd9;
 }
-#case-detail .case-metrics small { color: #505050; }
+#case-detail .case-metrics small { color: white; }
 #case-detail .case-conclusion {
   background: var(--highlight-pale);
   border-left: 4px solid var(--highlight-orange);
@@ -479,7 +479,7 @@ footer{margin-bottom:0}
   background: var(--highlight-pale);
   border: 1px solid #eadfd9;
   border-radius: 12px;
-  color: var(--ink);
+  color: white;
   padding-left: 18px;
   padding-right: 18px;
 }
@@ -487,9 +487,9 @@ footer{margin-bottom:0}
   color: var(--highlight-ink);
   border-color: #ddd;
 }
-#services .service-cell.featured:hover { background: #fff0e8; }
+#services .service-cell.featured:hover { background: var(--highlight-orange); }
 #process .process-note {
-  background: #191919;
+  background: var(--highlight-orange);
   border-top: 5px solid var(--highlight-orange);
   color: white;
   border-radius: 12px;
@@ -497,7 +497,7 @@ footer{margin-bottom:0}
 }
 #process .process-note b { font-size: 15px; color: white; }
 #process .process-note p { font-size: 17px; line-height: 1.5; margin: 10px 0 16px; }
-#process .process-note .black-btn { background: white; border-color: white; color: #171717; }
+#process .process-note .black-btn { background: white; border-color: white; color: #111; }
 #process .process-note .line-btn { color: white; border-color: white; }
 #process .process-note a:focus-visible { outline: 2px solid white; outline-offset: 3px; }
 @media (max-width: 800px) {
@@ -505,4 +505,16 @@ footer{margin-bottom:0}
   #case-detail .case-metrics > b:nth-child(2n) { border-right: 0; }
   #case-detail .case-conclusion { padding: 18px; }
 }
+#case-detail .case-conclusion, #services .service-cell.featured .svc-list { color: white; }
+#services .service-cell.featured .svc-badge { background: transparent; border-color: white; }
+
+.plat-icon.platform-vk { background: #0077ff; color: white; }
+.plat-icon.platform-telegram { background: #229ed9; color: white; }
+.plat-icon.platform-dzen { background: #171717; color: white; }
+.plat-icon.platform-tenchat { background: #e83d45; color: white; }
+.plat-icon.platform-setka { background: #7026d9; color: white; }
+.plat-icon.platform-max { background: #6b43e8; color: white; }
+.plat-icon.platform-threads { background: #171717; color: white; }
+
+#about .about-grid p + p { margin-top: 1.25em; }
 </style>

@@ -12,7 +12,7 @@ const pageSlug = '/services/sozdanie-sajtov/'
 const openFaq = ref(-1)
 const formats = [
   {
-    number: '01', type: 'landing', title: 'Лендинг', price: '80 000 ₽',
+    number: '01', type: 'landing', title: 'Лендинг', price: 'от 50 000 ₽',
     description: 'Полноценный одностраничный сайт для презентации компании, отдельного продукта или услуги. Последовательная структура раскрывает предложение, преимущества, отвечает на вопросы клиента и приводит к обращению.',
   },
   {
@@ -45,7 +45,7 @@ const process = [
   { title: 'Проверка и запуск', text: 'Тестируем отображение и работоспособность основных элементов перед публикацией.' },
 ]
 const faq = [
-  { q: 'Сколько стоит создание сайта?', a: 'Лендинг — 80 000 ₽, многостраничный сайт — от 80 000 ₽, интернет-магазин — от 150 000 ₽. Финальная смета зависит от объёма контента, дизайна, функционала и интеграций.' },
+  { q: 'Сколько стоит создание сайта?', a: 'Лендинг — от 50 000 ₽, многостраничный сайт — от 80 000 ₽, интернет-магазин — от 150 000 ₽. Финальная смета зависит от объёма контента, дизайна, функционала и интеграций.' },
   { q: 'Чем лендинг отличается от многостраничного сайта?', a: 'Лендинг последовательно раскрывает одно предложение на одной странице. Многостраничный сайт подходит, когда нужно отдельно представить несколько услуг, направлений, проектов или разделов.' },
   { q: 'Сколько стоит дополнительная страница?', a: 'Дополнительная страница для многостраничного сайта стоит 10 000 ₽. Состав и объём контента согласуем до начала разработки.' },
   { q: 'Что входит в стоимость интернет-магазина?', a: 'Базовая разработка включает каталог до 200 товаров. Оплата сервисов, нестандартные интеграции и дополнительные функции рассчитываются отдельно.' },
@@ -55,7 +55,7 @@ const faq = [
 const contactClick = (to) => trackClick('click_service_cta', { from_slug: pageSlug, to })
 
 useSeoMeta({
-  title: 'Создание сайтов для бизнеса — от 80 000 ₽ | Артём Селифанов',
+  title: 'Создание сайтов для бизнеса — от 50 000 ₽ | Артём Селифанов',
   description: 'Нужен сайт, который понятно представляет компанию и помогает получать обращения? Разработаю лендинг или многостраничный сайт от 80 000 ₽, интернет-магазин — от 150 000 ₽.',
   robots: 'index, follow',
 })
@@ -223,4 +223,10 @@ useHead({
 @media(max-width:420px){.hero-work{height:176px}.hero-mock-one{height:166px}.hero-mock-two{height:149px}.hero-mock-three{height:122px}.format-card{grid-template-columns:1fr}.format-kicker,.format-price,.format-card>p,.format-preview{grid-column:1;grid-row:auto}.format-preview{height:210px;margin-top:12px}.contact-actions{flex-direction:column;align-items:stretch}.contact-actions a{text-align:center}.orbit{max-width:115px;font-size:10px}.orbit small{font-size:8px}.ecosystem-center{width:150px;min-height:58px;font-size:12px}}
 @media(max-width:680px){.hero-copy>p{font-size:15px}.factor-title,.principle-card b{font-size:13px}.factor-card p,.pricing-note,.principle-card p,.process-list p,.faq-answer{font-size:13px}.small-note{font-size:12px}.process-list b,.faq-question{font-size:15px}.related-service b{font-size:16px}.related-service>span:not(.eyebrow){font-size:12px}.contact-section>p{font-size:15px}}
 .ecosystem-center{background:#fff}
+.format-card:first-child {
+  background: #d44100;
+  border-color: #d44100;
+  color: white;
+}
+.format-card:first-child > :is(.format-kicker, .format-price, p) { color: inherit; }
 </style>

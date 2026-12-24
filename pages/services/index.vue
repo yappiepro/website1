@@ -34,12 +34,12 @@ useHead({
       <div class="tiles">
         <a v-for="s in services" :key="s.num" class="tile" :class="{ featured: s.featured }" :href="s.href" @click="trackClick('click_service_tile', { from_slug: '/services/', to: s.href })">
           <span class="tile-top"><span class="tile-num">{{ s.num }}</span>
-            <svg v-if="s.icon === 'content'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="#111" stroke-width="1.5"><path d="M12 10v24"/><circle cx="12" cy="8" r="2.5"/><circle cx="12" cy="22" r="2.5"/><circle cx="12" cy="36" r="2.5"/><rect x="24" y="5" width="34" height="15"/><path d="M24 12.5h10M28 29h30M28 37h22"/></svg>
-            <svg v-else-if="s.icon === 'site'" class="tile-icon" viewBox="0 0 64 52" fill="none" stroke="#111" stroke-width="1.5"><rect x="8" y="8" width="48" height="30"/><path d="M8 16h48"/><circle cx="13" cy="12" r="1.4"/><circle cx="18" cy="12" r="1.4"/><rect x="14" y="21" width="36" height="11"/><path d="M32 42v5M28 44l4 4 4-4"/></svg>
-            <svg v-else-if="s.icon === 'seo'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="#111" stroke-width="1.5"><path d="M8 38h48"/><path d="M8 32l14-9 10 6 16-16"/><path d="M40 13h8v8"/><circle cx="32" cy="29" r="4.5"/></svg>
-            <svg v-else-if="s.icon === 'ads'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="#111" stroke-width="1.5"><path d="M12 8h40l-16 18v11l-8 4V26z"/><circle cx="32" cy="16" r="6"/><circle cx="32" cy="16" r="1.6" fill="#111"/></svg>
-            <svg v-else-if="s.icon === 'auto'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="#111" stroke-width="1.5"><rect x="6" y="6" width="20" height="10"/><rect x="38" y="17" width="20" height="10"/><rect x="6" y="28" width="20" height="10"/><path d="M26 11h18a6 6 0 0 1 6 6"/><path d="M38 33H24a6 6 0 0 1-6-6"/></svg>
-            <svg v-else class="tile-icon" viewBox="0 0 72 44" fill="none" stroke="#111" stroke-width="1.2"><rect x="2" y="5" width="26" height="13"/><rect x="42" y="5" width="26" height="13"/><rect x="2" y="26" width="26" height="13"/><rect x="42" y="26" width="26" height="13"/><text x="15" y="14.5" text-anchor="middle" font-size="7.5" fill="#111" stroke="none">Контент</text><text x="55" y="14.5" text-anchor="middle" font-size="7.5" fill="#111" stroke="none">Сайт</text><text x="15" y="35.5" text-anchor="middle" font-size="7.5" fill="#111" stroke="none">Трафик</text><text x="55" y="35.5" text-anchor="middle" font-size="7.5" fill="#111" stroke="none">Лид</text><path d="M28 11.5h10M46 22v4M15 18v8M28 32.5h10"/></svg>
+            <svg v-if="s.icon === 'content'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 10v24"/><circle cx="12" cy="8" r="2.5"/><circle cx="12" cy="22" r="2.5"/><circle cx="12" cy="36" r="2.5"/><rect x="24" y="5" width="34" height="15"/><path d="M24 12.5h10M28 29h30M28 37h22"/></svg>
+            <svg v-else-if="s.icon === 'site'" class="tile-icon" viewBox="0 0 64 52" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="8" y="8" width="48" height="30"/><path d="M8 16h48"/><circle cx="13" cy="12" r="1.4"/><circle cx="18" cy="12" r="1.4"/><rect x="14" y="21" width="36" height="11"/><path d="M32 42v5M28 44l4 4 4-4"/></svg>
+            <svg v-else-if="s.icon === 'seo'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M8 38h48"/><path d="M8 32l14-9 10 6 16-16"/><path d="M40 13h8v8"/><circle cx="32" cy="29" r="4.5"/></svg>
+            <svg v-else-if="s.icon === 'ads'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 8h40l-16 18v11l-8 4V26z"/><circle cx="32" cy="16" r="6"/><circle cx="32" cy="16" r="1.6" fill="currentColor"/></svg>
+            <svg v-else-if="s.icon === 'auto'" class="tile-icon" viewBox="0 0 64 44" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="6" y="6" width="20" height="10"/><rect x="38" y="17" width="20" height="10"/><rect x="6" y="28" width="20" height="10"/><path d="M26 11h18a6 6 0 0 1 6 6"/><path d="M38 33H24a6 6 0 0 1-6-6"/></svg>
+            <svg v-else class="tile-icon" viewBox="0 0 72 44" fill="none" stroke="currentColor" stroke-width="1.2"><rect x="2" y="5" width="26" height="13"/><rect x="42" y="5" width="26" height="13"/><rect x="2" y="26" width="26" height="13"/><rect x="42" y="26" width="26" height="13"/><text x="15" y="14.5" text-anchor="middle" font-size="7.5" fill="currentColor" stroke="none">Контент</text><text x="55" y="14.5" text-anchor="middle" font-size="7.5" fill="currentColor" stroke="none">Сайт</text><text x="15" y="35.5" text-anchor="middle" font-size="7.5" fill="currentColor" stroke="none">Трафик</text><text x="55" y="35.5" text-anchor="middle" font-size="7.5" fill="currentColor" stroke="none">Лид</text><path d="M28 11.5h10M46 22v4M15 18v8M28 32.5h10"/></svg>
           </span>
           <strong>{{ s.title }}</strong>
           <span class="tile-desc">{{ s.desc }}</span>
@@ -49,15 +49,17 @@ useHead({
       <div class="cta">
         <h2>НЕ ЗНАЕТЕ, С ЧЕГО НАЧАТЬ?</h2>
         <p>Разберём текущие показатели вашего бизнеса, найдём точки роста и подберём оптимальные инструменты.</p>
-        <a class="black-btn" :href="tg" @click="trackClick('click_service_cta', { from_slug: '/services/', to: 'telegram' })">Обсудить проект →</a>
-        <div class="contact-line">Telegram: <a href="https://t.me/artemselifanov">t.me/artemselifanov</a> • MAX: <a href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk">max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk</a></div>
+        <div class="contact-actions">
+          <a class="black-btn" :href="tg" @click="trackClick('click_service_cta', { from_slug: '/services/', to: 'telegram' })">Обсудить в Telegram →</a>
+          <a class="black-btn" href="https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk" @click="trackClick('click_service_cta', { from_slug: '/services/', to: 'max' })">MAX</a>
+        </div>
       </div>
     </section>
   </main>
   <SiteFooter />
 </div></template>
 <style scoped>
-.editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#2457ff;background:#fff;color:var(--ink);font-family:Manrope,Arial,sans-serif}
+.editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#d44100;background:#fff;color:var(--ink);font-family:Manrope,Arial,sans-serif}
 .header{max-width:1180px;margin:auto;position:relative;height:72px;border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:12px}
 .brand{font-weight:800;color:inherit;text-decoration:none;line-height:1.4}
 .brand span{display:block;font-weight:400;color:#666}
@@ -75,8 +77,15 @@ useHead({
 .directions{display:flex;align-items:center;gap:16px;font-size:12px;color:#444;margin:34px 0 30px}
 .directions .line{flex:1;border-top:1px solid #9a9a94}
 .tiles{display:grid;grid-template-columns:repeat(12,1fr);gap:14px}
-.tile{display:flex;flex-direction:column;background:#fff;border:1px solid #d8d8d2;padding:24px;color:inherit;text-decoration:none;transition:background .2s ease,border-color .2s ease}
-.tile:hover{background:#e8efff;border-color:var(--accent)}
+.tile{display:flex;flex-direction:column;background:#fff;border:1px solid #d8d8d2;padding:24px;color:inherit;text-decoration:none;}
+.tile:is(:hover, :focus-visible) {
+  background: linear-gradient(115deg, #bf3700, var(--accent));
+  color: white;
+  border-color: var(--accent);
+  --line: rgb(255 255 255 / 55%);
+}
+.tile:is(:hover, :focus-visible) .tile-desc { color: inherit; }
+.tile:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
 .tile:nth-child(1){grid-column:span 7}
 .tile:nth-child(2){grid-column:span 5}
 .tile:nth-child(3){grid-column:span 4}
@@ -95,9 +104,13 @@ useHead({
 .cta h2{font-size:32px;letter-spacing:-.03em;margin:0 0 12px;font-weight:800}
 .cta p{font-size:15px;line-height:1.5;max-width:560px;margin:0 0 22px}
 .black-btn{display:inline-block;background:var(--ink);border:1px solid var(--ink);border-radius:4px;padding:12px 22px;text-decoration:none;color:#fff;font-size:14px;font-weight:700}
-.contact-line{font-size:12px;color:var(--muted);margin-top:20px}
-.contact-line a{color:inherit;text-decoration:none}
-.contact-line a:hover{color:var(--accent)}
+.contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.contact-actions .black-btn { text-align: center; }
+.contact-actions .black-btn:last-child { background: white; color: var(--ink); }
+.contact-actions .black-btn:is(:hover, :focus-visible) { background: var(--accent); border-color: var(--accent); color: white; }
+@media (max-width: 480px) {
+  .contact-actions { flex-direction: column; }
+}
 .footer{max-width:1180px;margin:auto;display:flex;justify-content:space-between;flex-wrap:wrap;gap:10px 24px;border-top:1px solid var(--line);padding:22px 0 30px;font-size:11px;color:#666}
 .footer a{color:inherit;text-decoration:none}
 .footer a:hover{color:var(--accent)}

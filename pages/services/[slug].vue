@@ -60,7 +60,7 @@ const services = {
         num: '02',
         title: 'Форматы разработки',
         cards: [
-          { num: '01', title: 'Лендинг', price: '80 000 ₽', desc: 'Одностраничный сайт для презентации компании, отдельной продукции или услуги. Понятная структура, тексты, оформление.' },
+          { num: '01', title: 'Лендинг', price: 'от 50 000 ₽', desc: 'Одностраничный сайт для презентации компании, отдельной продукции или услуги. Понятная структура, тексты, оформление.' },
           { num: '02', title: 'Многостраничный сайт', price: '80 000 ₽', desc: 'Более сложная структура — 1000 ₽. Для компаний, которым необходимо представить детальную информацию о товарах и услугах.' },
           { num: '03', title: 'Интернет-магазин', price: '150 000 ₽', desc: 'Разработка интернет-магазина с каталогом товаров. Для бизнеса, который продает товары онлайн.' },
         ],
@@ -235,7 +235,7 @@ useHead({
   </div>
 </template>
 <style scoped>
-.editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#2457ff;background:#fff;color:var(--ink);font-family:Manrope,Arial,sans-serif}
+.editorial{--ink:#111;--muted:#656565;--line:#d5d9df;--accent:#d44100;background:#fff;color:var(--ink);font-family:Manrope,Arial,sans-serif}
 .header{max-width:1180px;margin:auto;position:relative;height:72px;border-bottom:2px solid var(--ink);display:flex;align-items:center;justify-content:space-between;gap:24px;font-size:12px}
 .brand{font-weight:800;color:inherit;text-decoration:none;line-height:1.4}
 .brand span{display:block;font-weight:400;color:#666}

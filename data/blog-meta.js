@@ -26,8 +26,8 @@ export const articles = [
   },
   {
     "slug": "kak-zakazat-razrabotku-sayta",
-    "title": "Как заказать разработку сайта: инструкция по выбору исполнителя",
-    "description": "Пошаговое руководство по заказу разработки сайта: как выбрать исполнителя, составить ТЗ, подписать договор и принять работу. Избегайте типичных ошибок.",
+    "title": "Как заказать разработку сайта: выбор подрядчика и смета",
+    "description": "Подготовьте бриф и сравните предложения разработчиков сайта. Показываем критерии выбора, проверку сметы и приёмку проекта. Обсудите задачу с командой.",
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-02-25",
@@ -81,8 +81,8 @@ export const articles = [
   },
   {
     "slug": "sait-vizitka",
-    "title": "Сайт-визитка: что это, когда нужен и сколько стоит",
-    "description": "Полный гайд по сайту-визитке: что это, структура, когда нужен, плюсы и минусы, стоимость создания в 2027 году. Чек-лист проверки перед запуском.",
+    "title": "Сайт-визитка: структура, примеры и стоимость запуска",
+    "description": "Посмотрите, какие блоки нужны сайту-визитке и когда его достаточно. Разбираем примеры структуры, расходы и запуск. Обсудите создание сайта.",
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-09",
@@ -103,8 +103,8 @@ export const articles = [
   },
   {
     "slug": "razrabotka-sayta-na-bitrikse",
-    "title": "Разработка сайта на 1С-Битрикс: когда это оправдано",
-    "description": "Когда стоит выбирать 1С-Битрикс для разработки сайта. Разбираем плюсы и минусы CMS, стоимость лицензий в 2027 году, типичные кейсы и сравнение с WordPress.",
+    "title": "Разработка сайта на 1С-Битрикс: когда выбрать и сколько стоит",
+    "description": "Разбираем, когда сайту нужен 1С-Битрикс, как оценить интеграции и поддержку. Посмотрите пример сметы и обсудите разработку под задачи бизнеса.",
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2026-04-06",
@@ -224,8 +224,8 @@ export const articles = [
   },
   {
     "slug": "sayt-dlya-ip",
-    "title": "Создание сайта для ИП в 2027: нужен ли и с чего начать",
-    "description": "Нужен ли сайт ИП и самозанятому в 2027 году? Разбираем, зачем, какой тип сайта выбрать, с чего начать и как запустить без переплат.",
+    "title": "Сайт для ИП: какой формат выбрать и что разместить",
+    "description": "Разбираем, какой сайт нужен ИП, какие блоки подготовить и как оценить расходы. Сравните форматы на примере бизнеса услуг и обсудите создание сайта.",
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-04-09",
@@ -851,8 +851,8 @@ export const articles = [
   },
   {
     "slug": "lichnyy-brend-v-socsetyah",
-    "title": "Личный бренд в соц сетях в 2027: продвижение эксперта с нуля",
-    "description": "Личный бренд в соцсетях с нуля: как выбрать площадки, оформить профиль и выстроить контент, чтобы заявки приходили без рекламы.",
+    "title": "Личный бренд в соцсетях: стратегия продвижения эксперта",
+    "description": "Разбираем продвижение личного бренда в соцсетях. Выберите площадку, рубрики и метрики обращений. Посмотрите пример плана для эксперта и его команды.",
     "category": "Личный бренд",
     "cluster": "lichnyy-brend",
     "date": "2026-12-09",
@@ -983,8 +983,8 @@ export const articles = [
   },
   {
     "slug": "kopyrayting",
-    "title": "Копирайтинг для бизнеса: как писать тексты, которые продают",
-    "description": "Копирайтинг для бизнеса — как писать продающие тексты для сайта, соцсетей и рекламы. Формулы, структура, примеры для экспертов и предпринимателей. Практическое руководство.",
+    "title": "Копирайтинг для бизнеса: как писать тексты с результатом",
+    "description": "Разбираем копирайтинг для бизнеса на примерах. Показываем, как собрать факты, написать текст для страницы и проверить результат. Посмотрите чек-лист.",
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
@@ -994,8 +994,8 @@ export const articles = [
   },
   {
     "slug": "kontent-dlya-b2b",
-    "title": "Контент-маркетинг для B2B: особенности, форматы и стратегия",
-    "description": "Контент-маркетинг для B2B — чем отличается от B2C, какие форматы работают, как выстроить стратегию и измерять результат. Практическое руководство для экспертов и предпринимателей.",
+    "title": "Контент-маркетинг B2B: стратегия, форматы и метрики",
+    "description": "Разбираем B2B-контент по этапам выбора поставщика. Показываем форматы, план публикаций и метрики обращений. Обсудите контент-стратегию для бизнеса.",
     "category": "Контент-маркетинг",
     "cluster": "kontent-marketing",
     "date": "2026-04-25",
@@ -1126,8 +1126,8 @@ export const articles = [
   },
   {
     "slug": "chat-bot-dlya-biznesa",
-    "title": "Чат-бот для бизнеса: сценарии, польза и разработка под ключ",
-    "description": "Как чат-боты помогают бизнесу: реальные сценарии по отраслям, сколько стоит разработка, как выбрать платформу и подрядчика. Практическое руководство для предпринимателей в 2027 году.",
+    "title": "Чат-бот для бизнеса: сценарии внедрения и стоимость запуска",
+    "description": "Разбираем сценарии чат-бота для заявок, записи и поддержки. Показываем, как оценить затраты и подготовить пилот. Обсудите автоматизацию задачи.",
     "category": "Чат-боты",
     "cluster": "chat-boty",
     "date": "2026-03-15",
@@ -1324,8 +1324,8 @@ export const articles = [
   },
   {
     "slug": "prodvizhenie-v-vk",
-    "title": "Продвижение во ВКонтакте: страница бизнеса и привлечение клиентов",
-    "description": "Практическое руководство по продвижению во ВКонтакте: как оформить сообщество, составить контент-план, настроить рекламу и получать заявки из VK в 2027 году.",
+    "title": "Продвижение бизнеса ВКонтакте: план и метрики сообщества",
+    "description": "Составьте план продвижения бизнеса во ВКонтакте. Разбираем оформление сообщества, контент, рекламу и метрики заявок. Обсудите продвижение компании.",
     "category": "SMM",
     "cluster": "smm",
     "date": "2026-03-28",
@@ -1478,8 +1478,8 @@ export const articles = [
   },
   {
     "slug": "veb-analitika",
-    "title": "Веб-аналитика: как настроить Метрику и Google Analytics",
-    "description": "Практическое руководство по веб-аналитике: как настроить Яндекс.Метрику и Google Analytics, какие метрики смотреть и как принимать решения на основе данных о сайте в 2027 году.",
+    "title": "Веб-аналитика сайта: настройка целей и проверка данных",
+    "description": "Разбираем настройку веб-аналитики сайта на примере заявок. Показываем цели, проверку событий и отчёт по источникам. Посмотрите чек-лист запуска.",
     "category": "Аналитика",
     "cluster": "analitika",
     "date": "2026-03-30",
@@ -1588,7 +1588,7 @@ export const clusterColors = {
   "kontekstnaya-reklama": "red"
 }
 
-export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":5,"skolko-stoit-sozdat-sajt":3,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":2,"razrabotka-sayta-dlya-biznesa":3,"tehnicheskoe-zadanie-na-razrabotku-sayta":5,"razrabotka-internet-magazina":3,"sozdanie-sayta-s-nulya":3,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-usluug":2,"odnostranichnyy-sayt":1,"kak-vybrat-domen-i-hosting":4,"razrabotka-sayta-na-bitrikse":1,"sayt-katalog":1,"sozdanie-sayta-na-tilde":3,"sozdanie-lendinga":1,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":3,"sozdanie-sayta-wordpress":1,"kak-sozdat-sajt-samostoyatelno":3,"platformy-dlya-sozdaniya-saytov":4,"sayt-dlya-ip":2,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"skolko-stoit-sozdat-sayt":1,"platformy-dlya-sozdaniya-saytov-sravnenie":1,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":4,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":1,"api-razrabotka":2,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"ii-i-avtorskoe-pravo":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":8,"chto-takoe-nocode":5,"avtomatizatsiya-biznesa-ii":2,"chto-takoe-agile-i-scrum":5,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"lichnyy-brend-v-b2b":2,"upakovka-lichnogo-brenda":2,"chto-takoe-lichnyy-brend":1,"kak-sozdat-lichnyy-brend":1,"kak-prodat-svoi-uslugi":8,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":1,"chto-takoe-kontent-marketing":1,"strategiya-kontent-marketinga":1,"kontent-dlya-ekspertov":1,"kak-razvit-set-kontaktov":3,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":2,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-vkontakte":2,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"chat-bot-v-telegram":1,"chto-takoe-cms":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":3,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"obnovlenie-staryh-statey":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"smm-dlya-biznesa":2,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1,"chto-takoe-kontekstnaya-reklama":1}
+export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":5,"skolko-stoit-sozdat-sajt":3,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":3,"tehnicheskoe-zadanie-na-razrabotku-sayta":6,"razrabotka-internet-magazina":3,"razrabotka-sayta-dlya-biznesa":2,"sozdanie-sayta-s-nulya":3,"sait-vizitka":2,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-ip":3,"sozdanie-sayta-na-tilde":5,"platformy-dlya-sozdaniya-saytov":5,"sozdanie-sayta-wordpress":2,"chto-takoe-cms":2,"razrabotka-sayta-na-bitrikse":1,"sayt-dlya-usluug":1,"sayt-katalog":1,"kak-vybrat-domen-i-hosting":3,"sozdanie-lendinga":1,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":3,"kak-sozdat-sajt-samostoyatelno":3,"sozdanie-sayta-dlya-biznesa":3,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"skolko-stoit-sozdat-sayt":1,"platformy-dlya-sozdaniya-saytov-sravnenie":1,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":4,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":1,"api-razrabotka":2,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"ii-i-avtorskoe-pravo":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":6,"chto-takoe-nocode":5,"avtomatizatsiya-biznesa-ii":2,"chto-takoe-agile-i-scrum":5,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"lichnyy-brend-v-b2b":3,"upakovka-lichnogo-brenda":2,"chto-takoe-lichnyy-brend":2,"kak-sozdat-lichnyy-brend":2,"kak-prodat-svoi-uslugi":8,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":2,"chto-takoe-kontent-marketing":2,"strategiya-kontent-marketinga":2,"kontent-dlya-ekspertov":2,"kontent-dlya-b2b":1,"kopyrayting":1,"kak-razvit-set-kontaktov":3,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":2,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-v-telegram":2,"chat-bot-vkontakte":3,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"sayt-za-1-den":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":3,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"obnovlenie-staryh-statey":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"lichnyy-brend-v-socsetyah":1,"veb-analitika":1,"smm-dlya-biznesa":1,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1,"klyuchevye-metriki-biznesa":1,"produktovaya-analitika":1,"yandex-direct-dlya-biznesa":1,"chto-takoe-kontekstnaya-reklama":1}
 
 export function getArticleBySlug(slug) {
   return articles.find(a => a.slug === slug)

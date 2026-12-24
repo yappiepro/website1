@@ -8,6 +8,7 @@ export default {
   cluster: 'sozdanie-saytov',
   date: '2026-02-25',
   image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sayt-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sayt.webp',
   content: `
 <p>«Сколько стоит создать сайт?» — один из самых популярных вопросов у предпринимателей и частных лиц, которые впервые сталкиваются с этой задачей. И один из самых сложных для ответа: диапазон цен от 0 до нескольких миллионов рублей — не преувеличение, а реальность рынка.</p>
 

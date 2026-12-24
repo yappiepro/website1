@@ -9,6 +9,7 @@ export default {
   date: '2026-04-09',
   updated: '2026-12-14',
   image: '/images/blog/razrabotka-saytov/kak-nazvat-sayt.webp',
+  coverImage: '/images/blog/sozdanie-saytov/kak-nazvat-sayt.webp',
   imageAlt: 'Выбор доменного имени для сайта: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки',
   content: `
 <p>Доменное имя — это первое, что видит клиент, и последнее, что он запоминает. Хороший домен работает на вас годами. Плохой — создаёт проблемы каждый день.</p>

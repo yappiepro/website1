@@ -10,6 +10,7 @@ export default {
   category: 'Создание сайтов',
   cluster: 'sozdanie-saytov',
   image: '/images/blog/sozdanie-saytov/chto-takoe-cms-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/chto-takoe-cms.webp',
   schema_question: 'Что такое CMS и зачем она нужна?',
   schema_answer:
     'CMS (Content Management System) — система управления контентом сайта. Позволяет создавать и редактировать страницы, добавлять товары и статьи, управлять пользователями без знаний программирования.',

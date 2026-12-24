@@ -283,10 +283,8 @@
           </header>
 
           <img
-            v-if="article?.image && article.image.trim()"
-            :src="article.image"
-            format="webp"
-            quality="70"
+            v-if="coverImage"
+            :src="coverImage"
             :alt="article.imageAlt || article.title"
             class="w-full rounded-2xl mb-8 sm:mb-12"
           />
@@ -496,7 +494,7 @@
 
 <script setup>
 import { ref, computed } from 'vue'
-import { formatDate, getClusterName, getRelatedArticles } from '~/data/blog-meta.js'
+import { articles as articleMetadata, formatDate, getClusterName, getRelatedArticles } from '~/data/blog-meta.js'
 import { loadArticleBySlug } from '~/data/blog-loaders.js'
 import { articles } from '~/data/blog.js'
 import ArticleTableOfContents from '~/components/blog/ArticleTableOfContents.vue'
@@ -509,6 +507,7 @@ const route = useRoute()
 const slug = route.params.slug
 const resolvedSlug = Array.isArray(slug) ? slug[0] : slug
 const article = await loadArticleBySlug(resolvedSlug)
+const coverImage = articleMetadata.find(item => item.slug === resolvedSlug)?.coverImage || article?.coverImage || null
 
 // Мобильное меню
 const isMenuOpen = ref(false)
@@ -725,10 +724,10 @@ if (!article) {
 }
 
 // SEO для статьи
-const imageUrl = article.image
-  ? article.image.startsWith('http')
-    ? article.image
-    : `${siteUrl}${article.image}`
+const imageUrl = coverImage
+  ? coverImage.startsWith('http')
+    ? coverImage
+    : `${siteUrl}${coverImage}`
   : `${siteUrl}/reference/openGraph/blog.webp`
 
 useSeoMeta({

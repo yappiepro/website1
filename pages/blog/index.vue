@@ -277,8 +277,8 @@
               <NuxtLink :to="`/blog/${article.slug}/`" class="block">
                 <div class="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-violet-300 hover:shadow-lg transition-all duration-300">
                   <img
-                    v-if="article.image && article.image.endsWith('.webp')"
-                    :src="article.image"
+                    v-if="article.coverImage"
+                    :src="article.coverImage"
                     :alt="article.imageAlt || article.title"
                     loading="lazy"
                     class="w-full rounded-xl mb-4 aspect-[16/9] object-cover"

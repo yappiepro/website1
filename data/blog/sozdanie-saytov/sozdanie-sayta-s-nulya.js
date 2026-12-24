@@ -9,6 +9,7 @@ export default {
   category: 'Создание сайтов',
   cluster: 'sozdanie-saytov',
   image: '/images/blog/sozdanie-saytov/sozdanie-sayta-s-nulya-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/sozdanie-sayta-s-nulya.webp',
   content: `
 <p>Создание сайта с нуля: пошаговая инструкция для начинающих</p>
 

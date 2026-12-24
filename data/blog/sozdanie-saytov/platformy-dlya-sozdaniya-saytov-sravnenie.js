@@ -9,6 +9,7 @@ export default {
   date: '2026-03-15',
   updated: '2026-12-14',
   image: '/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-sravnenie-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-sravnenie.webp',
   content: `
 <p>Платформы для создания сайтов: сравнение и выбор лучшего решения</p>
     <blockquote><p><strong>Короткий ответ:</strong> Платформы для сайтов делятся на конструкторы (быстро, без кода, подписка), CMS (гибко, нужен хостинг и поддержка) и ручную разработку (полный контроль, дороже и дольше). Выбор зависит от задач: лендинг и визитка — конструктор, магазин и блог — CMS, уникальный продукт — разработка.</p></blockquote>

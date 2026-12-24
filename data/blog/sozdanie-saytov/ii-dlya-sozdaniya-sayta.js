@@ -8,6 +8,7 @@ export default {
   cluster: 'sozdanie-saytov',
   date: '2026-02-25',
   image: '/images/blog/sozdanie-saytov/ii-dlya-sozdaniya-sayta-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/ii-dlya-sozdaniya-sayta.webp',
   content: `
 <p>Искусственный интеллект изменил процесс создания сайтов быстрее, чем кто-либо ожидал. Ещё три года назад разработка сайта с нуля требовала дизайнера, верстальщика и копирайтера. Сегодня первый рабочий прототип можно получить за 15 минут — с дизайном, текстами и базовой структурой.</p>
 

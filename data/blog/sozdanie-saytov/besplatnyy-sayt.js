@@ -9,6 +9,7 @@ export default {
   category: 'Создание сайтов',
   cluster: 'sozdanie-saytov',
   image: '/images/blog/sozdanie-saytov/besplatnyy-sayt-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/besplatnyy-sayt.webp',
   content: `
 <p>Создание сайта бесплатно: реальные варианты, инструкция и подводные камни</p>
 

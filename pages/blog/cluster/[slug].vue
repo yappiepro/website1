@@ -134,6 +134,13 @@
             class="group p-6 bg-white rounded-2xl border border-gray-200 transition-all"
             :class="colorClasses.border"
           >
+            <img
+              v-if="article.coverImage"
+              :src="article.coverImage"
+              :alt="article.imageAlt || article.title"
+              class="w-full aspect-[16/9] object-cover rounded-xl mb-4"
+              loading="lazy"
+            >
             <span :class="[colorClasses.text, 'text-xs font-medium mb-3 block']">
               {{ article.category }}
             </span>

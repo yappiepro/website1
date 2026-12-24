@@ -8,6 +8,7 @@ export default {
   cluster: 'sozdanie-saytov',
   date: '2026-02-25',
   image: '/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov.webp',
   content: `
 <p>Выбор платформы для создания сайта — одно из ключевых решений, которое определяет всё остальное: стоимость, гибкость, SEO-возможности, сложность поддержки и то, насколько легко будет вносить изменения через год после запуска.</p>
 

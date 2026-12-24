@@ -34,16 +34,29 @@ for (const file of articleFiles) {
   slugToPath[article.slug] = relFromData
 }
 
-const articlesMeta = fullArticles.map((article) => ({
-  slug: article.slug,
-  title: article.title,
-  description: article.description,
-  category: article.category,
-  cluster: article.cluster,
-  date: article.date,
-  image: article.image || null,
-  imageAlt: article.imageAlt || null
-}))
+function resolveCoverImage(article) {
+  if (article.coverImage) return article.coverImage
+
+  const coverPath = `/images/blog/${article.cluster}/${article.slug}.webp`
+  if (fs.existsSync(path.join(projectRoot, 'public', coverPath))) return coverPath
+
+  return article.image?.endsWith('.webp') ? article.image : null
+}
+
+const articlesMeta = fullArticles.map((article) => {
+  const coverImage = resolveCoverImage(article)
+  return {
+    slug: article.slug,
+    title: article.title,
+    description: article.description,
+    category: article.category,
+    cluster: article.cluster,
+    date: article.date,
+    image: coverImage,
+    coverImage,
+    imageAlt: article.imageAlt || null
+  }
+})
 
 // Входящие контекстные ссылки из контента статей — приоритет перелинковки
 // «Читайте также» отдаётся статьям с наименьшим числом входящих ссылок.

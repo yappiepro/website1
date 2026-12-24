@@ -8,6 +8,7 @@ export default {
   cluster: 'sozdanie-saytov',
   date: '2026-02-25',
   image: '/images/blog/sozdanie-saytov/sozdanie-sayta-dlya-biznesa-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/sozdanie-sayta-dlya-biznesa.webp',
   content: `
 <p>Когда бизнес решает создать сайт, первый вопрос после «сколько стоит» — «какой именно?». Лендинг, корпоративный сайт, интернет-магазин, сайт-каталог — у каждого типа своя логика, свои задачи и своя аудитория. Выбрать не тот формат — значит потратить бюджет на инструмент, который не решает вашу задачу.</p>
 

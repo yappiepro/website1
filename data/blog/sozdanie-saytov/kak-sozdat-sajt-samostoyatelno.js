@@ -9,6 +9,7 @@ export default {
   date: '2026-03-15',
   updated: '2026-12-14',
   image: '/images/blog/sozdanie-saytov/kak-sozdat-sajt-samostoyatelno-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/kak-sozdat-sajt-samostoyatelno.webp',
   content: `
 <p>Как создать сайт самостоятельно: пошаговая инструкция для новичков</p>
     <blockquote><p><strong>Короткий ответ:</strong> Самостоятельно сайт делают по цепочке: цель и структура → домен и хостинг → платформа (конструктор, CMS или код) → дизайн и тексты → публикация и аналитика. Первый сайт реально собрать за выходные на конструкторе; на CMS — за несколько дней с учётом настройки.</p></blockquote>

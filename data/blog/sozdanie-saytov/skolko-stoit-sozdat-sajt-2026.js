@@ -11,6 +11,7 @@ export default {
   date: '2026-12-11',
   author: 'Артём Селифанов',
   image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-og.svg',
+  coverImage: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-2026.webp',
   faq: [
     {
       question: 'Можно ли сделать сайт бесплатно',

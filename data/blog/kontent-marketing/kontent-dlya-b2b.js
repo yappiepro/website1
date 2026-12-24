@@ -98,6 +98,8 @@ export default {
 <p>Узнайте, как организована работа над проектом.</p>
 <a class="cta-button" href="/services/kontent-marketing-i-socseti/">Подробнее об услуге</a>
 </div>
+
+<p>Чтобы распределить темы и ответственность внутри команды, пригодится инструкция по <a href="/blog/kak-vesti-blog/">ведению корпоративного блога</a>.</p>
 `,
   faq: [
     {

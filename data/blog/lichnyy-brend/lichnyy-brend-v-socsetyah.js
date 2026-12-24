@@ -88,6 +88,8 @@ export default {
 <p>Узнайте, как организована работа над проектом.</p>
 <a class="cta-button" href="/services/kontent-marketing-i-socseti/">Подробнее об услуге</a>
 </div>
+
+<p>Для перехода от публикаций к обращению клиента продумайте предложение и следующий шаг. Подробнее о том, <a href="/blog/kak-prodat-svoi-uslugi/">как продавать свои услуги</a>.</p>
 `,
   faq: [
     {

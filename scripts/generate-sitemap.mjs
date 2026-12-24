@@ -45,10 +45,21 @@ const pages = [
 ]
 
 // Блог
-const blogPages = ['/blog', ...blogClusters, ...blogRoutes]
+const validDate = (value) => {
+  if (typeof value !== 'string' || !/^\d{4}-\d{2}-\d{2}$/.test(value)) return null
+  const parsed = new Date(`${value}T00:00:00Z`)
+  return !Number.isNaN(parsed.getTime()) && parsed.toISOString().slice(0, 10) === value ? value : null
+}
+const blogPages = [
+  { path: '/blog' },
+  ...blogClusters.map((path) => ({ path })),
+  ...articles.filter((article) => article.slug).map((article) => ({
+    path: `/blog/${article.slug}`,
+    lastmod: validDate(article.updated) || validDate(article.date),
+  })),
+]
 
 const baseUrl = 'https://artemselifanov.ru'
-const lastmod = new Date().toISOString().split('T')[0]
 // GitHub Pages serves prerendered directories at URLs ending in a slash.
 // Emit that final URL directly to avoid one-hop redirects from the sitemap.
 const sitemapPath = (path) => (path === '/' ? '/' : `${path.replace(/\/+$/, '')}/`)
@@ -58,7 +69,6 @@ const pagesXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(page => `  <url>
     <loc>${baseUrl}${sitemapPath(page.path)}</loc>
-    <lastmod>${lastmod}</lastmod>
     <changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>
   </url>`).join('\n')}
@@ -67,9 +77,8 @@ ${pages.map(page => `  <url>
 // Генерация sitemap-blog.xml
 const blogXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-${blogPages.map(path => `  <url>
-    <loc>${baseUrl}${sitemapPath(path)}</loc>
-    <lastmod>${lastmod}</lastmod>
+${blogPages.map(page => `  <url>
+    <loc>${baseUrl}${sitemapPath(page.path)}</loc>${page.lastmod ? `\n    <lastmod>${page.lastmod}</lastmod>` : ''}
     <changefreq>weekly</changefreq>
   </url>`).join('\n')}
 </urlset>`
@@ -79,11 +88,9 @@ const sitemapIndexXml = `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
     <loc>${baseUrl}/sitemap-pages.xml</loc>
-    <lastmod>${lastmod}</lastmod>
   </sitemap>
   <sitemap>
     <loc>${baseUrl}/sitemap-blog.xml</loc>
-    <lastmod>${lastmod}</lastmod>
   </sitemap>
 </sitemapindex>`
 

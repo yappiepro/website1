@@ -136,5 +136,7 @@ export default {
 </ol>
 
 <p>Внутренние ссылки: <a href="https://artemselifanov.ru/yappie/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/yappie</a>, <a href="https://artemselifanov.ru/consultation/" target="_blank" rel="noopener noreferrer">artemselifanov.ru/consultation</a></p>
+
+<p>При выборе платформы сравните возможности конструктора с другими подходами к <a href="/blog/chto-takoe-nocode/">разработке без кода</a>.</p>
 `,
 }

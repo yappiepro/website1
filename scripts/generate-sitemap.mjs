@@ -17,6 +17,7 @@ const blogClusters = Array.from(
 // Страницы
 // Раздел /knowledge/ намеренно исключён из sitemap: страницы закрыты noindex,follow,
 // чтобы не размывать краулинговый бюджет (ссылки с них продолжают передавать вес на /blog/).
+// /offer/ также закрыта noindex,follow и не включается в sitemap.
 const pages = [
   { path: '/', priority: '1.0', changefreq: 'daily' },
   { path: '/networking', priority: '0.8', changefreq: 'weekly' },
@@ -40,7 +41,6 @@ const pages = [
   { path: '/services/vk-advertising', priority: '0.8', changefreq: 'weekly' },
   { path: '/services/sales-funnel', priority: '0.8', changefreq: 'weekly' },
   { path: '/services/avtomatizaciya-biznes-processov', priority: '0.8', changefreq: 'weekly' },
-  { path: '/offer', priority: '0.8', changefreq: 'weekly' },
   { path: '/networking-rules', priority: '0.6', changefreq: 'monthly' },
 ]
 

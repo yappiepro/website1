@@ -1,0 +1,132 @@
+{
+  "date": "2026-12-24",
+  "commit": "0ed51d98",
+  "google_indexing": {
+    "https://artemselifanov.ru/blog/chto-takoe-chat-bot/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/gigachat-dlya-biznesa/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/ii-dlya-biznesa/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/lokalnye-ii-modeli-ollama/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/chto-takoe-kontekstnaya-reklama/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/kak-zapustit-reklamu-samostoyatelno/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/chto-takoe-lichnyy-brend/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/razrabotka-internet-magazina/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/razrabotka-sayta-dlya-biznesa/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/skolko-stoit-razrabotka-sayta/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/sozdanie-lendinga/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/sozdanie-sayta-na-tilde/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/seo-dlya-biznesa/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/besplatnyy-sayt/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/kak-sozdat-sajt-samostoyatelno/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/platformy-dlya-sozdaniya-saytov/": {
+      "http": 200
+    },
+    "https://artemselifanov.ru/blog/skolko-stoit-sozdat-sajt/": {
+      "http": 200
+    }
+  },
+  "yandex": {
+    "https://artemselifanov.ru/blog/chto-takoe-chat-bot/": {
+      "http": 202,
+      "task_id": "f78749b0-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/gigachat-dlya-biznesa/": {
+      "http": 202,
+      "task_id": "f7c982d1-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/ii-dlya-biznesa/": {
+      "http": 202,
+      "task_id": "f80a5c60-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/lokalnye-ii-modeli-ollama/": {
+      "http": 202,
+      "task_id": "f84b35f0-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/chto-takoe-kontekstnaya-reklama/": {
+      "http": 202,
+      "task_id": "f88a61d0-ff93-11f1-a241-877c5ff367f9"
+    },
+    "https://artemselifanov.ru/blog/kak-zapustit-reklamu-samostoyatelno/": {
+      "http": 202,
+      "task_id": "f8c966a0-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/chto-takoe-lichnyy-brend/": {
+      "http": 202,
+      "task_id": "f9097ce0-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/razrabotka-internet-magazina/": {
+      "http": 202,
+      "task_id": "f94a5670-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/razrabotka-sayta-dlya-biznesa/": {
+      "http": 202,
+      "task_id": "f98b7e20-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/skolko-stoit-razrabotka-sayta/": {
+      "http": 202,
+      "task_id": "f9cb1f30-ff93-11f1-a241-877c5ff367f9"
+    },
+    "https://artemselifanov.ru/blog/sozdanie-lendinga/": {
+      "http": 202,
+      "task_id": "fa0a4b10-ff93-11f1-a241-877c5ff367f9"
+    },
+    "https://artemselifanov.ru/blog/sozdanie-sayta-na-tilde/": {
+      "http": 202,
+      "task_id": "fa4b99d0-ff93-11f1-a241-877c5ff367f9"
+    },
+    "https://artemselifanov.ru/blog/seo-dlya-biznesa/": {
+      "http": 202,
+      "task_id": "fa8c2540-ff93-11f1-a241-877c5ff367f9"
+    },
+    "https://artemselifanov.ru/blog/besplatnyy-sayt/": {
+      "http": 202,
+      "task_id": "facb5121-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/kak-sozdat-sajt-samostoyatelno/": {
+      "http": 202,
+      "task_id": "fb0c2ab0-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/platformy-dlya-sozdaniya-saytov/": {
+      "http": 202,
+      "task_id": "fb5086b1-ff93-11f1-9344-2d08bbc4f188"
+    },
+    "https://artemselifanov.ru/blog/skolko-stoit-sozdat-sajt/": {
+      "http": 202,
+      "task_id": "fb91ae60-ff93-11f1-9344-2d08bbc4f188"
+    }
+  },
+  "google_sitemaps": {
+    "https://artemselifanov.ru/sitemap.xml": {
+      "http": 204
+    }
+  }
+}

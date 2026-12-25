@@ -6,12 +6,12 @@ export default {
   category: 'Искусственный интеллект',
   cluster: 'iskusstvennyy-intellekt',
   date: '2026-04-23',
-  updated: '2026-12-24',
+  updated: '2026-12-25',
   image: null,
   h1: 'Локальные ИИ-модели — полное руководство по Ollama',
   keywords: 'ollama, локальные ии модели, локальный ии, запустить ии локально, ollama установка, deepseek локально, llama локально, ии без интернета, open webui, локальный чат бот, бесплатный ии, нейросеть локально',
   content: `
-    <p>Представьте ChatGPT, который работает полностью на вашем компьютере: без интернета, без подписок, без передачи данных на чужие серверы. Именно это даёт Ollama — инструмент, который сделал запуск локальных языковых моделей настолько простым, что с ним справляется любой, кто умеет пользоваться терминалом.</p>
+    <p>Ollama позволяет запускать языковые модели на своём компьютере. Для загрузки модели понадобится интернет. После загрузки локальная модель может отвечать офлайн. Облачные модели требуют подключения к сети.</p>
     
     <p>В этом руководстве — всё, что нужно знать: от установки до тонкой настройки моделей.</p>
     
@@ -25,15 +25,15 @@ export default {
     
     <p>Есть несколько весомых причин запускать модели локально, а не через ChatGPT или Claude.</p>
     
-    <p><strong>Конфиденциальность.</strong> Всё, что вы пишете в облачный ИИ, уходит на серверы компании. Условия использования OpenAI, Anthropic и Google позволяют им использовать данные для улучшения моделей (если не отключить эту опцию). Для корпоративных документов, медицинских данных, юридических материалов или просто личной переписки — это неприемлемо. Локальная модель не передаёт ничего никуда.</p>
+<strong>Конфиденциальность.</strong> При локальном запуске проверьте сетевые подключения интерфейса, журналирование и доступ других пользователей компьютера. Расширения могут обращаться к внешним сервисам.
     
     <p><strong>Независимость.</strong> Облачные сервисы могут уйти с рынка, изменить ценообразование, ввести цензуру, заблокировать аккаунт. Локальная модель лежит у вас на диске и работает вне зависимости от решений компаний.</p>
     
-    <p><strong>Стоимость.</strong> ChatGPT Plus — $20 в месяц. API GPT-4o — от $2.50 за миллион токенов. При активном использовании счета за API могут составлять сотни долларов. Ollama — бесплатно навсегда. Вы платите только железом и электричеством.</p>
+    <p><strong>Расходы.</strong> При локальном запуске учитывайте стоимость оборудования, электроэнергию и время на обслуживание. Для сравнения с облачным API возьмите расход токенов за один и тот же месяц.</p>
     
     <p><strong>Скорость (при хорошем железе).</strong> Мощная локальная GPU генерирует токены быстрее, чем облачный API под нагрузкой. Никаких задержек сети, никакой очереди запросов.</p>
     
-    <p><strong>Кастомизация.</strong> Хотите дообучить модель на собственных данных? Поменять системный промпт навсегда? Встроить ИИ в своё приложение без лимитов на запросы? Локальная модель даёт полный контроль.</p>
+<strong>Настройка.</strong> В Modelfile можно задать инструкцию SYSTEM и параметры запуска. Для изменения весов потребуется отдельная процедура обучения.
     
     <p><strong>Работа офлайн.</strong> В самолёте, на даче, в стране с нестабильным интернетом — локальный ИИ работает всегда.</p>
     
@@ -51,13 +51,13 @@ export default {
     
     <h3>GPU — для скорости</h3>
     
-    <p>Без GPU модель работает на CPU — медленно (2–5 токенов в секунду для 7B на обычном ноутбуке). С GPU — в 10–50 раз быстрее.</p>
+<p>Скорость на CPU зависит от модели, квантизации и пропускной способности памяти. Добавьте к команде запуска флаг <code>--verbose</code> и сравните скорость на одинаковых запросах.</p>
     
-    <p><strong>NVIDIA GPU</strong> — лучший выбор. Ollama использует CUDA, поддерживается любая карта начиная с GTX 10xx серии. Для комфортной работы нужно минимум 8 ГБ VRAM под 7B-модели.</p>
+<p>Для NVIDIA проверьте вычислительные возможности карты и версию драйвера по <a href="https://docs.ollama.com/gpu">списку поддерживаемого оборудования</a>. Нужный объём памяти зависит от модели и контекста.</p>
     
-    <p><strong>AMD GPU</strong> — поддерживается через ROCm на Linux. Менее стабильно, чем NVIDIA, но работает.</p>
+<p>Для AMD проверьте сочетание модели видеокарты, операционной системы и версии ROCm.</p>
     
-    <p><strong>Apple Silicon (M1/M2/M3/M4)</strong> — отличный выбор. Унифицированная память позволяет эффективно использовать большие модели. M2 Pro с 32 ГБ памяти уверенно тянет 34B-модели.</p>
+<p>На Apple Silicon модель и приложения используют общую память. При оценке оставьте запас для системы и других задач.</p>
     
     <p><strong>Встроенная графика (Intel/AMD iGPU)</strong> — практически не даёт ускорения. Работаете на CPU.</p>
     
@@ -121,6 +121,11 @@ export default {
     
     <p>Должна появиться версия, например: <code>ollama version is 0.6.x</code></p>
     
+    <h3>Как проверить локальный запуск</h3>
+    <p>Начните с небольшой модели, которая помещается в доступную память. Закройте тяжёлые приложения и выполните команды по очереди.</p><pre><code>ollama pull llama3.2
+ollama run llama3.2 "Сколько минут в двух часах?"
+ollama ps</code></pre><p>Ожидаемый ответ — 120 минут. Сразу после ответа проверьте в <code>ollama ps</code> имя модели и распределение между CPU и GPU. При нехватке памяти попробуйте <code>ollama run llama3.2:1b</code>. Для отключения облачных функций задайте <code>OLLAMA_NO_CLOUD=1</code> в окружении сервера и перезапустите Ollama.</p>
+
     <h2>Первый запуск — скачиваем и запускаем модель</h2>
     
     <p>Самое интересное. Одна команда скачает модель и сразу запустит интерактивный чат:</p>
@@ -233,7 +238,7 @@ export default {
     ollama run llama3.2-vision
     
     # Запуск с передачей изображения
-    ollama run llava "Что изображено на этой картинке?" --image /path/to/image.jpg</code></pre>
+    ollama run llava "Что изображено на этой картинке?" /path/to/image.jpg</code></pre>
     
     <h3>Модели для работы с русским языком</h3>
     
@@ -274,7 +279,7 @@ export default {
     
     <h3>Бюджетный ноутбук (8–16 ГБ RAM, нет дискретной GPU)</h3>
     
-    <p>На CPU работает медленно, но работает. Ожидайте 2–8 токенов в секунду.</p>
+<p>На CPU сравните скорость генерации двух моделей на одном запросе. Результат измеряйте в токенах в секунду.</p>
     
     <pre><code class="language-bash"># Самые быстрые варианты на CPU
     ollama run llama3.2:1b    # Очень быстро, базовое качество
@@ -287,14 +292,14 @@ export default {
     
     <h3>Установка через Docker</h3>
     
-    <p>Самый простой способ — Docker:</p>
+<p>Для локального теста Open WebUI через Docker откройте порт только на петлевом интерфейсе. Из контейнера проверьте доступность Ollama через host.docker.internal. В Linux сервер Ollama, слушающий только 127.0.0.1 хоста, может быть недоступен из сети контейнера.</p>
     
-    <pre><code class="language-bash">docker run -d \
-      -p 3000:8080 \
-      --add-host=host.docker.internal:host-gateway \
-      -v open-webui:/app/backend/data \
-      --name open-webui \
-      --restart always \
+    <pre><code class="language-bash">docker run -d \\
+      -p 127.0.0.1:3000:8080 \\
+      --add-host=host.docker.internal:host-gateway \\
+      -v open-webui:/app/backend/data \\
+      --name open-webui \\
+      --restart always \\
       ghcr.io/open-webui/open-webui:main</code></pre>
     
     <p>После запуска откройте браузер: <code>http://localhost:3000</code></p>
@@ -321,7 +326,7 @@ export default {
       <li>Интеграция с внешними API (можно добавить Claude или GPT для сравнения)</li>
     </ul>
     
-    <p>По функциональности Open WebUI уже превосходит интерфейс ChatGPT в ряде аспектов — и всё это бесплатно на вашем железе.</p>
+<p>Перед работой с личными документами проверьте адрес модели, доступ к истории и настройки внешних интеграций.</p>
     
     <h2>Ollama API — интеграция в свои приложения</h2>
     
@@ -329,8 +334,8 @@ export default {
     
     <h3>Простой запрос через curl</h3>
     
-    <pre><code class="language-bash">curl http://localhost:11434/api/chat \
-      -H "Content-Type: application/json" \
+    <pre><code class="language-bash">curl http://localhost:11434/api/chat \\
+      -H "Content-Type: application/json" \\
       -d '{
         "model": "deepseek-r1:7b",
         "messages": [
@@ -343,46 +348,46 @@ export default {
     <pre><code class="language-bash">pip install ollama</code></pre>
     
     <pre><code class="language-python">import ollama
-    
-    # Простой запрос
-    response = ollama.chat(
-        model='deepseek-r1:7b',
-        messages=[{
-            'role': 'user',
-            'content': 'Напиши функцию на Python для сортировки пузырьком'
-        }]
-    )
-    print(response['message']['content'])
-    
-    # Стриминг ответа (токен за токеном)
-    stream = ollama.chat(
-        model='llama3.2',
-        messages=[{'role': 'user', 'content': 'Расскажи историю про робота'}],
-        stream=True
-    )
-    
-    for chunk in stream:
-        print(chunk['message']['content'], end='', flush=True)</code></pre>
+
+# Простой запрос
+response = ollama.chat(
+    model='deepseek-r1:7b',
+    messages=[{
+        'role': 'user',
+        'content': 'Напиши функцию на Python для сортировки пузырьком'
+    }]
+)
+print(response['message']['content'])
+
+# Стриминг ответа (токен за токеном)
+stream = ollama.chat(
+    model='llama3.2',
+    messages=[{'role': 'user', 'content': 'Расскажи историю про робота'}],
+    stream=True
+)
+
+for chunk in stream:
+    print(chunk['message']['content'], end='', flush=True)</code></pre>
     
     <h3>Python — через OpenAI SDK (если уже используете его)</h3>
     
     <pre><code class="language-python">from openai import OpenAI
-    
-    # Меняем только base_url — всё остальное как с ChatGPT
-    client = OpenAI(
-        base_url='http://localhost:11434/v1',
-        api_key='ollama'  # Любая строка — API-ключ не нужен
-    )
-    
-    response = client.chat.completions.create(
-        model='deepseek-r1:7b',
-        messages=[
-            {'role': 'system', 'content': 'Ты полезный ассистент.'},
-            {'role': 'user', 'content': 'Что такое контекстное окно в LLM?'}
-        ]
-    )
-    
-    print(response.choices[0].message.content)</code></pre>
+
+# Меняем только base_url — всё остальное как с ChatGPT
+client = OpenAI(
+    base_url='http://localhost:11434/v1',
+    api_key='ollama'  # Любая строка — API-ключ не нужен
+)
+
+response = client.chat.completions.create(
+    model='deepseek-r1:7b',
+    messages=[
+        {'role': 'system', 'content': 'Ты полезный ассистент.'},
+        {'role': 'user', 'content': 'Что такое контекстное окно в LLM?'}
+    ]
+)
+
+print(response.choices[0].message.content)</code></pre>
     
     <h3>JavaScript / Node.js</h3>
     
@@ -404,13 +409,13 @@ export default {
     <p>Ollama умеет генерировать векторные эмбеддинги — это нужно для семантического поиска, RAG и классификации текстов:</p>
     
     <pre><code class="language-python">import ollama
-    
-    embeddings = ollama.embeddings(
-        model='nomic-embed-text',
-        prompt='Ollama — лучший инструмент для локального ИИ'
-    )
-    
-    print(embeddings['embedding'])  # Вектор из 768 чисел</code></pre>
+
+embeddings = ollama.embeddings(
+    model='nomic-embed-text',
+    prompt='Ollama — лучший инструмент для локального ИИ'
+)
+
+print(embeddings['embedding'])  # Вектор из 768 чисел</code></pre>
     
     <p>Рекомендуемые модели для эмбеддингов: <code>nomic-embed-text</code>, <code>mxbai-embed-large</code>, <code>all-minilm</code>.</p>
     
@@ -430,11 +435,11 @@ export default {
     # Запустить модель в интерактивном режиме
     ollama run llama3.2
     
-    # Запустить с системным промптом
-    ollama run llama3.2 --system "Ты опытный Python-разработчик. Отвечай кратко и по делу."
+    # Передать инструкцию в одном сообщении
+    ollama run llama3.2 "Ты опытный Python-разработчик. Отвечай кратко и по делу."
     
     # Запустить мультимодальную модель с изображением
-    ollama run llava "Что на картинке?" --image screenshot.png
+    ollama run llava "Что на картинке?" ./screenshot.png
     
     # Удалить модель (освободить место на диске)
     ollama rm mistral:7b
@@ -452,17 +457,18 @@ export default {
     ollama serve</code></pre>
     
     <h3>Параметры при запуске</h3>
-    
-    <pre><code class="language-bash"># Изменить количество используемых потоков CPU
+<p>Переменные окружения ниже применяются к серверу. Запускайте каждый вариант отдельно при свободном порте. Если Ollama уже работает как служба, измените окружение службы и перезапустите её.</p>
+    <pre><code class="language-bash"># До четырёх одновременных запросов к одной модели
     OLLAMA_NUM_PARALLEL=4 ollama serve
     
-    # Указать, сколько GPU использовать
-    OLLAMA_NUM_GPU=1 ollama run deepseek-r1:7b
+    # Проверить размещение запущенной модели на CPU и GPU
+    ollama ps
     
-    # Задать размер контекстного окна
-    ollama run llama3.2 --num-ctx 8192
+    # После запуска модели в её интерактивном чате введите следующую строку
+    ollama run llama3.2
+    /set parameter num_ctx 8192
     
-    # Выгрузить модель из памяти через N секунд бездействия (по умолчанию 5 мин)
+    # Сохранять загруженную модель в памяти десять минут после запроса
     OLLAMA_KEEP_ALIVE=10m ollama serve
     
     # Хранить модели в другом месте
@@ -554,8 +560,8 @@ export default {
     
     <p>Колонка <code>SIZE</code> покажет объём занятой памяти. Если модель не входит в VRAM — переключитесь на меньшую версию или уменьшите квантизацию:</p>
     
-    <pre><code class="language-bash"># Q4 вместо Q8 — в два раза меньше памяти, небольшая потеря качества
-    ollama pull deepseek-r1:7b-q4_K_M</code></pre>
+    <pre><code class="language-bash"># Для проверки возьмите модель меньшего размера
+    ollama run llama3.2:1b</code></pre>
     
     <h3>Ollama не видит GPU</h3>
     
@@ -564,11 +570,11 @@ export default {
     <pre><code class="language-bash"># Проверить, видит ли система GPU
     nvidia-smi
     
-    # Проверить, установлен ли CUDA
-    nvcc --version
+    # Проверить версию клиента и доступность сервера
+    ollama --version
     
-    # Переустановить ollama после обновления драйверов
-    curl -fsSL https://ollama.com/install.sh | sh</code></pre>
+    # Проверить распределение нагрузки после запуска модели
+    ollama ps</code></pre>
     
     <p><strong>На Windows:</strong> Убедитесь, что установлены актуальные драйверы NVIDIA (не только GeForce Experience — именно studio или game ready drivers с сайта nvidia.com).</p>
     
@@ -582,9 +588,9 @@ export default {
     
     <h3>Модель отвечает на английском, хотя спрашиваете по-русски</h3>
     
-    <p>Добавьте в системный промпт явное указание:</p>
+<p>В разовом запросе можно попросить модель отвечать по-русски. Чтобы сохранить инструкцию, добавьте её в SYSTEM своего Modelfile.</p>
     
-    <pre><code class="language-bash">ollama run llama3.2 --system "Всегда отвечай на русском языке, независимо от языка вопроса."</code></pre>
+    <pre><code class="language-bash">ollama run llama3.2 "Всегда отвечай на русском языке, независимо от языка вопроса."</code></pre>
     
     <p>Или создайте Modelfile с этим системным промптом как описано выше.</p>
     
@@ -611,7 +617,7 @@ export default {
     lsof -i :11434
     
     # Задать другой порт
-    OLLAMA_HOST=0.0.0.0:11435 ollama serve</code></pre>
+    OLLAMA_HOST=127.0.0.1:11435 ollama serve</code></pre>
     
     <h3>Высокое потребление RAM в простое</h3>
     
@@ -621,7 +627,7 @@ export default {
     
     <p>Или выгрузить конкретную модель вручную:</p>
     
-    <pre><code class="language-bash">curl -X POST http://localhost:11434/api/generate \
+    <pre><code class="language-bash">curl -X POST http://localhost:11434/api/generate \\
       -d '{"model": "deepseek-r1:7b", "keep_alive": 0}'</code></pre>
     
     <h2>Вывод</h2>
@@ -635,9 +641,6 @@ export default {
     <p>Локальный ИИ — это не компромисс между качеством и конфиденциальностью. Современные open-source модели вплотную подошли к уровню закрытых флагманов, а в ряде задач — обошли их. Разница всё больше не в качестве, а в удобстве экосистемы.</p>
     
         <p>Практический следующий шаг по этой теме — обсудить задачу со студией разработки: <a href="/yappie/">Yappie</a> делает сайты, приложения и ИИ-решения для бизнеса.</p>
-<h2 id="seo-practical-example">Пример проверки локальной интеграции</h2>
-<p>Для внутреннего помощника начните с обезличенного документа и короткого вопроса. Убедитесь, что выбранная модель скачана на локальный сервер, затем отправьте запрос к <code>POST /api/chat</code> с названием модели и сообщением. Проверьте ответ на фактах из документа.</p>
-<p>Адрес локального сервера и формат запроса описаны в <a href="https://docs.ollama.com/api/introduction">документации Ollama</a>. Список установленных моделей доступен через <code>GET /api/tags</code>. Перед подключением рабочих данных проверьте, где выполняется модель и кому доступен сервер. Для оценки пилота запишите время ответа и число ответов, требующих исправления.</p>
 <h2>Источники</h2>
     
     <ol>

@@ -7,7 +7,7 @@ export default {
   category: 'Веб-разработка',
   cluster: 'veb-razrabotka',
   date: '2026-04-09',
-  updated: '2026-12-25',
+  updated: '2026-12-27',
   image: '/images/blog/veb-razrabotka/docker-i-devops-og.svg',
   content: `
 <p>«У меня на компьютере работает» — фраза, от которой у DevOps-инженеров дергается глаз. Потому что в продакшне — не работает.</p>
@@ -173,6 +173,15 @@ export default {
 <p><strong>Нет мониторинга.</strong> «Узнал от клиента, что сайт упал» — это провал. Настройте оповещения.</p>
 
 <p><strong>Docker без пользы.</strong> Если у вас один проект на одном сервере и всё работает — Docker не обязателен. Он полезен, когда проектов много или окружение сложное.</p>
+
+
+<h2>Как проверить результат локального запуска</h2>
+<p>Для учебного примера с nginx запустите контейнер с публикацией порта только на локальном интерфейсе. Команда использует имя контейнера <code>nginx-demo</code>.</p>
+<pre><code>docker run --name nginx-demo -d -p 127.0.0.1:8080:80 nginx
+curl http://127.0.0.1:8080
+docker stop nginx-demo</code></pre>
+<p>При успешном запуске curl получит HTML стартовой страницы nginx. Если порт занят, выберите свободный порт на хосте. Остановка сохраняет контейнер, его можно запустить снова командой <code>docker start nginx-demo</code>.</p>
+<p>Источник <a href="https://docs.docker.com/reference/cli/docker/container/run/">справочник docker run</a>.</p>
 
 <h2>Итог</h2>
 

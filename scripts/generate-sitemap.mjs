@@ -1,3 +1,4 @@
+import { sitemapReleases } from './sitemap-release-dates.mjs'
 import { articles } from '../data/blog.js'
 import { writeFileSync } from 'fs'
 import { fileURLToPath } from 'url'
@@ -59,6 +60,20 @@ const blogPages = [
   })),
 ]
 
+// Учитываем изменения шаблона и обложек вместе с датами текста статьи.
+const releaseDates = new Map()
+for (const release of sitemapReleases) {
+  const date = validDate(release.date)
+  if (!date) continue
+  for (const path of release.paths) {
+    if (!releaseDates.has(path) || releaseDates.get(path) < date) releaseDates.set(path, date)
+  }
+}
+const pageLastmod = (path, contentDate) => {
+  const dates = [validDate(contentDate), releaseDates.get(path)].filter(Boolean)
+  return dates.sort().at(-1)
+}
+
 const baseUrl = 'https://artemselifanov.ru'
 // GitHub Pages serves prerendered directories at URLs ending in a slash.
 // Emit that final URL directly to avoid one-hop redirects from the sitemap.
@@ -69,7 +84,7 @@ const pagesXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${pages.map(page => `  <url>
     <loc>${baseUrl}${sitemapPath(page.path)}</loc>
-    <changefreq>${page.changefreq}</changefreq>
+    ${pageLastmod(page.path) ? `<lastmod>${pageLastmod(page.path)}</lastmod>\n    ` : ''}<changefreq>${page.changefreq}</changefreq>
     <priority>${page.priority}</priority>
   </url>`).join('\n')}
 </urlset>`
@@ -78,7 +93,7 @@ ${pages.map(page => `  <url>
 const blogXml = `<?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
 ${blogPages.map(page => `  <url>
-    <loc>${baseUrl}${sitemapPath(page.path)}</loc>${page.lastmod ? `\n    <lastmod>${page.lastmod}</lastmod>` : ''}
+    <loc>${baseUrl}${sitemapPath(page.path)}</loc>${pageLastmod(page.path, page.lastmod) ? `\n    <lastmod>${pageLastmod(page.path, page.lastmod)}</lastmod>` : ''}
     <changefreq>weekly</changefreq>
   </url>`).join('\n')}
 </urlset>`

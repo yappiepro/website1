@@ -1,0 +1,82 @@
+// Uniform white borders detected in cover images. Percentages: left, right, top, bottom.
+export const blogCoverInsets = {
+  "bezopasnost-sayta": [1.83,0,0,0],
+  "yazyki-programmirovaniya-mobilnykh-prilozheniy": [0,1.67,0,0],
+  "dizayn-mobilnogo-prilozheniya": [1.67,0,0,0],
+  "vidy-mobilnykh-prilozheniy": [0,1.67,0,0],
+  "prodvizhenie-mobilnogo-prilozheniya": [1.33,0,0,0],
+  "frontend-razrabotka": [0,0.83,0,0],
+  "backend-razrabotka": [1.33,0,0,0],
+  "api-razrabotka": [0,1.17,0,0],
+  "rest-api-vs-graphql": [2.17,0,0,0],
+  "hosting-vybrat": [0,2.17,0,0],
+  "ci-cd": [2.17,0,0,0],
+  "ii-dlya-biznesa": [0,2.17,0,0],
+  "chatgpt-dlya-biznesa": [2.83,0,0,0],
+  "neyroseti-dlya-generatsii-izobrazheniy": [0.83,0,0,0],
+  "ii-agenty-dlya-biznesa": [0,2.83,0,0],
+  "prompt-inzhiniring": [2.83,0,0,0],
+  "avtomatizatsiya-biznesa-ii": [0.83,0,0,0],
+  "claude-dlya-biznesa": [0,3,0,0],
+  "chto-takoe-lichnyy-brend": [1.83,0,0,0],
+  "upakovka-lichnogo-brenda": [0,1.67,0,0],
+  "pozitsionirovanie-eksperta": [1.83,0,0,0],
+  "lichnyy-sayt-eksperta": [0,1.67,0,0],
+  "ekspert-v-niche": [2.5,0,0,0],
+  "lichnyy-brend-dlya-naemnika": [0.67,0.67,0,0],
+  "tsena-eksperta": [0,2.33,0,0],
+  "doveriye-auditorii": [2.5,0,0,0],
+  "lichnyy-brend-v-b2b": [0.67,0.83,0,0],
+  "chto-takoe-kontent-marketing": [0,2.33,0,0],
+  "strategiya-kontent-marketinga": [2.83,0,0,0],
+  "kontent-marketing-dlya-privlecheniya-klientov": [0.5,1,0,0],
+  "kak-pisat-stati": [0,2.17,0,0],
+  "videomarketing": [2.83,0,0,0],
+  "kopyrayting": [0.5,1,0,0],
+  "kontent-dlya-b2b": [0,2.33,0,0],
+  "kak-vesti-blog": [1.5,0,0,0],
+  "repurposing-kontenta": [0,1.33,0,0],
+  "kontent-dlya-ekspertov": [1.5,0,0,0],
+  "chto-takoe-networking": [0,1.33,0,0],
+  "kak-razvit-set-kontaktov": [2.17,0,0,0],
+  "mastermaynd-gruppa-chto-eto-i-kak-sozdat": [0,2,0,0],
+  "delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum": [2.17,0,0,0],
+  "chat-bot-dlya-biznesa": [0,2,0,0],
+  "chat-bot-v-telegram": [3,0,0,0],
+  "chat-bot-vkontakte": [1.33,1.33,0,0],
+  "chat-bot-v-max": [0,2.83,0,0],
+  "kak-vesti-telegram-kanal": [2.83,0,0,0],
+  "prodvizhenie-v-telegram": [1.5,1.67,0,0],
+  "telegram-kanal-dlya-biznesa": [0,2.83,0,0],
+  "smm-dlya-biznesa": [2,0,0,0],
+  "prodvizhenie-v-vk": [1.17,0.5,0,0],
+  "kontent-dlya-socsetey": [0,2,0,0],
+  "chto-takoe-nocode": [1.83,0,0,0],
+  "tilda-dlya-biznesa": [1,0.5,0,0],
+  "nocode-instrumenty": [0,2,0,0],
+  "chto-takoe-email-marketing": [2.5,0,0,0],
+  "kak-sobrat-bazu-podpischikov": [1,0.5,0,0],
+  "kak-napisat-pismo-dlya-rassylki": [0,2.33,0,0],
+  "chto-takoe-ux-ui": [2.5,0,0,0],
+  "ux-dizayn-dlya-sayta": [1.33,0.67,0,0],
+  "prototip-sayta": [0,2.33,0,0],
+  "chto-takoe-agile-i-scrum": [1.17,0,0,0],
+  "sistema-zadach": [0,1.17,0,0],
+  "veb-analitika": [1.17,0,0,0],
+  "produktovaya-analitika": [0,1.17,0,0],
+  "chto-takoe-kontekstnaya-reklama": [2.5,0,0,0],
+  "yandex-direct-dlya-biznesa": [1.33,1,0,0],
+  "kak-zapustit-reklamu-samostoyatelno": [0,2.33,0,0]
+}
+
+export function getBlogCoverStyle(slug) {
+  const [left, right, top, bottom] = blogCoverInsets[slug] || [0, 0, 0, 0]
+  const horizontal = left + right
+  const vertical = top + bottom
+  if (!horizontal && !vertical) return undefined
+  const scale = Math.max(100 / (100 - horizontal), 100 / (100 - vertical))
+  return {
+    transform: `scale(${scale})`,
+    transformOrigin: `${horizontal ? left / horizontal * 100 : 50}% ${vertical ? top / vertical * 100 : 50}%`
+  }
+}

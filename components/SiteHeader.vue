@@ -3,6 +3,7 @@ import { onMounted, ref } from 'vue'
 
 const props = defineProps({
   home: { type: Boolean, default: false },
+  sections: { type: Array, default: null },
 })
 
 const menuOpen = ref(false)
@@ -21,8 +22,8 @@ const pageLinks = [
 
 function collectPageSections() {
   const sections = [...document.querySelectorAll('section.screen')]
-  if (props.home) {
-    const homeItems = [
+  if (props.home || props.sections) {
+    const homeItems = props.sections ?? [
       ['case-detail', 'Кейсы'],
       ['services', 'Услуги'],
       ['about', 'Обо мне'],
@@ -65,7 +66,10 @@ function goToSection(href) {
   menuOpen.value = false
   const id = decodeURIComponent(href.slice(1))
   const section = document.getElementById(id)
-  if (section) window.scrollTo({ top: section.getBoundingClientRect().top + window.scrollY - 82, behavior: 'smooth' })
+  if (section) window.scrollTo({
+    top: section.getBoundingClientRect().top + window.scrollY - 82,
+    behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'instant' : 'smooth'
+  })
 }
 
 onMounted(collectPageSections)
@@ -76,7 +80,7 @@ onMounted(collectPageSections)
     <header class="site-header">
       <a class="site-name" :href="home ? '#top' : '/'">АРТЁМ СЕЛИФАНОВ</a>
       <nav class="site-nav" aria-label="Основная навигация">
-        <a v-for="item in pageLinks" :key="item.href" :href="item.href">{{ item.label }}</a>
+        <NuxtLink v-for="item in pageLinks" :key="item.href" :to="item.href">{{ item.label }}</NuxtLink>
       </nav>
       <div class="site-header-contact">
         <button class="site-header-cta" type="button" aria-haspopup="true">Обсудить развитие бизнеса <span aria-hidden="true">⌄</span></button>
@@ -85,6 +89,7 @@ onMounted(collectPageSections)
           <a :href="max" target="_blank" rel="noopener">MAX</a>
         </div>
       </div>
+      <slot name="compact-action" />
       <button class="site-menu-button" type="button" :aria-expanded="menuOpen" @click="menuOpen = true" aria-label="Открыть навигацию по странице">≡</button>
     </header>
 
@@ -97,6 +102,7 @@ onMounted(collectPageSections)
       <a v-for="item in menuItems" :key="item.key || item.href" :href="item.href" @click.prevent="goToSection(item.href)">
         <strong>{{ item.title }}</strong>
       </a>
+      <slot name="menu-links" :links="pageLinks" />
       <div class="site-menu-contact"><a :href="menuTelegram">TELEGRAM →</a><a :href="max">MAX →</a></div>
     </nav>
   </div>

@@ -1,668 +1,454 @@
 <template>
-  <div class="min-h-screen bg-white text-gray-900 overflow-x-hidden touch-pan-y">
-    <!-- Хедер -->
-    <header :class="[
-      'fixed left-4 right-4 z-40 transition-all duration-300 rounded-2xl md:top-0 top-4',
-      scrolled ? 'bg-transparent md:bg-white/60 md:backdrop-blur-xl md:shadow-lg' : 'bg-white/20 backdrop-blur-md shadow-sm'
-    ]">
-      <div class="max-w-7xl mx-auto px-4 sm:px-6 md:px-8">
-        <div class="h-14 md:h-16 flex items-center">
-          <!-- Левая зона: Логотип (виден только без скролла) -->
-          <NuxtLink to="/blog/" :class="[
-            'group text-sm font-semibold tracking-tight text-gray-900 transition-all duration-300 shrink-0',
-            scrolled ? 'hidden' : 'block'
-          ]">
-            Блог
-          </NuxtLink>
-
-          <!-- Центральная зона: Десктопное меню -->
-          <nav class="hidden md:flex items-center gap-1 flex-1 justify-center transition-all duration-300">
-            <NuxtLink to="/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Главная</NuxtLink>
-            <NuxtLink to="/networking/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Нескучный Нетворкинг</NuxtLink>
-            <NuxtLink to="/business/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Бизнес Сетка</NuxtLink>
-            <NuxtLink to="/yappie/" class="px-4 py-2 text-sm text-gray-600 hover:text-gray-900 hover:bg-white/50 rounded-lg transition-all">Веб-разработка</NuxtLink>
+  <div class="blog-page">
+    <div class="shell">
+      <header id="topics" class="masthead" @keydown.esc="closeTopics" @focusout="onHeaderBlur">
+        <div class="top-line">
+          <a href="#fresh" class="brand" @click="menuOpen = false">Артём Селифанов <span>/ Блог</span></a>
+          <nav class="topic-menu" aria-label="Разделы блога">
+            <button ref="menuTrigger" type="button" class="all-topics" :aria-expanded="menuOpen" aria-controls="topic-directory" @click="menuOpen = !menuOpen">
+              <LayoutGrid :size="16" /> Все темы <ChevronDown :size="14" />
+            </button>
+            <a v-for="topic in topics" :key="topic.id" :href="'#' + topic.id" @click="menuOpen = false">{{ topic.label }}</a>
           </nav>
-
-          <!-- Правая зона: CTA кнопка -->
-          <div class="hidden md:block shrink-0">
-            <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-2 px-5 py-2.5 text-sm font-medium text-white bg-gray-900/90 hover:bg-gray-900 rounded-xl transition-all backdrop-blur-sm">
-              <span>Связаться</span>
-            </a>
+          <div class="header-actions">
+            <button id="archive" type="button" class="icon-button" aria-label="Поиск по блогу" @click="openSearch()"><Search :size="20" /></button>
+            <a class="contact" href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer">Связаться</a>
           </div>
-
-          <!-- Кнопка бургера для мобильных -->
-          <button @click="isMenuOpen = !isMenuOpen"
-                  :class="[
-                    'md:hidden p-2 rounded-xl transition-all backdrop-blur-sm absolute right-4',
-                    scrolled ? 'bg-transparent hover:bg-white/50' : 'bg-white/80 hover:bg-white'
-                  ]"
-                  aria-label="Открыть меню">
-            <Icon name="fa-solid:bars" class="w-6 h-6 text-gray-700" />
-          </button>
         </div>
-      </div>
-    </header>
-
-    <!-- Мобильное меню с фильтрами -->
-    <Transition
-      enter-active-class="transition duration-300 ease-out"
-      enter-from-class="opacity-0 translate-x-full"
-      enter-to-class="opacity-100 translate-x-0"
-      leave-active-class="transition duration-200 ease-in"
-      leave-to-class="opacity-0 translate-x-full"
-    >
-      <div v-if="isMenuOpen" class="fixed inset-0 z-[100] bg-gradient-to-br from-white via-gray-50 to-gray-100 md:hidden pt-24 px-6 pb-12">
-        <div class="flex justify-between items-center mb-10">
-          <span class="text-gray-600 text-sm font-medium">Разделы блога</span>
-          <button @click="isMenuOpen = false" aria-label="Закрыть меню" class="group p-3 bg-gray-100 hover:bg-gray-200 rounded-2xl transition-all backdrop-blur-sm shadow-lg">
-            <X class="w-6 h-6 text-gray-900" aria-hidden="true" />
-          </button>
-        </div>
-
-        <nav class="flex flex-col gap-4 max-w-md mx-auto">
-          <button
-            @click="selectCluster('razrabotka-saytov')"
-            class="group relative overflow-hidden p-6 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all backdrop-blur-sm border border-gray-200 hover:border-gray-300">
-            <div class="absolute inset-0 bg-gradient-to-r from-violet-600/0 via-violet-600/0 to-violet-600/0 group-hover:via-violet-600/10 group-hover:to-violet-600/10 transition-all"></div>
-            <div class="relative flex items-start justify-between">
-              <span class="text-lg font-semibold text-gray-900 group-hover:text-violet-600 transition-colors pt-1">Разработка сайтов</span>
-              <Icon name="fa-solid:arrow-right" class="w-5 h-5 text-gray-400 group-hover:text-violet-600 group-hover:translate-x-1 transition-all mt-0.5" />
-            </div>
-          </button>
-          <button
-            @click="selectCluster('sozdanie-saytov')"
-            class="group relative overflow-hidden p-6 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all backdrop-blur-sm border border-gray-200 hover:border-gray-300">
-            <div class="absolute inset-0 bg-gradient-to-r from-violet-600/0 via-violet-600/0 to-violet-600/0 group-hover:via-violet-600/10 group-hover:to-violet-600/10 transition-all"></div>
-            <div class="relative flex items-start justify-between">
-              <span class="text-lg font-semibold text-gray-900 group-hover:text-violet-600 transition-colors pt-1">Создание сайтов</span>
-              <Icon name="fa-solid:arrow-right" class="w-5 h-5 text-gray-400 group-hover:text-violet-600 group-hover:translate-x-1 transition-all mt-0.5" />
-            </div>
-          </button>
-          <button
-            @click="selectCluster('mobilnye-prilozheniya')"
-            class="group relative overflow-hidden p-6 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all backdrop-blur-sm border border-gray-200 hover:border-gray-300">
-            <div class="absolute inset-0 bg-gradient-to-r from-violet-600/0 via-violet-600/0 to-violet-600/0 group-hover:via-violet-600/10 group-hover:to-violet-600/10 transition-all"></div>
-            <div class="relative flex items-start justify-between">
-              <span class="text-lg font-semibold text-gray-900 group-hover:text-violet-600 transition-colors pt-1">Мобильные приложения</span>
-              <Icon name="fa-solid:arrow-right" class="w-5 h-5 text-gray-400 group-hover:text-violet-600 group-hover:translate-x-1 transition-all mt-0.5" />
-            </div>
-          </button>
-          <button
-            @click="selectCluster('veb-razrabotka')"
-            class="group relative overflow-hidden p-6 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all backdrop-blur-sm border border-gray-200 hover:border-gray-300">
-            <div class="absolute inset-0 bg-gradient-to-r from-violet-600/0 via-violet-600/0 to-violet-600/0 group-hover:via-violet-600/10 group-hover:to-violet-600/10 transition-all"></div>
-            <div class="relative flex items-start justify-between">
-              <span class="text-lg font-semibold text-gray-900 group-hover:text-violet-600 transition-colors pt-1">Веб-разработка</span>
-              <Icon name="fa-solid:arrow-right" class="w-5 h-5 text-gray-400 group-hover:text-violet-600 group-hover:translate-x-1 transition-all mt-0.5" />
-            </div>
-          </button>
-          <button
-            @click="selectCluster('iskusstvennyy-intellekt')"
-            class="group relative overflow-hidden p-6 bg-gray-50 hover:bg-gray-100 rounded-2xl transition-all backdrop-blur-sm border border-gray-200 hover:border-gray-300">
-            <div class="absolute inset-0 bg-gradient-to-r from-violet-600/0 via-violet-600/0 to-violet-600/0 group-hover:via-violet-600/10 group-hover:to-violet-600/10 transition-all"></div>
-            <div class="relative flex items-start justify-between">
-              <span class="text-lg font-semibold text-gray-900 group-hover:text-violet-600 transition-colors pt-1">Искусственный интеллект</span>
-              <Icon name="fa-solid:arrow-right" class="w-5 h-5 text-gray-400 group-hover:text-violet-600 group-hover:translate-x-1 transition-all mt-0.5" />
-            </div>
-          </button>
-
-          <a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer"
-             class="mt-8 group relative overflow-hidden p-6 bg-gradient-to-r from-blue-600 to-blue-500 hover:from-blue-500 hover:to-blue-400 rounded-2xl transition-all shadow-lg shadow-blue-600/30">
-            <div class="flex items-center justify-center gap-3">
-              <Icon name="fa-brands:telegram" class="w-6 h-6 text-white" />
-              <span class="text-lg font-bold text-white">Связаться в Telegram</span>
-            </div>
-          </a>
-        </nav>
-
-        <!-- Декоративные элементы -->
-        <div class="absolute top-0 left-0 w-full h-full overflow-hidden pointer-events-none">
-          <div class="absolute -top-40 -right-40 w-80 h-80 bg-violet-600/10 rounded-full blur-3xl"></div>
-          <div class="absolute -bottom-40 -left-40 w-80 h-80 bg-blue-600/10 rounded-full blur-3xl"></div>
-        </div>
-      </div>
-    </Transition>
-
-    <main class="pt-24 pb-16 px-4 sm:px-6 lg:pl-[320px] lg:pr-[360px]">
-      <!-- Левая колонка: Навигация по кластерам (только десктоп) -->
-      <aside class="hidden lg:block fixed left-4 top-24 bottom-4 w-[280px] overflow-y-auto bg-white rounded-2xl border border-gray-200 shadow-sm p-4 z-30">
-        <div class="nav-header mb-4 pb-3 border-b border-gray-200">
-          <span class="nav-title text-xs font-bold text-gray-500 uppercase tracking-wider">Разделы блога</span>
-        </div>
-        <nav class="flex flex-col gap-1">
-          <button
-            @click="selectCluster(null)"
-            :class="[
-              'w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 flex items-center justify-between',
-              selectedCluster === null
-                ? 'bg-gray-900 text-white'
-                : 'text-gray-700 hover:bg-gray-100'
-            ]"
-          >
-            <span class="flex items-center gap-2">
-              <Icon name="fa-solid:table-cells" class="w-4 h-4" />
-              Все статьи
-            </span>
-            <span :class="selectedCluster === null ? 'text-white/70' : 'text-gray-400'">
-              {{ articles.length }}
-            </span>
-          </button>
-          <button
-            v-for="cluster in clusters"
-            :key="cluster"
-            @click="selectCluster(cluster)"
-            :class="[
-              'w-full text-left px-3 py-2.5 rounded-lg text-sm font-medium transition-all duration-200 flex items-center justify-between',
-              selectedCluster === cluster
-                ? getClusterButtonActiveClass(cluster)
-                : 'text-gray-700 hover:bg-gray-100'
-            ]"
-          >
-            <span>{{ getClusterName(cluster) }}</span>
-            <span :class="selectedCluster === cluster ? 'text-white/70' : 'text-gray-400'">
-              {{ getArticlesByCluster(cluster).length }}
-            </span>
-          </button>
-        </nav>
-      </aside>
-
-      <!-- Центральная колонка: Статьи -->
-      <div class="max-w-3xl mx-auto w-full">
-          <header class="mb-8">
-            <h1 class="text-4xl sm:text-5xl font-bold text-gray-900 mb-4">
-              Блог о личном бренде, веб-разработке и AI для бизнеса
-            </h1>
-            <p class="text-lg text-gray-600">
-              Статьи о разработке сайтов, создании веб-приложений, мобильной разработке и AI для бизнеса
-            </p>
-          </header>
-
-          <!-- Разделы блога: страницы кластеров (ссылки для обхода, не фильтры) -->
-          <nav class="mb-8" aria-label="Разделы блога">
-            <div class="text-xs font-bold text-gray-500 uppercase tracking-wider mb-3">Разделы блога</div>
-            <div class="flex flex-wrap gap-2">
-              <NuxtLink
-                v-for="cluster in clusters"
-                :key="cluster"
-                :to="`/blog/cluster/${cluster}/`"
-                class="px-3 py-1.5 rounded-full border border-gray-300 bg-white text-sm text-gray-700 hover:border-violet-400 hover:text-violet-700 transition-colors"
-              >
-                {{ getClusterName(cluster) }} ({{ getArticlesByCluster(cluster).length }})
-              </NuxtLink>
-            </div>
-          </nav>
-
-          <!-- Мобильные фильтры -->
-          <div class="lg:hidden flex flex-wrap gap-2 mb-6">
-            <button
-            @click="selectCluster(null)"
-            :class="[
-              'px-3 py-2 rounded-full text-xs font-medium transition-all duration-200',
-              selectedCluster === null
-                ? 'bg-gray-900 text-white'
-                : 'bg-gray-100 text-gray-600'
-            ]"
-          >
-            Все ({{ articles.length }})
-          </button>
-          <button
-            v-for="cluster in clusters"
-            :key="cluster"
-            @click="selectCluster(cluster)"
-            :class="[
-              'px-3 py-2 rounded-full text-xs font-medium transition-all duration-200',
-              selectedCluster === cluster
-                ? getClusterButtonActiveClass(cluster)
-                : 'bg-gray-100 text-gray-600'
-            ]"
-          >
-            {{ getClusterName(cluster) }} ({{ getArticlesByCluster(cluster).length }})
-          </button>
-        </div>
-
-        <!-- Поиск по статьям -->
-        <div class="mb-6 px-2">
-          <div class="relative">
-            <input
-              v-model="searchQuery"
-              type="text"
-              placeholder="Поиск по названию или описанию..."
-              class="w-full px-4 py-3 pl-11 border border-gray-300 rounded-xl text-sm sm:text-base focus:outline-none focus:ring-2 focus:ring-violet-500 focus:border-transparent transition-all"
-            />
-            <svg
-              class="absolute left-4 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400"
-              fill="none"
-              stroke="currentColor"
-              viewBox="0 0 24 24"
-            >
-              <path
-                stroke-linecap="round"
-                stroke-linejoin="round"
-                stroke-width="2"
-                d="M21 21l-6-6m2-5a7 7 0 11-14 0 7 7 0 0114 0z"
-              />
-            </svg>
-            <button
-              v-if="searchQuery"
-              @click="searchQuery = ''"
-              aria-label="Очистить поиск"
-              class="absolute right-3 top-1/2 -translate-y-1/2 text-gray-400 hover:text-gray-600"
-            >
-              <svg class="w-5 h-5" fill="none" stroke="currentColor" viewBox="0 0 24 24" aria-hidden="true">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12" />
-              </svg>
+        <nav v-show="menuOpen" id="topic-directory" aria-label="Все темы блога">
+          <div v-for="topic in topics" :key="topic.id" class="directory-group">
+            <a :href="'#' + topic.id" @click="menuOpen = false">{{ topic.label }} <ArrowUpRight :size="15" /></a>
+            <button v-for="cluster in topic.clusters" :key="cluster" type="button" @click="openSearch([cluster])">
+              {{ getClusterName(cluster) }} <span>{{ counts[cluster] }}</span>
             </button>
           </div>
-        </div>
+        </nav>
+      </header>
 
-        <!-- Счётчик статей -->
-        <p class="text-sm text-gray-500 mb-6">
-          Найдено статей: {{ filteredArticles.length }}
-        </p>
-
-        <div id="articles-section" class="space-y-8">
-          <TransitionGroup
-            enter-active-class="transition duration-150 ease-out"
-            enter-from-class="opacity-0 translate-y-4"
-            enter-to-class="opacity-100 translate-y-0"
-            leave-active-class="transition duration-100 ease-in"
-            leave-from-class="opacity-100 translate-y-0"
-            leave-to-class="opacity-0 -translate-y-4"
-          >
-            <article
-              v-for="article in filteredArticles"
-              :key="article.slug"
-              class="group"
-            >
-              <NuxtLink :to="`/blog/${article.slug}/`" class="block">
-                <div class="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-violet-300 hover:shadow-lg transition-all duration-300">
-                  <img
-                    v-if="article.coverImage"
-                    :src="article.coverImage"
-                    :alt="article.imageAlt || article.title"
-                    loading="lazy"
-                    class="w-full rounded-xl mb-4 aspect-[16/9] object-cover"
-                  />
-                  <div class="flex items-center gap-3 mb-4">
-                    <span
-                      v-if="article.category"
-                      :class="[
-                        'px-3 py-1 text-xs font-medium rounded-full',
-                        getClusterColorClass(article.cluster)
-                      ]"
-                    >
-                      {{ article.category }}
-                    </span>
-                    <span class="text-xs text-gray-500">
-                      {{ formatDate(article.date) }}
-                    </span>
-                  </div>
-
-                  <h2 class="text-xl sm:text-2xl font-bold text-gray-900 mb-3 group-hover:text-violet-600 transition-colors">
-                    {{ article.title }}
-                  </h2>
-
-                  <p class="text-gray-600 leading-relaxed mb-4">
-                    {{ article.description }}
-                  </p>
-
-                  <div class="flex items-center gap-2 text-violet-600 font-medium text-sm">
-                    <span>Читать статью</span>
-                    <ArrowRight class="w-4 h-4 group-hover:translate-x-1 transition-transform" />
-                  </div>
-                </div>
-              </NuxtLink>
-            </article>
-          </TransitionGroup>
-        </div>
-
-        <!-- Приоритетные коммерческие материалы для перелинковки -->
-        <section class="mt-12 rounded-2xl border border-violet-100 bg-violet-50/60 p-5 sm:p-6" aria-labelledby="business-guides-title">
-          <h2 id="business-guides-title" class="text-xl font-bold text-gray-900 mb-4">
-            Практические руководства для бизнеса
-          </h2>
-          <div class="grid gap-3 sm:grid-cols-3">
-            <NuxtLink
-              to="/blog/razrabotka-internet-magazina/"
-              class="rounded-xl bg-white p-4 text-sm font-semibold text-gray-800 hover:text-violet-700 hover:shadow-sm transition-all"
-            >
-              Разработка интернет-магазина
-            </NuxtLink>
-            <NuxtLink
-              to="/blog/razrabotka-sayta-dlya-biznesa/"
-              class="rounded-xl bg-white p-4 text-sm font-semibold text-gray-800 hover:text-violet-700 hover:shadow-sm transition-all"
-            >
-              Сайт для бизнеса
-            </NuxtLink>
-            <NuxtLink
-              to="/blog/sozdanie-sayta-na-tilde/"
-              class="rounded-xl bg-white p-4 text-sm font-semibold text-gray-800 hover:text-violet-700 hover:shadow-sm transition-all"
-            >
-              Создание сайта на Тильде
-            </NuxtLink>
+      <main>
+        <NuxtLink class="headline" :to="`/blog/${highlight.slug}/`">
+          <div>
+            <h1>Сколько стоит <span>разработка сайта<svg viewBox="0 0 480 22" preserveAspectRatio="none" aria-hidden="true"><path d="M4 17 Q 180 -3 474 9 Q 257 6 46 20" /></svg></span></h1>
+            <p>Сравниваем цены на лендинг, корпоративный сайт и интернет-магазин. Разбираем, за что вы платите и где можно сэкономить.</p>
+            <strong>Читать разбор <ArrowUpRight :size="18" /></strong>
           </div>
+          <img :src="cover.src" :style="cover.style" :srcset="cover.srcset" sizes="(max-width: 700px) 96vw, 46vw" :alt="cover.alt" fetchpriority="high" />
+        </NuxtLink>
+        <section id="fresh" class="fresh" aria-labelledby="fresh-title">
+          <h2 id="fresh-title" class="sr-only">Избранные публикации</h2>
+          <div class="fresh-grid">
+            <Blog2Card v-for="(article, index) in lead" :key="article.slug" :article="article"
+              :class="'slot-' + index" :variant="'tile'"
+              :tone="['white', 'purple', 'cream', 'white'][index]"
+              :priority="index < 2" />
+          </div>
+          <aside class="reading-list" aria-label="Подборки статей">
+            <div class="list-controls">
+              <button type="button" :aria-pressed="!showLatest" @click="showLatest = false">Самое интересное</button>
+              <button type="button" :aria-pressed="showLatest" @click="showLatest = true">Новое</button>
+            </div>
+            <ol>
+              <li v-for="(article, index) in showLatest ? latest : picks" :key="article.slug">
+                <NuxtLink :to="`/blog/${article.slug}/`">
+                  <span aria-hidden="true">{{ String(index + 1).padStart(2, '0') }}</span>
+                  {{ article.title }}
+                </NuxtLink>
+              </li>
+            </ol>
+            <button class="section-link" type="button" @click="openSearch()">Все материалы <ArrowUpRight :size="16" /></button>
+          </aside>
         </section>
 
-        <!-- Сообщение, если ничего не найдено -->
-        <div v-if="filteredArticles.length === 0" class="text-center py-12">
-          <div class="w-16 h-16 mx-auto mb-4 bg-gray-100 rounded-full flex items-center justify-center">
-            <Icon name="fa-solid:search" class="w-8 h-8 text-gray-400" />
+        <template v-for="(topic, index) in topics" :key="topic.id">
+          <section :id="topic.id" class="topic-section" :aria-labelledby="topic.id + '-title'">
+            <div class="section-heading">
+              <h2 :id="topic.id + '-title'">{{ topic.label }}</h2>
+              <button type="button" class="section-link" @click="openSearch(topic.clusters)">Все материалы <ArrowUpRight :size="16" /></button>
+            </div>
+            <nav class="subtopics" :aria-label="'Темы раздела «' + topic.label + '»'">
+              <button v-for="cluster in topic.clusters" :key="cluster" type="button" @click="openSearch([cluster])">{{ getClusterName(cluster) }}</button>
+            </nav>
+            <div class="topic-grid" :class="'grid-' + topic.id">
+              <Blog2Card v-for="(article, cardIndex) in topic.articles" :key="article.slug" :article="article"
+                :class="'slot-' + cardIndex" :variant="topic.variants[cardIndex]" :tone="topic.tones[cardIndex]"
+                :excerpt="cardIndex === 0" />
+              <ul v-if="topic.id === 'marketing'" class="quick-links">
+                <li v-for="article in marketingLinks" :key="article.slug">
+                  <NuxtLink :to="`/blog/${article.slug}/`">{{ article.title }} <ArrowUpRight :size="16" /></NuxtLink>
+                </li>
+              </ul>
+            </div>
+          </section>
+
+          <aside v-if="index === 0" class="project-banner web-banner">
+            <div>
+              <p>Проект</p>
+              <h2>Веб-разработка</h2>
+              <span>Создаём сайты для бизнеса</span>
+            </div>
+            <NuxtLink to="/services/sozdanie-sajtov/">Подробнее <ArrowUpRight :size="17" /></NuxtLink>
+            <img src="/images/blog/blog2-editorial/web-project.webp" alt="" loading="lazy" />
+          </aside>
+          <aside v-if="index === 1" class="project-banner network-banner">
+            <div>
+              <p>Спецпроект</p>
+              <h2>Нескучный Нетворкинг</h2>
+              <span>Сообщество для предпринимателей</span>
+            </div>
+            <NuxtLink to="/networking/">Подробнее <ArrowUpRight :size="17" /></NuxtLink>
+            <img src="/images/blog/blog2-editorial/community.webp" alt="" loading="lazy" />
+          </aside>
+        </template>
+
+        <section class="topic-section" aria-labelledby="guide-title">
+          <div class="section-heading">
+            <h2 id="guide-title">Статьи по задачам</h2>
+            <button type="button" class="section-link" @click="openSearch()">Все материалы <ArrowUpRight :size="16" /></button>
           </div>
-          <p class="text-gray-500 text-lg mb-2">
-            Ничего не найдено
-          </p>
-          <p class="text-gray-400 text-sm">
-            Попробуйте изменить параметры поиска или фильтра
-          </p>
-          <button
-            @click="selectedCluster = null; searchQuery = ''"
-            class="mt-4 px-4 py-2 bg-violet-600 text-white rounded-lg hover:bg-violet-700 transition-colors text-sm font-medium"
-          >
-            Сбросить фильтры
-          </button>
+          <table class="guide" aria-labelledby="guide-title">
+            <thead><tr><th scope="col">Задача</th><th scope="col">Тема</th><th scope="col">Что почитать</th></tr></thead>
+            <tbody>
+              <tr v-for="{ task, article } in guide" :key="article.slug">
+                <th scope="row">{{ task }}</th>
+                <td>{{ getClusterName(article.cluster) }}</td>
+                <td><NuxtLink :to="`/blog/${article.slug}/`">{{ article.title }} <ArrowUpRight :size="16" /></NuxtLink></td>
+              </tr>
+            </tbody>
+          </table>
+        </section>
+      </main>
+
+      <footer class="footer">
+        <div><strong>Артём Селифанов / Блог</strong><p>Маркетинг и развитие бизнеса</p></div>
+        <nav aria-label="Разделы в подвале"><a v-for="topic in topics" :key="topic.id" :href="'#' + topic.id">{{ topic.label }}</a></nav>
+        <div><a href="https://t.me/artemselifanov" target="_blank" rel="noopener noreferrer">Telegram</a><NuxtLink to="/">Обо мне</NuxtLink></div>
+      </footer>
+    </div>
+
+    <dialog ref="searchDialog" aria-labelledby="search-title" class="search-dialog" @close="searchOpen = false" @click.self="closeSearch">
+      <div class="dialog-inner">
+        <div class="dialog-heading"><h2 id="search-title">{{ searchTitle }}</h2><button class="icon-button" type="button" aria-label="Закрыть" @click="closeSearch"><X :size="22" /></button></div>
+        <input ref="searchInput" v-model="query" type="search" placeholder="Название или тема" aria-label="Название или тема" />
+        <div v-if="searchOpen" class="search-results">
+          <NuxtLink v-for="article in results" :key="article.slug" :to="`/blog/${article.slug}/`" @click="closeSearch">
+            <span>{{ article.category }}</span><strong>{{ article.title }}</strong>
+          </NuxtLink>
+          <p v-if="!results.length">Материалы не найдены.</p>
         </div>
       </div>
-
-      <!-- Правая колонка: Популярное (только десктоп) -->
-      <aside class="hidden lg:block fixed right-4 top-24 bottom-4 w-[320px] overflow-y-auto bg-white rounded-2xl border border-gray-200 shadow-sm p-4 z-30">
-        <!-- Популярное -->
-        <div class="mb-4 pb-4 border-b border-gray-200">
-          <div class="flex items-center gap-2 mb-3">
-            <Icon name="fa-solid:fire" class="w-4 h-4 text-orange-500" />
-            <span class="text-xs font-bold text-gray-500 uppercase tracking-wider">Популярное</span>
-          </div>
-          <div class="flex flex-col gap-2">
-            <NuxtLink
-              v-for="article in popularArticles.slice(0, 3)"
-              :key="article.slug"
-              :to="`/blog/${article.slug}/`"
-              class="group p-2 rounded-xl hover:bg-gray-50 transition-all"
-            >
-              <h4 class="text-sm font-medium text-gray-900 group-hover:text-violet-600 transition-colors line-clamp-2">
-                {{ article.title }}
-              </h4>
-            </NuxtLink>
-          </div>
-        </div>
-
-        <!-- Свежее -->
-        <div class="mb-4 pb-4 border-b border-gray-200">
-          <div class="flex items-center gap-2 mb-3">
-            <Icon name="fa-regular:clock" class="w-4 h-4 text-blue-500" />
-            <span class="text-xs font-bold text-gray-500 uppercase tracking-wider">Свежее</span>
-          </div>
-          <div class="flex flex-col gap-3">
-            <NuxtLink
-              v-for="article in freshArticles"
-              :key="article.slug"
-              :to="`/blog/${article.slug}/`"
-              class="group p-3 rounded-xl hover:bg-gray-50 transition-all"
-            >
-              <h4 class="text-sm font-medium text-gray-900 group-hover:text-violet-600 transition-colors line-clamp-2">
-                {{ article.title }}
-              </h4>
-              <div class="flex items-center gap-2 mt-1">
-                <Icon name="fa-regular:calendar" class="w-3 h-3 text-gray-400" />
-                <span class="text-xs text-gray-500">{{ formatDate(article.date) }}</span>
-              </div>
-            </NuxtLink>
-          </div>
-        </div>
-
-        <!-- CTA -->
-        <div class="bg-gradient-to-br from-violet-50 to-blue-50 rounded-2xl border border-violet-200 p-6 text-center">
-          <div class="text-center">
-            <h4 class="text-lg font-bold text-gray-900 mb-2">Нужна консультация?</h4>
-            <p class="text-sm text-gray-600 mb-6">Помогу выбрать правильное решение</p>
-            <a
-              href="https://t.me/artemselifanov"
-              target="_blank"
-              rel="noopener noreferrer"
-              class="inline-flex items-center justify-center gap-2 w-full px-6 py-3 bg-blue-600 text-white rounded-xl hover:bg-blue-700 transition-all font-medium shadow-lg shadow-blue-600/30 hover:shadow-xl hover:shadow-blue-600/40 hover:-translate-y-0.5"
-            >
-              <Icon name="fa-brands:telegram" class="w-5 h-5" />
-              Записаться на консультацию
-            </a>
-            <p class="text-xs text-gray-500 mt-4">
-              Бесплатная оценка проекта за 15 минут
-            </p>
-          </div>
-        </div>
-      </aside>
-    </main>
-
-    <Footer bg-class="bg-gray-900" border-class="border-gray-800" />
-
-    <!-- Нижняя навигация для мобильных -->
-    <MobileBottomNav theme="light" />
+    </dialog>
   </div>
 </template>
 
 <script setup>
-import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
-import { ArrowRight, X } from 'lucide-vue-next'
-import { articles, formatDate, getClusters, getClusterName, getClusterColor, getArticlesByCluster } from '~/data/blog-meta.js'
-import MobileBottomNav from '~/components/layout/MobileBottomNav.vue'
-import Footer from '~/components/layout/Footer.vue'
+import { computed, nextTick, onMounted, ref } from 'vue'
+import { ArrowUpRight, ChevronDown, LayoutGrid, Search, X } from 'lucide-vue-next'
+import { articles, getClusterName } from '~/data/blog-meta.js'
+import { getBlog2ImageSources } from '~/utils/blog2ImageSources.js'
+import Blog2Card from '~/components/blog/Blog2Card.vue'
 
+defineOptions({ name: 'BlogPreview' })
+
+const sorted = [...articles].sort((a, b) => (b.date || '').localeCompare(a.date || ''))
+const counts = Object.create(null)
+for (const article of articles) counts[article.cluster] = (counts[article.cluster] || 0) + 1
+const bySlug = new Map(articles.map(article => [article.slug, article]))
+const selectArticles = slugs => slugs.map(slug => bySlug.get(slug)).filter(Boolean)
+const lead = selectArticles([
+  'skolko-stoit-razrabotka-sayta', 'kak-zakazat-razrabotku-sayta',
+  'kak-pisat-stati', 'kontent-marketing-dlya-privlecheniya-klientov', 'ii-dlya-analitiki'
+])
+const highlight = lead.shift()
+const cover = getBlog2ImageSources(highlight.slug, highlight.coverImage || highlight.image)
+const picks = selectArticles([
+  'kak-prodat-svoi-uslugi', 'klyuchevye-metriki-biznesa', 'ii-dlya-sozdaniya-sayta',
+  'kak-razvit-set-kontaktov', 'kak-vesti-blog', 'kak-sozdat-onlayn-kurs'
+])
+const marketingLinks = selectArticles(['seo-dlya-biznesa', 'smm-dlya-biznesa', 'kak-vesti-telegram-kanal'])
+const guide = [
+  ['Проверить идею', 'mvp-mobilnogo-prilozheniya'],
+  ['Спланировать сайт', 'prototip-sayta'],
+  ['Привлечь клиентов', 'yandex-direct-dlya-biznesa'],
+  ['Запустить рассылку', 'kak-sobrat-bazu-podpischikov'],
+  ['Автоматизировать ответы', 'chat-bot-v-telegram'],
+  ['Организовать работу', 'sistema-zadach']
+].map(([task, slug]) => ({ task, article: bySlug.get(slug) })).filter(row => row.article)
+const definitions = [
+  {
+    id: 'sites', label: 'Создание сайтов', clusters: ['razrabotka-saytov', 'sozdanie-saytov', 'veb-razrabotka', 'ux-ui', 'nocode', 'mobilnye-prilozheniya'],
+    slugs: ['tehnicheskoe-zadanie-na-razrabotku-sayta', 'kak-vybrat-domen-i-hosting', 'sozdanie-sayta-dlya-biznesa', 'razrabotka-internet-magazina', 'platformy-dlya-sozdaniya-saytov'],
+    variants: ['feature', 'tile', 'tile', 'row', 'text'], tones: ['white', 'purple', 'white', 'white', 'cream']
+  },
+  {
+    id: 'marketing', label: 'Маркетинг и контент', clusters: ['kontent-marketing', 'seo', 'smm', 'telegram-marketing', 'email-marketing', 'kontekstnaya-reklama'],
+    slugs: ['strategiya-kontent-marketinga', 'chto-takoe-kontent-marketing', 'kontent-dlya-b2b'],
+    variants: ['wide', 'tile', 'text'], tones: ['white', 'coral', 'cream']
+  },
+  {
+    id: 'personal', label: 'Личный бренд', clusters: ['lichnyy-brend', 'monetizatsiya-ekspertnosti', 'networking'],
+    slugs: ['lichnyy-brend-v-socsetyah', 'kak-sozdat-lichnyy-brend', 'upakovka-lichnogo-brenda', 'pozitsionirovanie-eksperta'],
+    variants: ['feature', 'row', 'row', 'text'], tones: ['white', 'lilac', 'white', 'cream']
+  },
+  {
+    id: 'ai', label: 'ИИ и автоматизация', clusters: ['iskusstvennyy-intellekt', 'chat-boty', 'analitika', 'upravlenie-proektami'],
+    slugs: ['avtomatizatsiya-biznesa-ii', 'ii-dlya-biznesa', 'ii-agenty-dlya-biznesa', 'chat-bot-dlya-biznesa', 'prompt-inzhiniring'],
+    variants: ['feature', 'side', 'text', 'text', 'text'], tones: ['white', 'purple', 'lilac', 'cream', 'white']
+  }
+]
+const used = new Set([highlight, ...lead, ...marketingLinks, ...guide.map(row => row.article)].map(article => article.slug))
+const topics = definitions.map(topic => {
+  const preferred = selectArticles(topic.slugs)
+  const pool = [...preferred, ...sorted.filter(article => topic.clusters.includes(article.cluster))]
+  const selected = []
+  for (const article of pool) {
+    if (used.has(article.slug)) continue
+    selected.push(article)
+    used.add(article.slug)
+    if (selected.length === topic.variants.length) break
+  }
+  return { ...topic, articles: selected }
+})
+
+const latest = sorted.slice(0, 6)
+const showLatest = ref(false)
+const menuOpen = ref(false)
+const menuTrigger = ref(null)
+function closeTopics() {
+  if (!menuOpen.value) return
+  menuOpen.value = false
+  menuTrigger.value?.focus()
+}
+function onHeaderBlur(event) {
+  if (event.relatedTarget && !event.currentTarget.contains(event.relatedTarget)) menuOpen.value = false
+}
+const searchDialog = ref(null)
+const searchOpen = ref(false)
+const searchInput = ref(null)
+const query = ref('')
+const selectedClusters = ref([])
+const searchTitle = computed(() => {
+  const clusters = selectedClusters.value
+  if (clusters.length === 1) return getClusterName(clusters[0])
+  return topics.find(topic => topic.clusters[0] === clusters[0])?.label || 'Поиск материалов'
+})
+const results = computed(() => {
+  const term = query.value.trim().toLocaleLowerCase('ru')
+  return sorted.filter(article =>
+    (!selectedClusters.value.length || selectedClusters.value.includes(article.cluster)) &&
+    (!term || [article.title, article.category, article.description].some(value => value?.toLocaleLowerCase('ru').includes(term)))
+  )
+})
+async function openSearch(clusters = []) {
+  closeTopics()
+  searchOpen.value = true
+  selectedClusters.value = clusters
+  query.value = ''
+  await nextTick()
+  searchDialog.value?.showModal()
+  searchInput.value?.focus()
+}
+function closeSearch() { searchDialog.value?.close() }
+
+// Article navigation also links directly to the directory and filtered results.
 const route = useRoute()
-const router = useRouter()
-
-// Получаем все уникальные кластеры
-const clusters = getClusters()
-
-// Выбранный кластер из query параметра
-const getClusterFromQuery = () => {
-  const cluster = route.query.cluster
-  if (cluster && clusters.includes(cluster)) {
-    return cluster
-  }
-  return null
-}
-
-// Выбранный кластер (null = все статьи)
-const selectedCluster = ref(getClusterFromQuery())
-
-// Поисковый запрос
-const searchQuery = ref('')
-
-// Мобильное меню
-const isMenuOpen = ref(false)
-const scrolled = ref(false)
-
-// Обработчик скролла
-function handleScroll() {
-  scrolled.value = window.scrollY > 50
-}
-
 onMounted(() => {
-  window.addEventListener('scroll', handleScroll, { passive: true })
+  if (route.hash === '#topics') menuOpen.value = true
+  if (route.hash !== '#archive') return
+  const key = route.query.topic
+  const group = topics.find(topic => topic.id === key)
+  openSearch(typeof key === 'string' && counts[key] ? [key] : group?.clusters)
 })
 
-onUnmounted(() => {
-  window.removeEventListener('scroll', handleScroll)
-})
-
-// Синхронизация с URL
-watch(selectedCluster, (newCluster) => {
-  if (newCluster) {
-    router.push({ query: { cluster: newCluster } })
-  } else {
-    router.push({ query: {} })
-  }
-})
-
-// Функция для выбора кластера
-function selectCluster(cluster) {
-  selectedCluster.value = cluster
-  // Закрываем меню
-  isMenuOpen.value = false
-  // Прокрутка к статьям (на 120px выше)
-  nextTick(() => {
-    const articlesSection = document.querySelector('#articles-section')
-    if (articlesSection) {
-      const elementPosition = articlesSection.getBoundingClientRect().top + window.pageYOffset
-      const offsetPosition = elementPosition - 120
-      window.scrollTo({ top: offsetPosition, behavior: 'smooth' })
-    }
-  })
-}
-
-// Стабильный порядок для SSR/CSR без гидрационных расхождений
-const shuffledArticles = ref(
-  [...articles].sort((a, b) => {
-    const dateCompare = new Date(b.date || 0).getTime() - new Date(a.date || 0).getTime()
-    if (dateCompare !== 0) {
-      return dateCompare
-    }
-    return a.slug.localeCompare(b.slug)
-  })
-)
-
-// Фильтрованные статьи
-const filteredArticles = computed(() => {
-  let result = shuffledArticles.value
-
-  // Фильтрация по кластеру
-  if (selectedCluster.value !== null) {
-    result = result.filter(a => a.cluster === selectedCluster.value)
-  }
-
-  // Поиск по названию и описанию
-  if (searchQuery.value.trim()) {
-    const query = searchQuery.value.toLowerCase().trim()
-    result = result.filter(a =>
-      a.title.toLowerCase().includes(query) ||
-      a.description.toLowerCase().includes(query)
-    )
-  }
-
-  return result
-})
-
-// Популярные статьи (исключаем текущую)
-const popularArticles = computed(() => {
-  const priorityClusters = [
-    'iskusstvennyy-intellekt',
-    'razrabotka-saytov',
-    'lichnyy-brend',
-    'telegram-marketing',
-    'monetizatsiya-ekspertnosti'
-  ]
-  
-  const sorted = [...articles].sort((a, b) => {
-    const aPriority = priorityClusters.indexOf(a.cluster)
-    const bPriority = priorityClusters.indexOf(b.cluster)
-    if (aPriority !== bPriority) return aPriority - bPriority
-    return a.title.length - b.title.length
-  })
-  
-  return sorted.slice(0, 5)
-})
-
-// Свежие статьи
-const freshArticles = computed(() => {
-  const sorted = [...articles].sort((a, b) => {
-    if (!a.date && !b.date) return 0
-    if (!a.date) return 1
-    if (!b.date) return -1
-    return new Date(b.date) - new Date(a.date)
-  })
-  return sorted.slice(0, 4)
-})
-
-// Функция для получения класса цвета кластера
-function getClusterColorClass(cluster) {
-  const color = getClusterColor(cluster)
-  const colorMap = {
-    violet: 'bg-violet-100 text-violet-700',
-    blue: 'bg-blue-100 text-blue-700',
-    green: 'bg-green-100 text-green-700',
-    orange: 'bg-orange-100 text-orange-700',
-    pink: 'bg-pink-100 text-pink-700',
-    teal: 'bg-teal-100 text-teal-700',
-    cyan: 'bg-cyan-100 text-cyan-700',
-    red: 'bg-red-100 text-red-700',
-    purple: 'bg-purple-100 text-purple-700',
-    indigo: 'bg-indigo-100 text-indigo-700',
-    emerald: 'bg-emerald-100 text-emerald-700',
-    amber: 'bg-amber-100 text-amber-700',
-    fuchsia: 'bg-fuchsia-100 text-fuchsia-700',
-    sky: 'bg-sky-100 text-sky-700'
-  }
-  return colorMap[color] || colorMap.violet
-}
-
-// Функция для получения цвета активной кнопки кластера
-function getClusterButtonActiveClass(cluster) {
-  const color = getClusterColor(cluster)
-  const colorMap = {
-    violet: 'bg-violet-600 text-white shadow-md',
-    blue: 'bg-blue-600 text-white shadow-md',
-    green: 'bg-green-600 text-white shadow-md',
-    orange: 'bg-orange-600 text-white shadow-md',
-    pink: 'bg-pink-600 text-white shadow-md',
-    teal: 'bg-teal-600 text-white shadow-md',
-    cyan: 'bg-cyan-600 text-white shadow-md',
-    red: 'bg-red-600 text-white shadow-md',
-    purple: 'bg-purple-600 text-white shadow-md',
-    indigo: 'bg-indigo-600 text-white shadow-md',
-    emerald: 'bg-emerald-600 text-white shadow-md',
-    amber: 'bg-amber-600 text-white shadow-md',
-    fuchsia: 'bg-fuchsia-600 text-white shadow-md',
-    sky: 'bg-sky-600 text-white shadow-md'
-  }
-  return colorMap[color] || colorMap.violet
-}
-
-import { breadcrumbSchema, jsonLd, siteUrl } from '~/utils/seo'
-
-useHead({
-  link: [
-    { rel: 'canonical', href: 'https://artemselifanov.ru/blog/' }
-  ],
-  script: [
-    {
-      key: 'blog-schema',
-      type: 'application/ld+json',
-      innerHTML: jsonLd({
-        '@context': 'https://schema.org',
-        '@type': ['Blog', 'CollectionPage'],
-        '@id': `${siteUrl}/blog/#blog`,
-        name: 'Блог о разработке сайтов, AI и личном бренде',
-        description:
-          'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
-        url: `${siteUrl}/blog/`,
-        inLanguage: 'ru-RU',
-        publisher: { '@id': `${siteUrl}/#organization` },
-      }),
-    },
-    {
-      key: 'blog-breadcrumbs-schema',
-      type: 'application/ld+json',
-      innerHTML: jsonLd(
-        breadcrumbSchema([
-          { label: 'Главная', href: `${siteUrl}/` },
-          { label: 'Блог' },
-        ])
-      ),
-    },
-  ],
-})
-
+useHead({ link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/blog/' }] })
 useSeoMeta({
-  title: 'Блог о разработке сайтов, AI и личном бренде | Артём Селифанов',
-  description: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса. Практические руководства и кейсы.',
-  keywords: 'блог о разработке, создание сайтов, веб-разработка, мобильные приложения, искусственный интеллект, AI для бизнеса, программирование',
-  robots: 'index, follow',
-  ogTitle: 'Блог о разработке сайтов, AI и личном бренде',
-  ogDescription: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса',
-  ogType: 'website',
+  title: 'Блог Артёма Селифанова',
+  description: 'Практика маркетинга, создания сайтов и развития бизнеса.',
+  ogTitle: 'Блог Артёма Селифанова',
+  ogDescription: 'Практика маркетинга, создания сайтов и развития бизнеса.',
   ogUrl: 'https://artemselifanov.ru/blog/',
-  ogImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp',
-  twitterCard: 'summary_large_image',
-  twitterTitle: 'Блог о разработке сайтов, AI и личном бренде',
-  twitterDescription: 'Статьи о личном бренде, разработке сайтов, веб-разработке и искусственном интеллекте для бизнеса',
-  twitterImage: 'https://artemselifanov.ru/reference/openGraph/blog.webp'
+  ogImage: 'https://artemselifanov.ru/images/blog/blog2-editorial/web-project.webp',
+  twitterCard: 'summary_large_image'
 })
 </script>
+
+<style scoped>
+.blog-page { background: #fff; color: #141412; font-family: Manrope, Arial, sans-serif; min-height: 100vh; }
+.blog-page * { box-sizing: border-box; }
+.blog-page :where(h1,h2,h3,p) { margin: 0; }
+.blog-page a { color: inherit; text-decoration: none; }
+.blog-page button { font-family: inherit; cursor: pointer; }
+.blog-page :where(a,button,input):focus-visible { outline: 2px solid #d44100; outline-offset: 3px; }
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+.shell { width: min(100% - clamp(32px, 7vw, 100px), 1180px); margin-inline: auto; }
+#archive { scroll-margin-top: 80px; }
+.top-line { display: flex; align-items: center; justify-content: space-between; gap: 20px; min-height: 68px; border-bottom: 1px solid #deded9; }
+.brand { font-size: clamp(16px, 1.4vw, 21px); font-weight: 850; letter-spacing: -.055em; white-space: nowrap; }
+.brand span { color: #d44100; }
+.topic-menu, .header-actions { display: flex; align-items: center; gap: clamp(12px, 1.5vw, 24px); }
+.topic-menu { flex-wrap: wrap; }
+.topic-menu a { font-size: 14px; font-weight: 650; white-space: nowrap; }
+.topic-menu a:hover, .section-link:hover { color: #d44100; }
+.header-actions { gap: 10px; }
+.icon-button { border: 0; background: transparent; padding: 8px; display: grid; place-items: center; color: inherit; }
+.header-actions .contact { background: #141412; color: white; border-radius: 32px; padding: 9px 14px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.header-actions .contact:hover { background: #9e3000; }
+.all-topics, .subtopics button { font-weight: 700; font-size: 13px; padding: 7px 11px; border-radius: 32px; background: #f5f5f2; line-height: 1.35; }
+.all-topics { display: inline-flex; gap: 7px; align-items: center; background: #fff0e6; color: #b63700; white-space: nowrap; }
+.all-topics[aria-expanded=true] svg:last-child { transform: rotate(180deg); }
+.all-topics[aria-expanded=true], .all-topics:hover, .subtopics button:hover { color: white; background: #d44100; }
+#topic-directory { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 2.5vw; padding: 20px 0; border-bottom: 1px solid #deded9; }
+.directory-group a, .directory-group button { display: flex; align-items: center; gap: 6px; font-size: 14px; padding: 7px 6px; line-height: 1.35; text-align: left; }
+.directory-group a { font-weight: 800; color: #d44100; margin-bottom: 3px; }
+.directory-group button { width: 100%; justify-content: space-between; font-weight: 600; }
+.directory-group span { color: #646d81; font-size: 12px; font-variant-numeric: tabular-nums; }
+.subtopics { display: flex; flex-wrap: wrap; gap: 6px; margin: -2px 0 16px; }
+.fresh { padding-top: 20px; display: grid; grid-template-columns: minmax(0, 1fr) clamp(284px, 24vw, 350px); gap: clamp(20px, 2vw, 32px); scroll-margin-top: 80px; }
+.reading-list { display: flex; flex-direction: column; min-width: 0; }
+.list-controls { display: flex; align-items: center; gap: 20px; border-bottom: 1px solid #deded9; }
+.list-controls button { font-size: clamp(16px, 1.32vw, 20px); font-weight: 780; letter-spacing: -.035em; padding: 4px 0 11px; color: #585853; border-bottom: 3px solid transparent; margin-bottom: -1px; }
+.list-controls button[aria-pressed=true] { border-color: #d44100; color: #141412; }
+.list-controls button:hover { color: #d44100; }
+.reading-list ol, .quick-links { display: grid; list-style: none; margin: 0; padding: 0; }
+.reading-list ol { flex: 1; grid-template-rows: repeat(6, auto); }
+.reading-list li, .quick-links li { display: flex; border-bottom: 1px solid #deded9; }
+.reading-list li a, .quick-links a { flex: 1; display: flex; align-items: center; gap: 14px; padding: 11px 5px; font-size: clamp(14px, 1.1vw, 16px); line-height: 1.33; font-weight: 690; letter-spacing: -.02em; }
+.reading-list li span { font-size: 16px; color: #d44100; font-variant-numeric: tabular-nums; font-weight: 750; }
+.reading-list .section-link { margin-top: 14px; align-self: flex-start; color: #d44100; }
+.quick-links { grid-area: d; }
+.quick-links svg, .guide svg { flex: none; color: #d44100; }
+.quick-links a, .guide a { justify-content: space-between; }
+.reading-list li a:hover, .quick-links a:hover, .directory-group :is(a,button):hover, .guide tbody tr:is(:hover,:focus-within) { color: #b63700; background: #f0f4ff; }
+.fresh-grid, .topic-grid { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: clamp(12px, 1.2vw, 18px); }
+.fresh-grid { grid-template-areas: "a a a a a a b b b b b b" "c c c c c c d d d d d d"; }
+.slot-0 { grid-area: a; } .slot-1 { grid-area: b; } .slot-2 { grid-area: c; } .slot-3 { grid-area: d; } .slot-4 { grid-area: e; }
+.topic-section { margin-top: clamp(30px, 3.4vw, 50px); border-top: 1px solid #deded9; padding-top: 26px; scroll-margin-top: 12px; }
+.section-heading { display: flex; align-items: baseline; justify-content: space-between; gap: 12px; margin-bottom: 14px; }
+.section-heading h2 { font-size: clamp(25px, 3vw, 42px); line-height: 1.15; font-weight: 800; letter-spacing: -.05em; }
+.section-link { display: inline-flex; align-items: center; gap: 4px; background: none; border: 0; padding: 0; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.grid-sites { grid-template-areas: "a a a a a a b b b c c c" "a a a a a a d d d d e e"; }
+.grid-marketing { grid-template-areas: "a a a a a b b b d d d d" "a a a a a c c c d d d d"; }
+.grid-personal { grid-template-areas: "a a a a a a b b b b b b" "a a a a a a c c c c c c" "a a a a a a d d d d d d"; }
+.grid-ai { grid-template-areas: "a a a a a a a a b b b b" "c c c c d d d d e e e e"; }
+.topic-grid :deep(.variant-feature .story-link) { height: 100%; }
+.topic-grid :deep(.variant-feature .story-image) { flex: 1; min-height: 145px; }
+.grid-personal .slot-0 :deep(img) { object-position: center 23%; }
+@media (min-width: 881px) {
+  .grid-personal .slot-0 :deep(.story-image) { min-height: clamp(180px, 17vw, 240px); }
+  .grid-ai .slot-0 :deep(.story-image) { min-height: clamp(190px, 19vw, 265px); }
+}
+.project-banner { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(150px, 26%); align-items: center; gap: 18px; padding-left: clamp(16px, 1.8vw, 26px); overflow: hidden; border-radius: 14px; margin-top: clamp(22px, 2.5vw, 36px); color: white; }
+.project-banner > div { padding: 14px 0; }
+.project-banner img { width: 100%; height: clamp(100px, 9vw, 135px); object-fit: contain; background: #f6eddb; display: block; }
+.web-banner { background: #d44100; }
+.network-banner { background: #141412; }
+.project-banner p { font-size: 12px; font-weight: 700; opacity: .85; }
+.project-banner h2 { font-size: clamp(21px, 2.2vw, 32px); letter-spacing: -.045em; line-height: 1.15; }
+.project-banner span { font-size: 15px; }
+.project-banner a { display: inline-flex; align-items: center; gap: 6px; background: white; color: #141412; padding: 9px 13px; border-radius: 8px; font-size: 14px; font-weight: 700; white-space: nowrap; }
+.guide { border-collapse: collapse; width: 100%; text-align: left; font-size: 15px; line-height: 1.4; }
+.guide th, .guide td { padding: 13px 12px; border-bottom: 1px solid #deded9; }
+.guide thead { color: #565e6c; background: #f5f5f2; font-size: 13px; }
+.guide tbody tr { position: relative; }
+.guide td:first-of-type { font-size: 13px; color: #565e6c; }
+.guide a { display: flex; align-items: center; gap: 12px; font-weight: 620; }
+.guide a::after { content: ''; position: absolute; inset: 0; }
+.project-banner h2 { font-weight: 780; }
+.project-banner a:hover { background: #fff0e6; }
+.footer { display: grid; grid-template-columns: 2fr 1fr 1fr; gap: 20px; margin-top: 32px; padding: 24px 0; border-top: 1px solid #deded9; }
+.footer strong { font-size: 19px; letter-spacing: -.04em; }
+.footer p, .footer a { color: #585853; font-size: 14px; }
+.footer a { display: block; padding: 3px 0; }
+.search-dialog { border: 1px solid #dfe1e4; border-radius: 16px; width: min(600px, calc(100% - 32px)); max-height: 80vh; padding: 0; color: #141412; background: white; margin: auto; }
+.search-dialog::backdrop { background: #10172580; }
+.dialog-inner { padding: 22px; }
+.dialog-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; }
+.dialog-heading h2 { font-size: 24px; font-weight: 800; }
+.dialog-inner input { width: 100%; margin: 14px 0; padding: 12px; border: 1px solid #aeb3bd; border-radius: 8px; font: inherit; }
+.search-results { max-height: 48vh; overflow-y: auto; }
+.search-results a { display: block; padding: 10px 0; border-bottom: 1px solid #e4e6e9; }
+.search-results span, .search-results strong { display: block; }
+.search-results span { font-size: 12px; color: #585853; }
+@media (max-width: 1190px) {
+  .top-line { flex-wrap: wrap; gap: 0 16px; padding: 10px 0; }
+  .topic-menu { order: 3; width: 100%; padding-top: 10px; gap: 8px 18px; }
+  .grid-sites { grid-template-areas: "a a a a a b b b b c c c" "a a a a a d d d d e e e"; }
+}
+@media (max-width: 1000px) {
+  .fresh { grid-template-columns: minmax(0, 1fr); }
+  .reading-list ol { grid-template-rows: auto; grid-template-columns: repeat(2, minmax(0, 1fr)); column-gap: 22px; }
+  #topic-directory { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .grid-marketing { grid-template-areas: "a a a a a a a b b b b b" "a a a a a a a c c c c c" "d d d d d d d d d d d d"; }
+}
+@media (max-width: 850px) {
+  .fresh-grid, .topic-grid { grid-template-areas: none; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .fresh-grid > *, .topic-grid > * { grid-area: auto; }
+  .topic-grid > .slot-0, .topic-grid > .quick-links, .grid-personal > .slot-3 { grid-column: 1 / -1; }
+  .topic-grid :deep(.variant-feature .story-image) { flex: none; height: 190px; }
+  .grid-personal > .variant-row { grid-column: 1 / -1; }
+  .guide tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 5px; padding: 12px 4px; border-bottom: 1px solid #deded9; }
+  .guide td, .guide th { padding: 0; border: 0; }
+  .guide td:last-child { grid-column: 1/-1; }
+  .guide thead { display: none; }
+}
+@media (max-width: 650px) {
+  .shell { width: calc(100% - 28px); }
+  .brand { font-size: 15px; }
+  .header-actions { gap: 3px; }
+  .header-actions .contact { padding: 8px; font-size: 12px; }
+  .topic-menu { display: grid; grid-template-columns: auto 1fr 1fr; gap: 6px 12px; }
+  .all-topics { grid-row: span 2; padding: 10px 8px; gap: 4px; }
+  .all-topics svg:first-child { display: none; }
+  .topic-menu a { font-size: 13px; white-space: normal; line-height: 1.3; }
+  .directory-group a, .directory-group button { font-size: 13px; padding: 9px 3px; overflow-wrap: anywhere; }
+  .fresh-grid, .topic-grid { gap: 10px; }
+  .topic-grid > .variant-row, .grid-ai > .slot-1, .grid-ai > .slot-4 { grid-column: 1 / -1; }
+  .grid-sites > .slot-4 { grid-column: 1 / -1; }
+  .reading-list ol { grid-template-columns: 1fr; }
+  .section-link { font-size: 12px; }
+  .subtopics button { font-size: 12px; padding: 6px 9px; }
+  .project-banner { grid-template-columns: minmax(0, 1fr) 28%; gap: 10px; padding-left: 14px; }
+  .project-banner a { grid-column: 1; grid-row: 2; justify-self: start; margin-bottom: 12px; }
+  .project-banner img { grid-column: 2; grid-row: 1 / 3; height: 100%; min-height: 100px; }
+  .footer { grid-template-columns: 1fr 1fr; }
+  .footer > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 390px) {
+  .brand { font-size: 13px; }
+  .top-line { column-gap: 4px; }
+  .topic-menu { gap: 6px 8px; }
+  .topic-menu a { font-size: 12px; }
+  .section-heading { align-items: center; }
+  .section-heading h2 { font-size: 20px; }
+  #topic-directory { grid-template-columns: 1fr; }
+  .directory-group button { padding: 8px; }
+}
+@media (max-width: 355px) {
+  .fresh-grid, .topic-grid { grid-template-columns: minmax(0, 1fr); }
+  .fresh-grid > * :deep(.story-link) { flex-direction: row; align-items: center; }
+  .fresh-grid > * :deep(.story-image) { height: auto; width: 31%; align-self: stretch; min-height: 84px; }
+}
+.headline { display:grid; grid-template-columns:1fr 1.08fr; gap:4%; align-items:center; padding:34px 0; border-bottom:1px solid #141412 }
+.headline img { width:100%; aspect-ratio:1.75; object-fit:cover; border-radius:15px }
+.headline h1 { font-size:clamp(36px,4.35vw,62px); font-weight:800; letter-spacing:-.06em; line-height:1.06 }
+.headline h1 span { display:inline-block; position:relative }
+.headline svg:not(.lucide) { position:absolute; left:0; bottom:-.22em; height:.27em; width:100%; fill:#d44100 }
+.headline p { font-size:clamp(15px,1.3vw,18px); max-width:48ch; color:#494944; line-height:1.5; margin:28px 0 18px }
+.headline strong { display:inline-flex; align-items:center; gap:10px; background:#141412; color:white; border-radius:32px; padding:12px 20px; font-size:15px }
+.headline:hover strong { background:#d44100 }
+.fresh { padding-top:28px }
+.fresh-grid :deep(.story-image) { height:clamp(128px,11vw,165px) }
+.fresh-grid :deep(h3) { font-weight:800; letter-spacing:-.04em }
+.topic-menu .all-topics,.project-banner a { border-radius:30px }
+@media(max-width:700px) {
+  .headline { grid-template-columns:1fr; gap:16px; padding:20px 0 }
+  .headline img { grid-row:1; aspect-ratio:2 }
+  .headline h1 { font-size:clamp(30px,8.9vw,44px); text-wrap:balance }
+  .headline p { margin:20px 0 12px }
+  .fresh-grid :deep(.story-image) { height:clamp(92px,27vw,140px) }
+  .fresh-grid :deep(.story-copy) { padding:12px 10px }
+  .fresh-grid :deep(h3) { font-size:15px }
+}
+@media(max-width:355px) {
+  .fresh-grid :deep(.story-image) { height:auto }
+}
+</style>

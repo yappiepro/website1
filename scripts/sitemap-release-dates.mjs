@@ -161,5 +161,10 @@ export const sitemapReleases = [
       "/blog/yandex-direct-dlya-biznesa",
       "/blog/yazyki-programmirovaniya-mobilnykh-prilozheniy",
     ]
-  }
+  },
 ]
+
+sitemapReleases.push({
+  date: '2026-12-29',
+  paths: ['/blog', ...sitemapReleases[0].paths.filter(path => path.startsWith('/blog/'))]
+})

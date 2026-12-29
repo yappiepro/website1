@@ -87,7 +87,7 @@
               <span>Создаём сайты для бизнеса</span>
             </div>
             <NuxtLink to="/services/sozdanie-sajtov/">Подробнее <ArrowUpRight :size="17" /></NuxtLink>
-            <img src="/images/blog/blog2-editorial/web-project.webp" alt="" loading="lazy" />
+            <img src="/images/blog/editorial-hq/web-project.webp" alt="" loading="lazy" />
           </aside>
           <aside v-if="index === 1" class="project-banner network-banner">
             <div>
@@ -96,7 +96,7 @@
               <span>Сообщество для предпринимателей</span>
             </div>
             <NuxtLink to="/networking/">Подробнее <ArrowUpRight :size="17" /></NuxtLink>
-            <img src="/images/blog/blog2-editorial/community.webp" alt="" loading="lazy" />
+            <img src="/images/blog/editorial-hq/community.webp" alt="" loading="lazy" />
           </aside>
         </template>
 
@@ -266,7 +266,7 @@ useSeoMeta({
   ogTitle: 'Блог Артёма Селифанова',
   ogDescription: 'Практика маркетинга, создания сайтов и развития бизнеса.',
   ogUrl: 'https://artemselifanov.ru/blog/',
-  ogImage: 'https://artemselifanov.ru/images/blog/blog2-editorial/web-project.webp',
+  ogImage: 'https://artemselifanov.ru/images/blog/editorial-hq/web-project.webp',
   twitterCard: 'summary_large_image'
 })
 </script>

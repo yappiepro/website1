@@ -250,7 +250,7 @@ useSeoMeta({
   ogType: 'article',
   ogUrl: `${siteUrl}/blog/${slug}/`,
   ogImage: heroImage ? `${siteUrl}${heroSources.src}` : undefined,
-  ogImageAlt: article.imageAlt || article.title,
+  ogImageAlt: heroSources.alt || article.title,
   twitterCard: 'summary_large_image',
   twitterTitle: article.title,
   twitterDescription: article.description,

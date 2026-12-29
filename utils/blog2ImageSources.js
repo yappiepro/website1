@@ -20,9 +20,13 @@ const articleTitles = new Map(articles.map(article => [article.slug, article.tit
 export function getBlog2ImageSources(slug, original) {
   const alt = editorialCovers.get(slug) || articleTitles.get(slug)
   return {
-    src: alt ? `/images/blog/blog2-editorial/${slug}.webp` : original,
+    src: alt ? `/images/blog/editorial-hq/${slug}.webp` : original,
     style: { objectFit: 'contain', background: editorialCovers.has(slug) ? '#f3e8d6' : '#f6eddb' },
     alt,
-    srcset: undefined
+    srcset: alt ? [
+      `/images/blog/editorial-hq/responsive/${slug}-480.webp 480w`,
+      `/images/blog/editorial-hq/responsive/${slug}-960.webp 960w`,
+      `/images/blog/editorial-hq/${slug}.webp 1536w`
+    ].join(', ') : undefined
   }
 }

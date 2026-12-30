@@ -8,7 +8,7 @@ export const calculatorConfig = {
   },
   bots: {
     types: [
-      { id: 'simple', name: 'Простой бот', desc: 'Меню, ответы, сбор контактов', price: 30000 },
+      { id: 'simple', name: 'Простой бот', desc: 'Меню, ответы, сбор контактов', price: 50000 },
       { id: 'funnel', name: 'Бот с воронкой', desc: 'Сценарии, анкетирование, квалификация заявок', price: 70000 },
       { id: 'complex', name: 'Сложный бот', desc: 'Ветвления, интеграции, уведомления, автоматизация', price: 150000 },
     ],
@@ -30,7 +30,7 @@ export const calculatorConfig = {
   },
   site: {
     landing: { base: 50000, baseScreens: 5, perScreen: 6000, range: { min: 1, max: 15, step: 1, default: 5 } },
-    multipage: { base: 50000, basePages: 5, perPage: 4000, range: { min: 1, max: 50, step: 1, default: 10 } },
+    multipage: { base: 80000, basePages: 5, perPage: 10000, range: { min: 1, max: 50, step: 1, default: 10 } },
     shop: { base: 150000, baseProducts: 200, perProduct: 35, range: { min: 10, max: 10000, step: 10, default: 100 } },
     shopExtras: [
       { id: 'pay', name: 'Онлайн-оплата', price: 20000 },

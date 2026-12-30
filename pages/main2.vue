@@ -115,12 +115,12 @@ import ContactForm from '~/components/ui/ContactForm.vue'
 import { jsonLd, siteUrl } from '~/utils/seo'
 
 // SEO для главной страницы
+useHead({ meta: [{ name: 'keywords', content: 'личный бренд, продвижение эксперта, контент-маркетинг, нетворкинг, позиционирование эксперта, Артём Селифанов, Telegram-канал, упаковка профиля, стратегия продвижения, личный бренд телеграм, продвижение в telegram, личный бренд для предпринимателя, упаковка эксперта, контент стратегия, личный маркетинг, продвижение услуг, эксперт телеграм, личный бренд с нуля, монетизация блога, личный бренд 2026, нетворкинг для бизнеса, личный бренд психолог, личный бренд юрист, личный бренд маркетолог, продвижение консультанта, личный бренд коуч, telegram продвижение, личный бренд цена, упаковка соцсетей, позиционирование бренда, личный бренд стратегия, контент план телеграм, личный бренд стоимость' }] })
+
 useSeoMeta({
   title: 'Продвижение через блог и личный бренд в Telegram | Артём Селифанов',
   description:
     'Создам систему привлечения клиентов через личный бренд. Позиционирование, упаковка экспертности и продвижение в Telegram для экспертов и предпринимателей.',
-  keywords:
-    'личный бренд, продвижение эксперта, контент-маркетинг, нетворкинг, позиционирование эксперта, Артём Селифанов, Telegram-канал, упаковка профиля, стратегия продвижения, личный бренд телеграм, продвижение в telegram, личный бренд для предпринимателя, упаковка эксперта, контент стратегия, личный маркетинг, продвижение услуг, эксперт телеграм, личный бренд с нуля, монетизация блога, личный бренд 2026, нетворкинг для бизнеса, личный бренд психолог, личный бренд юрист, личный бренд маркетолог, продвижение консультанта, личный бренд коуч, telegram продвижение, личный бренд цена, упаковка соцсетей, позиционирование бренда, личный бренд стратегия, контент план телеграм, личный бренд стоимость',
   author: 'Артём Селифанов',
   robots: 'noindex, nofollow',
   ogTitle: 'Продвижение через блог и личный бренд в Telegram | Артём Селифанов',
@@ -134,11 +134,11 @@ useSeoMeta({
   twitterTitle: 'Продвижение через блог и личный бренд в Telegram | Артём Селифанов',
   twitterDescription:
     'Создам систему привлечения клиентов через личный бренд. Позиционирование, упаковка экспертности и продвижение в Telegram для экспертов и предпринимателей.',
-  twitterUrl: 'https://artemselifanov.ru/main2/',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/opengraph_index.webp',
 })
 
 useHead({
+  meta: [{ name: 'twitter:url', content: 'https://artemselifanov.ru/main2/' }],
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/main2/' }],
   script: [
     {
@@ -161,7 +161,7 @@ useHead({
   // Критический CSS для hero-секции - ускоряет FCP и LCP
   style: [
     {
-      children: `
+      innerHTML: `
         .hero-critical{min-height:100vh;display:flex;align-items:center}
         @media(max-width:1024px){.lg\\:grid-cols-12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem}}
         @media(min-width:1024px){.lg\\:col-span-8{grid-column:span 8/span 8}}
@@ -173,10 +173,10 @@ useHead({
 })
 
 const scrolled = ref(false)
-const openFaqIndex = ref(null)
+const openFaqIndex = ref<number | null>(null)
 
 // Функция для переключения FAQ
-function toggleFaq(index) {
+function toggleFaq(index: number) {
   openFaqIndex.value = openFaqIndex.value === index ? null : index
 }
 
@@ -267,17 +267,17 @@ const socialNetworks = [
 
 // Main2 page variables
 const tg = 'https://t.me/artemselifanov'
-const tgSection = (section) => `${tg}?text=${encodeURIComponent(`Привет Артем, я с сайта (${section}), хочу обсудить свой проект.`)}`
+const tgSection = (section: string) => `${tg}?text=${encodeURIComponent(`Привет Артем, я с сайта (${section}), хочу обсудить свой проект.`)}`
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
 
 const nav = [['01','Главная','#top'],['02','Система маркетинга','#system'],['03','Кейсы и результаты','#case-detail'],['04','Обо мне','#about'],['05','Комплексный маркетинг','#services'],['06','Процесс','#process'],['07','Контакты','#contacts']]
 
 const problems = ['Сайт не приводит заявки','Соцсети не продают','Реклама расходует бюджет','Инструменты работают разрозненно']
 
-const services = [['01','Контент-маркетинг и соцсети','от 60 000 ₽ за одну соцсеть, кроме YouTube и Instagram','/services/kontent-marketing-i-socseti'],['02','Разработка сайтов','от 50 000 ₽','/services/sozdanie-sajtov'],['03','SEO-продвижение','от 50 000 ₽','/services/seo-prodvizhenie'],['04','Интернет-реклама','от 40 000 ₽ в месяц','/services/internet-reklama'],['05','Автоматизация и чат-боты','Стоимость по запросу','/services/avtomatizaciya-i-chat-boty'],['06','Комплексный маркетинг','125 000 ₽ в месяц','/services/kompleksnyj-marketing']]
+const services: Array<[keyof typeof serviceIcons, string, string, string]> = [['01','Контент-маркетинг и соцсети','от 60 000 ₽ за одну соцсеть, кроме YouTube и Instagram','/services/kontent-marketing-i-socseti'],['02','Разработка сайтов','от 50 000 ₽','/services/sozdanie-sajtov'],['03','SEO-продвижение','от 50 000 ₽','/services/seo-prodvizhenie'],['04','Интернет-реклама','от 40 000 ₽ в месяц','/services/internet-reklama'],['05','Автоматизация и чат-боты','от 50 000 ₽','/services/avtomatizaciya-i-chat-boty'],['06','Комплексный маркетинг','125 000 ₽ в месяц','/services/kompleksnyj-marketing']]
 
 // Intersection Observer для анимаций
-const animatedElements = ref([])
+const animatedElements = ref<Element[]>([])
 
 function initScrollAnimations() {
   const observer = new IntersectionObserver(
@@ -517,9 +517,10 @@ onMounted(() => {
 
   // Добавляем обработчик клика на все ссылки с #contact
   document.querySelectorAll('a[href^="#contact"]').forEach((anchor) => {
-    anchor.addEventListener('click', function (e) {
+    anchor.addEventListener('click', (e) => {
       e.preventDefault()
-      const href = this.getAttribute('href')
+      const href = anchor.getAttribute('href')
+      if (!href) return
 
       // Извлекаем услугу из query параметра
       const urlParams = new URLSearchParams(href.split('?')[1] || '')
@@ -531,7 +532,7 @@ onMounted(() => {
 
       // Прокрутка к секции
       const hashPath = href.split('?')[0]
-      const element = document.querySelector(hashPath)
+      const element = hashPath ? document.querySelector(hashPath) : null
       if (element) {
         element.scrollIntoView({ behavior: 'smooth', block: 'start' })
       }
@@ -552,7 +553,7 @@ const serviceIcons = {
 '05': `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><rect x="4" y="9" width="16" height="11" rx="3"/><path d="M12 9V5M12 5h4"/><circle cx="12" cy="4" r="1.4"/><circle cx="9" cy="14" r="1" fill="currentColor" stroke="none"/><circle cx="15" cy="14" r="1" fill="currentColor" stroke="none"/><path d="M9.5 17.5h5"/></svg><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="3"/><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M18.4 5.6l-2.1 2.1M7.7 16.3l-2.1 2.1"/></svg><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><path d="M4 5h13v9H9l-4 3v-3H4z"/><path d="M8 9h5M8 12h3"/></svg>`,
 '06': `<svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="3.2"/><path d="M12 5V3M12 21v-2M5 12H3M21 12h-2M7 7 5.6 5.6M18.4 18.4 17 17M17 7l1.4-1.4M5.6 18.4 7 17"/><path d="M5.5 12a6.5 6.5 0 0 1 11-4.6M18.5 12a6.5 6.5 0 0 1-11 4.6"/><path d="M16.8 4.6v3h-3M7.2 19.4v-3h3"/></svg><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="5" r="2"/><circle cx="5" cy="19" r="2"/><circle cx="19" cy="19" r="2"/><circle cx="12" cy="13" r="2"/><path d="M12 7v4M10.5 14.5 6.5 17.5M13.5 14.5l4 3"/></svg><svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="12" cy="12" r="1.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(60 12 12)"/><ellipse cx="12" cy="12" rx="9" ry="3.6" transform="rotate(120 12 12)"/></svg>`}
 
-const steps = [['01','ЗНАКОМСТВО','Обсуждаем бизнес, задачи и цели.',['Первая встреча на созвоне','Разбор текущего состояния и амбиций','Фиксация ожиданий и KPI']],['02','АНАЛИЗ','Изучаем текущий маркетинг и точки роста.',['Аудит существующих каналов','Исследование конкурентной среды','Поиск скрытого потенциала продаж']],['03','СТРАТЕГИЯ','Определяем приоритеты и инструменты.',['Выбор оптимальной связки','План работ, этапы и ресурсы','Прогноз стоимости привлечения']],['04','РЕАЛИЗАЦИЯ','Запускаем работу и оцениваем результаты.',['Запуск, оптимизация, масштабирование','Еженедельная аналитика лидов','Прозрачные регулярные отчёты']]]
+const steps: Array<[string, string, string, string[]]> = [['01','ЗНАКОМСТВО','Обсуждаем бизнес, задачи и цели.',['Первая встреча на созвоне','Разбор текущего состояния и амбиций','Фиксация ожиданий и KPI']],['02','АНАЛИЗ','Изучаем текущий маркетинг и точки роста.',['Аудит существующих каналов','Исследование конкурентной среды','Поиск скрытого потенциала продаж']],['03','СТРАТЕГИЯ','Определяем приоритеты и инструменты.',['Выбор оптимальной связки','План работ, этапы и ресурсы','Прогноз стоимости привлечения']],['04','РЕАЛИЗАЦИЯ','Запускаем работу и оцениваем результаты.',['Запуск, оптимизация, масштабирование','Еженедельная аналитика лидов','Прозрачные регулярные отчёты']]]
 </script>
 
 <style scoped>

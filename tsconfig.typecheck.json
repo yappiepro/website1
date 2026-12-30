@@ -1,0 +1,13 @@
+{
+  "extends": "./tsconfig.json",
+  "include": [
+    "utils/analytics.ts",
+    "utils/format.ts",
+    "utils/seo.ts",
+    "utils/validate.ts",
+    "lib/utils.ts",
+    ".nuxt/nuxt.d.ts",
+    "components/Breadcrumbs.vue",
+    "components/ui/button/Button.vue"
+  ]
+}

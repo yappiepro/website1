@@ -1,6 +1,7 @@
 <script setup>
 import { computed, reactive, ref } from 'vue'
 import { calculatorConfig as cfg } from '~/data/calculator'
+import { calculateSiteEstimate } from '~/utils/siteCostEstimate'
 
 const tgUrl = 'https://t.me/artemselifanov'
 const maxUrl = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
@@ -31,13 +32,15 @@ const lines = computed(() => {
   if (channels.createTg) out.push({ name: 'Канал Telegram', detail: 'Создание и оформление', once: cfg.channels.createPrice, monthly: 0 })
   if (channels.createMax) out.push({ name: 'Канал MAX', detail: 'Создание и оформление', once: cfg.channels.createPrice, monthly: 0 })
   if (channels.packVk) out.push({ name: 'Сообщество ВКонтакте', detail: 'Оформление и упаковка', once: cfg.channels.createPrice, monthly: 0 })
-  if (site.type === 'landing') {
-    out.push({ name: 'Лендинг', detail: `${site.screens} экранов`, once: cfg.site.landing.base + Math.max(0, site.screens - cfg.site.landing.baseScreens) * cfg.site.landing.perScreen, monthly: 0 })
-  } else if (site.type === 'multipage') {
-    out.push({ name: 'Многостраничный сайт', detail: `${site.pages} страниц`, once: cfg.site.multipage.base + Math.max(0, site.pages - cfg.site.multipage.basePages) * cfg.site.multipage.perPage, monthly: 0 })
-  } else if (site.type === 'shop') {
-    const extras = cfg.site.shopExtras.filter(e => site.extras[e.id])
-    out.push({ name: 'Интернет-магазин', detail: `${site.products} товаров${extras.length ? `, ${extras.map(e => e.name).join(', ')}` : ''}`, once: cfg.site.shop.base + Math.max(0, site.products - cfg.site.shop.baseProducts) * cfg.site.shop.perProduct + extras.reduce((sum, e) => sum + e.price, 0), monthly: 0 })
+  const siteEstimate = calculateSiteEstimate(site)
+  if (siteEstimate) {
+    const shopExtras = cfg.site.shopExtras.filter(item => site.extras[item.id]).map(item => item.name)
+    out.push({
+      name: siteEstimate.rows[0].name,
+      detail: site.type === 'landing' ? `${site.screens} экранов` : site.type === 'multipage' ? `${site.pages} страниц` : [`${site.products} товаров`, ...shopExtras].join(', '),
+      once: siteEstimate.total,
+      monthly: 0
+    })
   }
   if (seo.type === 'base') {
     out.push({ name: 'SEO: базовая оптимизация', detail: 'Первоначальная оптимизация', once: cfg.seo.baseOneTime, monthly: 0 })

@@ -17,7 +17,16 @@ export default defineNuxtPlugin(() => {
     window.location.reload()
   })
 
+  const minimumCheckInterval = 60_000
+  const periodicCheckInterval = 15 * 60_000
+  let lastCheckAt = 0
+
   const checkUpdate = () => {
+    const now = Date.now()
+    if (document.visibilityState !== 'visible' || now - lastCheckAt < minimumCheckInterval) {
+      return
+    }
+    lastCheckAt = now
     navigator.serviceWorker
       .getRegistration()
       .then(registration => registration?.update())
@@ -25,7 +34,7 @@ export default defineNuxtPlugin(() => {
   }
 
   checkUpdate()
-  setInterval(checkUpdate, 60000)
+  setInterval(checkUpdate, periodicCheckInterval)
   document.addEventListener('visibilitychange', () => {
     if (document.visibilityState === 'visible') {
       checkUpdate()

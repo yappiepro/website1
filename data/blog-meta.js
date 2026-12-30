@@ -11,7 +11,7 @@ export const articles = [
     "date": "2026-02-20",
     "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-pod-klyuch.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-sayta-pod-klyuch.webp",
-    "imageAlt": null
+    "imageAlt": "Готовый сайт в оранжевой подарочной ленте"
   },
   {
     "slug": "skolko-stoit-razrabotka-sayta",
@@ -22,7 +22,7 @@ export const articles = [
     "date": "2025-02-20",
     "image": "/images/blog/razrabotka-saytov/skolko-stoit-razrabotka-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/skolko-stoit-razrabotka-sayta.webp",
-    "imageAlt": null
+    "imageAlt": "Бумажный коллаж сайта, монет и линейки на оранжевом фоне"
   },
   {
     "slug": "kak-zakazat-razrabotku-sayta",
@@ -33,7 +33,7 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/kak-zakazat-razrabotku-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/kak-zakazat-razrabotku-sayta.webp",
-    "imageAlt": null
+    "imageAlt": "Заказчик и разработчик обсуждают макет сайта"
   },
   {
     "slug": "razrabotka-sayta-dlya-biznesa",
@@ -44,7 +44,7 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-dlya-biznesa.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-sayta-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": "Офисное здание поднимается из макета сайта"
   },
   {
     "slug": "tehnicheskoe-zadanie-na-razrabotku-sayta",
@@ -55,7 +55,7 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/tehnicheskoe-zadanie-na-razrabotku-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/tehnicheskoe-zadanie-na-razrabotku-sayta.webp",
-    "imageAlt": null
+    "imageAlt": "Рука отмечает оранжевым карандашом техническое задание и схему сайта"
   },
   {
     "slug": "razrabotka-internet-magazina",
@@ -66,7 +66,7 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/razrabotka-internet-magazina.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-internet-magazina.webp",
-    "imageAlt": null
+    "imageAlt": "Корзина с посылками на фоне окна интернет-магазина"
   },
   {
     "slug": "kak-vybrat-domen-i-hosting",
@@ -77,7 +77,7 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp",
     "coverImage": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp",
-    "imageAlt": null
+    "imageAlt": "Ключ открывает серверную стойку, рядом ярлык домена"
   },
   {
     "slug": "sait-vizitka",
@@ -88,7 +88,7 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sait-vizitka.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sait-vizitka.webp",
-    "imageAlt": null
+    "imageAlt": "Рука держит визитку с макетом сайта"
   },
   {
     "slug": "odnostranichnyy-sayt",
@@ -99,7 +99,7 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/odnostranichnyy-sayt.webp",
     "coverImage": "/images/blog/razrabotka-saytov/odnostranichnyy-sayt.webp",
-    "imageAlt": null
+    "imageAlt": "Одна страница сайта рядом с набором многостраничных макетов"
   },
   {
     "slug": "razrabotka-sayta-na-bitrikse",
@@ -110,7 +110,7 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse.webp",
-    "imageAlt": null
+    "imageAlt": "Шестерни за окном корпоративного сайта"
   },
   {
     "slug": "sayt-dlya-usluug",
@@ -121,7 +121,7 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/sayt-dlya-usluug.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sayt-dlya-usluug.webp",
-    "imageAlt": null
+    "imageAlt": "Мастер устанавливает модуль сайта для услуг"
   },
   {
     "slug": "sayt-katalog",
@@ -132,7 +132,7 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/sayt-katalog.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sayt-katalog.webp",
-    "imageAlt": null
+    "imageAlt": "Лупа над каталогом товаров"
   },
   {
     "slug": "etapy-razrabotki-sayta",
@@ -143,7 +143,7 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp",
-    "imageAlt": null
+    "imageAlt": "Бумажные макеты сайта на последовательных этапах разработки"
   },
   {
     "slug": "sayt-na-zakaz-ili-shablone",
@@ -154,7 +154,7 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sayt-na-zakaz-ili-shablone.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sayt-na-zakaz-ili-shablone.webp",
-    "imageAlt": null
+    "imageAlt": "Выбор между индивидуальным макетом и готовыми шаблонами"
   },
   {
     "slug": "sozdanie-lendinga",
@@ -165,7 +165,7 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sozdanie-lendinga.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sozdanie-lendinga.webp",
-    "imageAlt": null
+    "imageAlt": "Развёрнутый макет посадочной страницы"
   },
   {
     "slug": "sozdanie-sayta-na-tilde",
@@ -176,7 +176,7 @@ export const articles = [
     "date": "2026-12-11",
     "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp",
-    "imageAlt": "Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки"
+    "imageAlt": "Рука размещает модули сайта на сетке конструктора"
   },
   {
     "slug": "sozdanie-sayta-wordpress",
@@ -187,7 +187,7 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-wordpress.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sozdanie-sayta-wordpress.webp",
-    "imageAlt": null
+    "imageAlt": "Редакторское перо и стопка страниц в окне системы управления сайтом"
   },
   {
     "slug": "kak-nazvat-sayt",
@@ -242,7 +242,7 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp",
     "coverImage": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp",
-    "imageAlt": "Перенос сайта на новый хостинг: два ноутбука с одинаковым сайтом, серверы и файлы сайта между ними, чек-лист миграции"
+    "imageAlt": "Два сервера соединены оранжевым мостом для переноса файлов"
   },
   {
     "slug": "flutter-razrabotka",
@@ -1588,7 +1588,7 @@ export const clusterColors = {
   "kontekstnaya-reklama": "red"
 }
 
-export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":4,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":2,"razrabotka-sayta-dlya-biznesa":3,"tehnicheskoe-zadanie-na-razrabotku-sayta":4,"razrabotka-internet-magazina":3,"sozdanie-sayta-s-nulya":2,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-usluug":2,"odnostranichnyy-sayt":1,"kak-vybrat-domen-i-hosting":4,"razrabotka-sayta-na-bitrikse":1,"sayt-katalog":1,"sozdanie-sayta-na-tilde":2,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":2,"sozdanie-sayta-wordpress":1,"sayt-dlya-ip":2,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"platformy-dlya-sozdaniya-saytov":2,"skolko-stoit-sozdat-sayt":1,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":3,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":1,"api-razrabotka":2,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"ii-i-avtorskoe-pravo":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":8,"chto-takoe-nocode":5,"chto-takoe-agile-i-scrum":5,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"avtomatizatsiya-biznesa-ii":1,"upakovka-lichnogo-brenda":2,"chto-takoe-lichnyy-brend":1,"kak-sozdat-lichnyy-brend":1,"lichnyy-brend-v-b2b":1,"kak-prodat-svoi-uslugi":8,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":1,"chto-takoe-kontent-marketing":1,"strategiya-kontent-marketinga":1,"kontent-dlya-ekspertov":1,"kak-razvit-set-kontaktov":3,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":2,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-vkontakte":2,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"chat-bot-v-telegram":1,"skolko-stoit-sozdat-sajt":2,"chto-takoe-cms":1,"kak-sozdat-sajt-samostoyatelno":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":3,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"obnovlenie-staryh-statey":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"smm-dlya-biznesa":2,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1}
+export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":4,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":2,"razrabotka-sayta-dlya-biznesa":3,"tehnicheskoe-zadanie-na-razrabotku-sayta":4,"razrabotka-internet-magazina":3,"sozdanie-sayta-s-nulya":2,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-usluug":2,"odnostranichnyy-sayt":1,"kak-vybrat-domen-i-hosting":4,"razrabotka-sayta-na-bitrikse":1,"sayt-katalog":1,"sozdanie-sayta-na-tilde":2,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":2,"sozdanie-sayta-wordpress":1,"sayt-dlya-ip":2,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"platformy-dlya-sozdaniya-saytov":2,"skolko-stoit-sozdat-sayt":1,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":3,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":1,"api-razrabotka":2,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":8,"chto-takoe-nocode":5,"chto-takoe-agile-i-scrum":5,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"avtomatizatsiya-biznesa-ii":1,"upakovka-lichnogo-brenda":2,"chto-takoe-lichnyy-brend":1,"kak-sozdat-lichnyy-brend":1,"lichnyy-brend-v-b2b":1,"kak-prodat-svoi-uslugi":8,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":1,"chto-takoe-kontent-marketing":1,"strategiya-kontent-marketinga":1,"kontent-dlya-ekspertov":1,"kak-razvit-set-kontaktov":3,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":2,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-vkontakte":2,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"chat-bot-v-telegram":1,"skolko-stoit-sozdat-sajt":2,"chto-takoe-cms":1,"kak-sozdat-sajt-samostoyatelno":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":3,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"obnovlenie-staryh-statey":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"smm-dlya-biznesa":2,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1}
 
 export function getArticleBySlug(slug) {
   return articles.find(a => a.slug === slug)

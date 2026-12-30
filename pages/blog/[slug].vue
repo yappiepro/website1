@@ -268,7 +268,7 @@
                 · Обновлено: {{ formatDate(article.updated) }}
               </span>
               <a href="/" class="flex items-center gap-2 group">
-                <img src="/main2/portrait-desk.webp" alt="Артём Селифанов" class="w-7 h-7 rounded-full object-cover" loading="lazy">
+                <img src="/main2/portrait-desk-224.webp" width="224" height="224" alt="Артём Селифанов" class="w-7 h-7 rounded-full object-cover" loading="lazy">
                 <span class="text-sm font-semibold text-gray-800 group-hover:text-violet-700 transition-colors">Артём Селифанов</span>
               </a>
             </div>
@@ -282,12 +282,22 @@
             </p>
           </header>
 
-          <img
-            v-if="coverImage"
-            :src="coverImage"
-            :alt="article.imageAlt || article.title"
-            class="w-full rounded-2xl mb-8 sm:mb-12"
-          />
+          <picture v-if="coverImage">
+            <source v-if="mobileCoverImage" :srcset="mobileCoverImage" media="(max-width: 700px)" type="image/webp" />
+            <img
+              :src="coverImage"
+              :alt="article.imageAlt || article.title"
+              :width="coverMetadata?.coverWidth || undefined"
+              :height="coverMetadata?.coverHeight || undefined"
+              class="w-full rounded-2xl mb-8 sm:mb-12"
+              fetchpriority="high"
+            />
+          </picture>
+
+          <details v-if="quickContent.quickAnswer" class="article-summary">
+            <summary>Основные тезисы</summary>
+            <div class="article-summary-text" v-html="quickContent.quickAnswer"></div>
+          </details>
 
           <div
             class="prose prose-lg prose-violet max-w-none article-content-body"
@@ -329,7 +339,7 @@
           <div class="mt-12 pt-8 border-t border-gray-200">
             <h2 class="text-2xl font-bold text-gray-900 mb-6">Об авторе</h2>
             <div class="flex flex-col sm:flex-row gap-5 p-6 bg-gray-50 rounded-2xl border border-gray-200">
-              <img src="/main2/portrait-desk.webp" alt="Артём Селифанов — маркетинговый консультант" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0" loading="lazy">
+              <img src="/main2/portrait-desk-224.webp" width="224" height="224" alt="Артём Селифанов — маркетинговый консультант" class="w-24 h-24 sm:w-28 sm:h-28 rounded-2xl object-cover shrink-0" loading="lazy">
               <div>
                 <NuxtLink to="/" class="text-xl font-bold text-gray-900 hover:text-violet-700 transition-colors">Артём Селифанов</NuxtLink>
                 <p class="text-sm text-gray-600 leading-relaxed mt-2">
@@ -496,18 +506,22 @@
 import { ref, computed } from 'vue'
 import { articles as articleMetadata, formatDate, getClusterName, getRelatedArticles } from '~/data/blog-meta.js'
 import { loadArticleBySlug } from '~/data/blog-loaders.js'
-import { articles } from '~/data/blog.js'
+import { mobileBlogCover } from '~/utils/blogCoverImage.js'
 import ArticleTableOfContents from '~/components/blog/ArticleTableOfContents.vue'
 import Footer from '~/components/layout/Footer.vue'
 import { breadcrumbSchema, jsonLd, personSchema, siteUrl } from '~/utils/seo'
 import { trackClick } from '~/utils/analytics'
+import { extractQuickAnswer } from '~/utils/blogPreviewArticle.js'
 
 const route = useRoute()
 
 const slug = route.params.slug
 const resolvedSlug = Array.isArray(slug) ? slug[0] : slug
 const article = await loadArticleBySlug(resolvedSlug)
-const coverImage = articleMetadata.find(item => item.slug === resolvedSlug)?.coverImage || article?.coverImage || null
+const quickContent = computed(() => extractQuickAnswer(article?.content || ''))
+const coverMetadata = articleMetadata.find(item => item.slug === resolvedSlug)
+const coverImage = coverMetadata?.coverImage || article?.coverImage || null
+const mobileCoverImage = mobileBlogCover(resolvedSlug, coverImage)
 
 // Мобильное меню
 const isMenuOpen = ref(false)
@@ -578,7 +592,7 @@ const processedContent = computed(() => {
     return ''
   }
 
-  let content = article.content
+  let content = quickContent.value.html
 
   // Оборачиваем таблицы в div для горизонтального скролла на мобильных
   content = content.replace(
@@ -700,7 +714,7 @@ const relatedArticles = computed(() => {
 
 // Популярные статьи (3 статьи, исключая текущую)
 const popularArticles = computed(() => {
-  const filtered = articles.filter((a) => a.slug !== article?.slug)
+  const filtered = articleMetadata.filter((a) => a.slug !== article?.slug)
   const sorted = [...filtered].sort((a, b) => {
     const dateCompare = new Date(b.date || 0).getTime() - new Date(a.date || 0).getTime()
     if (dateCompare !== 0) {
@@ -712,9 +726,9 @@ const popularArticles = computed(() => {
 })
 
 // Предыдущая и следующая статьи по порядку блога (data/blog.js)
-const articleIndex = computed(() => articles.findIndex(a => a.slug === article?.slug))
-const prevArticle = computed(() => (articleIndex.value > 0 ? articles[articleIndex.value - 1] : null))
-const nextArticle = computed(() => (articleIndex.value >= 0 && articleIndex.value < articles.length - 1 ? articles[articleIndex.value + 1] : null))
+const articleIndex = computed(() => articleMetadata.findIndex(a => a.slug === article?.slug))
+const prevArticle = computed(() => (articleIndex.value > 0 ? articleMetadata[articleIndex.value - 1] : null))
+const nextArticle = computed(() => (articleIndex.value >= 0 && articleIndex.value < articleMetadata.length - 1 ? articleMetadata[articleIndex.value + 1] : null))
 
 if (!article) {
   throw createError({
@@ -753,7 +767,12 @@ useSeoMeta({
 const canonicalUrl = `${siteUrl}/blog/${article.slug}/`
 
 useHead(() => ({
-  link: [{ rel: 'canonical', href: canonicalUrl }],
+  link: [
+    { rel: 'canonical', href: canonicalUrl },
+    ...(mobileCoverImage
+      ? [{ rel: 'preload', as: 'image', href: mobileCoverImage, media: '(max-width: 700px)', fetchpriority: 'high' }, { rel: 'preload', as: 'image', href: coverImage, media: '(min-width: 701px)', fetchpriority: 'high' }]
+      : coverImage ? [{ rel: 'preload', as: 'image', href: coverImage, fetchpriority: 'high' }] : []),
+  ],
   script: [
     {
       key: 'article-schema',
@@ -860,6 +879,25 @@ div.prose div.table-wrapper,
 }
 
 /* Article content body styles */
+.article-summary {
+  margin-bottom: 1.5rem;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.75rem;
+  color: #374151;
+}
+.article-summary summary {
+  cursor: pointer;
+  font-weight: 600;
+}
+.article-summary summary:focus-visible {
+  outline: 2px solid #7c3aed;
+  outline-offset: 3px;
+}
+.article-summary-text {
+  margin-top: 0.75rem;
+  line-height: 1.65;
+}
 .article-content-body h2 {
   font-size: 1.5rem;
   font-weight: 700;

@@ -140,7 +140,7 @@
             ]"
           >
             <span class="flex items-center gap-2">
-              <Icon name="fa-solid:table-cells" class="w-4 h-4" />
+              <Icon name="fa-solid:th" class="w-4 h-4" />
               Все статьи
             </span>
             <span :class="selectedCluster === null ? 'text-white/70' : 'text-gray-400'">
@@ -276,13 +276,17 @@
             >
               <NuxtLink :to="`/blog/${article.slug}/`" class="block">
                 <div class="border border-gray-200 rounded-2xl p-4 sm:p-5 hover:border-violet-300 hover:shadow-lg transition-all duration-300">
-                  <img
-                    v-if="article.coverImage"
-                    :src="article.coverImage"
-                    :alt="article.imageAlt || article.title"
-                    loading="lazy"
-                    class="w-full rounded-xl mb-4 aspect-[16/9] object-cover"
-                  />
+                  <picture v-if="article.coverImage">
+                    <source v-if="mobileBlogCover(article.slug, article.coverImage)" :srcset="mobileBlogCover(article.slug, article.coverImage)" media="(max-width: 700px)" type="image/webp" />
+                    <img
+                      :src="article.coverImage"
+                      :alt="article.imageAlt || article.title"
+                      :width="article.coverWidth || undefined"
+                      :height="article.coverHeight || undefined"
+                      loading="lazy"
+                      class="w-full rounded-xl mb-4 aspect-[16/9] object-cover"
+                    />
+                  </picture>
                   <div class="flex items-center gap-3 mb-4">
                     <span
                       v-if="article.category"
@@ -439,6 +443,7 @@
 </template>
 
 <script setup>
+import { mobileBlogCover } from '~/utils/blogCoverImage.js'
 import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
 import { ArrowRight, X } from 'lucide-vue-next'
 import { articles, formatDate, getClusters, getClusterName, getClusterColor, getArticlesByCluster } from '~/data/blog-meta.js'

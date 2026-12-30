@@ -9,9 +9,11 @@ export default {
   category: 'Разработка сайтов',
   cluster: 'razrabotka-saytov',
   date: '2026-12-11',
+  updated: '2026-12-25',
   author: 'Артём Селифанов',
   image: '/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp',
-  imageAlt: 'Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки',
+  coverImage: '/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp',
+  imageAlt: "Рука размещает модули сайта на сетке конструктора",
   faq: [
     {
       question: 'Можно ли сделать сайт на Tilda бесплатно',
@@ -30,6 +32,8 @@ export default {
     },
   ],
   content: `
+<blockquote><p><strong>Короткий ответ:</strong> В Tilda соберите страницу из блоков, настройте мобильную версию и опубликуйте её на выбранном адресе. После публикации проверьте формы и подключение аналитики.</p></blockquote>
+
 <p>Создание сайта на Tilda в 2027 году: пошаговая инструкция</p>
 
 <h2>Коротко: что такое Tilda и почему её выбирают</h2>

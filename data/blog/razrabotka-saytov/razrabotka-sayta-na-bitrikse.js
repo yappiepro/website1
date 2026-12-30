@@ -8,7 +8,9 @@ export default {
   cluster: 'razrabotka-saytov',
   date: '2026-04-06',
   updated: '2026-12-14',
-  image: '/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse-og.svg',
+  image: '/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse.webp',
+  coverImage: '/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse.webp',
+  imageAlt: "Шестерни за окном корпоративного сайта",
   content: `
 <p>1С-Битрикс — самая обсуждаемая CMS на российском рынке. Её хвалят за мощность и ругают за сложность. Её выбирают крупные банки и маркетплейсы, но от неё же отворачиваются малые бизнесы, увидев счёт за лицензию и разработку.</p>
     <blockquote><p><strong>Короткий ответ:</strong> 1С-Битрикс оправдан для крупных проектов: интернет-магазинов с интеграцией 1С, порталов и сайтов с высокими нагрузками. Для малого бизнеса его мощность избыточна: лицензия и разработка дороже, специалистов дороже найти. Выбор делают по объёму задач, а не по привычке подрядчика.</p></blockquote>

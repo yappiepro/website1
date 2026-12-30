@@ -1,6 +1,15 @@
-@import "tailwindcss";
+@import "tailwindcss" source(none);
+@source "../../app.vue";
+@source "../../components";
+@source "../../pages";
+@source "../../layouts";
+@source "../../composables";
+@source "../../plugins";
+@source "../../utils";
+@source "../../data";
 @import "./typography.css";
-/* Шрифты подключаются автоматически через @nuxt/fonts */
+@import "./manrope.css";
+/* Manrope is served locally from public/fonts. */
 
 /* Screen reader only class for SEO */
 .sr-only {
@@ -123,6 +132,18 @@ body {
 }
 
 /* Плавная прокрутка */
-html {
-  scroll-behavior: smooth;
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+
+  html:has(.page-enter-active, .page-leave-active) {
+    scroll-behavior: auto;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .page-enter-active, .page-leave-active {
+    transition: none;
+  }
 }

@@ -9,6 +9,7 @@ export default {
   category: 'Создание сайтов',
   cluster: 'sozdanie-saytov',
   date: '2026-12-11',
+  updated: '2026-12-25',
   author: 'Артём Селифанов',
   image: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-og.svg',
   coverImage: '/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-2026.webp',
@@ -30,6 +31,8 @@ export default {
     },
   ],
   content: `
+<blockquote><p><strong>Короткий ответ:</strong> Для сметы сайта определите формат, страницы, функции и интеграции. Сравнивайте предложения с одинаковым объёмом работ и учитывайте дальнейшую поддержку.</p></blockquote>
+
 <p>Сколько стоит создать сайт в 2027 году</p>
 
 <h2>Коротко: от чего зависит цена</h2>

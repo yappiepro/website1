@@ -1,11 +1,12 @@
 import tailwindcss from '@tailwindcss/vite'
 import { articles } from './data/blog.js'
 import { topics } from './data/knowledge/topics.js'
-import { readFileSync } from 'fs'
+import { existsSync, readFileSync } from 'fs'
 
 const blogSlugs = articles.map((article) => article.slug).filter((slug) => Boolean(slug))
 
 const blogRoutes = blogSlugs.map((slug) => `/blog/${slug}`)
+const blogPreviewRoutes = blogSlugs.map((slug) => `/blog2/${slug}`)
 
 const blogClusters = Array.from(
   new Set(articles.map((article) => article.cluster).filter((cluster) => Boolean(cluster)))
@@ -16,7 +17,7 @@ const knowledgeRoutes = topics.map((topic) => `/knowledge/${topic.slug}`)
 
 // Маршруты для постов базы знаний — читаем JSON динамически
 const postsDataPath = new URL('./data/knowledge/posts-data.json', import.meta.url)
-const postsData = JSON.parse(readFileSync(postsDataPath, 'utf-8'))
+const postsData: Array<{ id: string | number }> = JSON.parse(readFileSync(postsDataPath, 'utf-8'))
 const knowledgePostRoutes = postsData.map((post) => `/knowledge/post/${post.id}`)
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
@@ -28,21 +29,28 @@ export default defineNuxtConfig({
   // Игнорировать папку scripts при сборке
   ignore: ['scripts/**', 'website1/**'],
 
-  // Отключаем Nuxt Link Checker для production сборки
-  // Ошибки 500 при пререндеринге — ложные (проблема проверки ссылок во время генерации)
-  linkChecker: {
-    enabled: false,
-  },
-
   modules: [
     '@nuxt/icon',
-    '@nuxtjs/fontaine',
-    '@nuxt/fonts',
     '@vueuse/nuxt',
     '@vite-pwa/nuxt',
   ],
+  hooks: {
+    ready(nuxt) {
+      // Run after modules register their components. Nuxt can then import Icon
+      // only on pages that use it, instead of prefetching it on every page.
+      nuxt.hook('components:extend', (components) => {
+        const icon = components.find(component =>
+          component.pascalName === 'Icon' && component.filePath.replace(/\\/g, '/').includes('/@nuxt/icon/')
+        )
+        if (icon) icon.global = false
+      })
+    },
+  },
   icon: {
     provider: 'iconify',
+    clientBundle: {
+      scan: { globInclude: ['pages/**/*.vue', 'components/**/*.vue', 'app.vue'] },
+    },
     mode: 'svg',
     class: '',
     fetchTimeout: 5000,
@@ -59,11 +67,10 @@ export default defineNuxtConfig({
     build: {
       sourcemap: false,
       cssCodeSplit: true,
-      treeshake: true,
       rollupOptions: {
         output: {
-          manualChunks: {
-            vendor: ['vue', 'vue-router'],
+          manualChunks(id) {
+            if (/[\\/]node_modules[\\/](vue|vue-router)[\\/]/.test(id)) return 'vendor'
           },
         },
       },
@@ -73,74 +80,22 @@ export default defineNuxtConfig({
     },
   },
 
+  // Inline styles needed for the initial render to avoid a blocking CSS request.
+  features: {
+    inlineStyles: true,
+  },
+
   // Оптимизация CSS
   experimental: {
-    inlineSSRStyles: true,
     appManifest: false,
     renderJsonPayloads: true,
-    islands: true,
     viewTransition: false,
     // Отключаем payload pre-fetching для SSG
     payloadExtraction: false,
   },
 
-  // Fontaine - оптимизация шрифтов без CLS
-  fontaine: {
-    fonts: ['Manrope'],
-    fallbacks: {
-      Manrope: ['Arial', 'sans-serif'],
-    },
-  },
-
-  // Nuxt Fonts - оптимизация и хостинг шрифтов
-  fonts: {
-    defaults: {
-      preload: false,
-      display: 'swap',
-      subset: 'cyrillic',
-    },
-    families: [
-      {
-        name: 'Manrope',
-        provider: 'google',
-        weights: [400, 500, 600, 700, 800],
-        styles: ['normal'],
-      },
-    ],
-  },
-
-  // VueUse - композируемые утилиты
-  vueuse: {
-    prefix: '',
-    disableAutoImports: false,
-    // Авто-импорт популярных функций
-    imports: [
-      'useBreakpoints',
-      'useMediaQuery',
-      'useLocalStorage',
-      'useSessionStorage',
-      'useDark',
-      'useToggle',
-      'useScroll',
-      'useWindowScroll',
-      'useRafFn',
-      'useCssVar',
-      'useDebounceFn',
-      'useThrottleFn',
-    ],
-  },
-
   alias: {
     '@': '.',
-  },
-
-  // SEO Site Configuration
-  site: {
-    url: 'https://artemselifanov.ru',
-    name: 'Артём Селифанов — Личный бренд для предпринимателей и экспертов',
-    description:
-      'Помогаю предпринимателям и экспертам создать личный бренд, который продаёт. Стратегия, упаковка, контент и дистрибуция в Telegram и соцсетях.',
-    defaultLocale: 'ru',
   },
 
   // Static Site Generation (SSG) for GitHub Pages
@@ -192,6 +147,7 @@ export default defineNuxtConfig({
         ...knowledgePostRoutes,
         ...blogClusters,
         ...blogRoutes,
+        ...blogPreviewRoutes,
       ],
       failOnError: true,
     },
@@ -223,6 +179,9 @@ export default defineNuxtConfig({
         dir: 'public',
         maxAge: 31536000,
       },
+      ...(existsSync(new URL('./.cache/blog-mobile-images', import.meta.url))
+        ? [{ dir: '.cache/blog-mobile-images', baseURL: '/images/blog/mobile', maxAge: 31536000 }]
+        : []),
     ],
   },
 
@@ -251,6 +210,7 @@ export default defineNuxtConfig({
         { name: 'theme-color', content: '#7c3aed' },
       ],
       link: [
+        { rel: 'preload', as: 'font', type: 'font/woff2', href: '/fonts/manrope-cyrillic.woff2', crossorigin: 'anonymous' },
         // Favicon для разных устройств
         { rel: 'icon', type: 'image/x-icon', href: '/favicon.ico' },
         { rel: 'apple-touch-icon', sizes: '180x180', href: '/favicons/apple-touch-icon.png' },
@@ -259,15 +219,14 @@ export default defineNuxtConfig({
         // Manifest для PWA
         { rel: 'manifest', href: '/site.webmanifest' },
         // Preconnect для важных ресурсов
-        { rel: 'preconnect', href: 'https://api.iconify.design', crossorigin: true },
+        { rel: 'preconnect', href: 'https://api.iconify.design', crossorigin: 'anonymous' },
         { rel: 'dns-prefetch', href: 'https://api.iconify.design' },
-        // Шрифты preload'ятся автоматически через @nuxt/fonts
         // Preload изображений hero-секции для LCP задаются на уровне страницы
       ],
       // Критический CSS инлайн - убирает блокировку рендеринга
       style: [
         {
-          children: `::-webkit-scrollbar{height:6px;width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#ffffff4d;border-radius:10px}::-webkit-scrollbar-thumb:hover{background:#ffffff80}`,
+          innerHTML: `::-webkit-scrollbar{height:6px;width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#ffffff4d;border-radius:10px}::-webkit-scrollbar-thumb:hover{background:#ffffff80}`,
           tagPosition: 'head',
         },
       ],
@@ -282,6 +241,7 @@ export default defineNuxtConfig({
 	  runtimeConfig: {
 	    public: {
 	      siteUrl: 'https://artemselifanov.ru',
+          formEndpoint: process.env.NUXT_PUBLIC_FORM_ENDPOINT || 'https://functions.yandexcloud.net/d4eo1fhbapr2iujhmcjv',
 	      yandexMetrikaId: 107703484,
 	      firebaseApiKey: process.env.NUXT_FIREBASE_API_KEY,
 	      firebaseAuthDomain: process.env.NUXT_FIREBASE_AUTH_DOMAIN,
@@ -335,12 +295,12 @@ export default defineNuxtConfig({
       categories: ['business', 'productivity'],
       lang: 'ru-RU',
     },
-    workbox: {
-      // navigateFallback: '/offline',
-      globPatterns: ['**/*.{js,css,txt,png,ico,svg,webp,json,woff,woff2}'],
+    maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
+    generateSW: {
+      navigateFallback: null,
+      globPatterns: ['_nuxt/**/*.{css,woff,woff2}'],
       // Исключаем дубли 404 из precache: /404 и /404.html нормализуются в один URL
       globIgnores: ['**/404.html', '**/404/index.html', '**/404', '**/images/blog/**'],
-      maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       cleanupOutdatedCaches: true,
       runtimeCaching: [
         {
@@ -374,11 +334,12 @@ export default defineNuxtConfig({
     registerType: 'autoUpdate',
     strategies: 'generateSW',
     injectRegister: 'script',
-    includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
+    includeAssets: ['favicon.ico', 'favicons/apple-touch-icon.png'],
     // offlinePage: '/offline',
     client: {
       installPrompt: true,
-      periodicSyncForUpdates: 60,
+      // Обновления проверяет plugins/pwa-update.client.ts.
+      periodicSyncForUpdates: 0,
     },
   },
 

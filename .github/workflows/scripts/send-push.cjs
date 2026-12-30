@@ -6,7 +6,8 @@
  */
 
 const webpush = require('web-push')
-const admin = require('firebase-admin')
+const { initializeApp, cert } = require('firebase-admin/app')
+const { getFirestore } = require('firebase-admin/firestore')
 
 // Конфигурация из переменных окружения
 const VAPID_PUBLIC_KEY = process.env.NUXT_FIREBASE_VAPID_KEY
@@ -50,11 +51,11 @@ function initFirebase() {
 
   try {
     const serviceAccount = JSON.parse(fs.readFileSync(serviceAccountPath, 'utf8'))
-    admin.initializeApp({
-      credential: admin.credential.cert(serviceAccount)
+    const app = initializeApp({
+      credential: cert(serviceAccount)
     })
     console.log('✅ Firebase Admin инициализирован')
-    return admin.firestore()
+    return getFirestore(app)
   } catch (error) {
     console.error('❌ Ошибка инициализации Firebase:', error.message)
     process.exit(1)

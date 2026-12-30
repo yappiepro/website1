@@ -63,6 +63,64 @@ function copyPublicFiles(src, dest) {
   }
 }
 
+// Avoid blocking stylesheet requests on the home and service pages.
+function optimizeServicePageStyles() {
+  const cssCache = new Map()
+  let removed = 0
+  let inlined = 0
+
+  function optimizePage(htmlPath) {
+    if (!existsSync(htmlPath)) return
+    const original = readFileSync(htmlPath, 'utf8')
+    let html = original
+    // Let the browser discover critical resources before parsing the inline CSS.
+    const headEnd = html.indexOf('</head>')
+    if (headEnd !== -1) {
+      const preloads = []
+      const head = html.slice(0, headEnd).replace(/<link\b[^>]*\brel="preload"[^>]*>/g, (tag) => {
+        if (!/\bas="(?:image|font)"/.test(tag)) return tag
+        preloads.push(tag)
+        return ''
+      })
+      if (preloads.length) {
+        html = head.replace(/<meta\b[^>]*\bcharset="[^"]+"[^>]*>/i, (tag) => tag + preloads.join('')) + html.slice(headEnd)
+      }
+    }
+    const inlineStyles = Array.from(html.matchAll(/<style\b[^>]*>([\s\S]*?)<\/style>/g), (match) => match[1])
+    const optimized = html.replace(/<link\b[^>]*\brel="stylesheet"[^>]*>/g, (tag) => {
+      const href = tag.match(/\bhref="(\/_nuxt\/[\w.-]+\.css)"/)?.[1]
+      if (!href) return tag
+      if (!cssCache.has(href)) {
+        const cssPath = join(distDir, href.slice(1))
+        cssCache.set(href, existsSync(cssPath) ? readFileSync(cssPath, 'utf8').trim() : '')
+      }
+      const css = cssCache.get(href)
+      if (!css) return tag
+      if (inlineStyles.some((style) => style.includes(css))) {
+        removed++
+        return ''
+      }
+      // Relative URLs and imports depend on the stylesheet's original location.
+      if (css.length > 32_768 || /url\s*\(|@import|<\/style/i.test(css)) return tag
+      inlined++
+      return `<style>${css}</style>`
+    })
+    if (optimized !== original) writeFileSync(htmlPath, optimized)
+  }
+
+  function visitServices(directory) {
+    if (!existsSync(directory)) return
+    optimizePage(join(directory, 'index.html'))
+    for (const entry of readdirSync(directory, { withFileTypes: true })) {
+      if (entry.isDirectory()) visitServices(join(directory, entry.name))
+    }
+  }
+
+  optimizePage(indexHtml)
+  visitServices(join(distDir, 'services'))
+  console.log(`✓ Removed ${removed} duplicate links and inlined ${inlined} stylesheets on home and service pages`)
+}
+
 const SITE = 'https://artemselifanov.ru'
 
 // Per-page SEO мета-теги (хардкод, т.к. ssr:false не рендерит useSeoMeta/useHead)
@@ -211,6 +269,7 @@ function injectPageMeta() {
 
 copyPublicFiles(publicDir, distDir)
 copySitemapFiles()
+optimizeServicePageStyles()
 // injectPageMeta() — отключено: SSR (ssr:true) корректно рендерит useHead/useSeoMeta
 
 if (existsSync(twoHundredHtml) && !existsSync(indexHtml)) {

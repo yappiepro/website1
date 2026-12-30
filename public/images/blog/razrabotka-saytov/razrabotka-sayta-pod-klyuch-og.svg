@@ -29,11 +29,11 @@
   <!-- Заголовок (разбиваем на строки по 48 символов) -->
   
   <text x="600" y="320" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    Разработка сайта под ключ: полное руководство по
+    Разработка сайта под ключ в 2027: этапы, сроки и
   </text>
   
   <text x="600" y="380" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    этапам, срокам и стоимости
+    стоимость
   </text>
   
   

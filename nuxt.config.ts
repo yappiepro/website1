@@ -16,7 +16,7 @@ const knowledgeRoutes = topics.map((topic) => `/knowledge/${topic.slug}`)
 
 // Маршруты для постов базы знаний — читаем JSON динамически
 const postsDataPath = new URL('./data/knowledge/posts-data.json', import.meta.url)
-const postsData = JSON.parse(readFileSync(postsDataPath, 'utf-8'))
+const postsData: Array<{ id: string | number }> = JSON.parse(readFileSync(postsDataPath, 'utf-8'))
 const knowledgePostRoutes = postsData.map((post) => `/knowledge/post/${post.id}`)
 
 // https://nuxt.com/docs/api/configuration/nuxt-config
@@ -30,9 +30,7 @@ export default defineNuxtConfig({
 
   // Отключаем Nuxt Link Checker для production сборки
   // Ошибки 500 при пререндеринге — ложные (проблема проверки ссылок во время генерации)
-  linkChecker: {
-    enabled: false,
-  },
+  ...{ linkChecker: { enabled: false } },
 
   modules: [
     '@nuxt/icon',
@@ -57,11 +55,10 @@ export default defineNuxtConfig({
     build: {
       sourcemap: false,
       cssCodeSplit: true,
-      treeshake: true,
       rollupOptions: {
         output: {
-          manualChunks: {
-            vendor: ['vue', 'vue-router'],
+          manualChunks(id) {
+            if (id.includes('/node_modules/vue/') || id.includes('/node_modules/vue-router/')) return 'vendor'
           },
         },
       },
@@ -80,31 +77,9 @@ export default defineNuxtConfig({
   experimental: {
     appManifest: false,
     renderJsonPayloads: true,
-    islands: true,
     viewTransition: false,
     // Отключаем payload pre-fetching для SSG
     payloadExtraction: false,
-  },
-
-  // VueUse - композируемые утилиты
-  vueuse: {
-    prefix: '',
-    disableAutoImports: false,
-    // Авто-импорт популярных функций
-    imports: [
-      'useBreakpoints',
-      'useMediaQuery',
-      'useLocalStorage',
-      'useSessionStorage',
-      'useDark',
-      'useToggle',
-      'useScroll',
-      'useWindowScroll',
-      'useRafFn',
-      'useCssVar',
-      'useDebounceFn',
-      'useThrottleFn',
-    ],
   },
 
   alias: {
@@ -112,12 +87,14 @@ export default defineNuxtConfig({
   },
 
   // SEO Site Configuration
-  site: {
-    url: 'https://artemselifanov.ru',
-    name: 'Артём Селифанов — Личный бренд для предпринимателей и экспертов',
-    description:
-      'Помогаю предпринимателям и экспертам создать личный бренд, который продаёт. Стратегия, упаковка, контент и дистрибуция в Telegram и соцсетях.',
-    defaultLocale: 'ru',
+  ...{
+    site: {
+      url: 'https://artemselifanov.ru',
+      name: 'Артём Селифанов — Личный бренд для предпринимателей и экспертов',
+      description:
+        'Помогаю предпринимателям и экспертам создать личный бренд, который продаёт. Стратегия, упаковка, контент и дистрибуция в Telegram и соцсетях.',
+      defaultLocale: 'ru',
+    },
   },
 
   // Static Site Generation (SSG) for GitHub Pages
@@ -236,7 +213,7 @@ export default defineNuxtConfig({
         // Manifest для PWA
         { rel: 'manifest', href: '/site.webmanifest' },
         // Preconnect для важных ресурсов
-        { rel: 'preconnect', href: 'https://api.iconify.design', crossorigin: true },
+        { rel: 'preconnect', href: 'https://api.iconify.design', crossorigin: 'anonymous' },
         { rel: 'dns-prefetch', href: 'https://api.iconify.design' },
         // Шрифты preload'ятся автоматически через @nuxt/fonts
         // Preload изображений hero-секции для LCP задаются на уровне страницы
@@ -244,7 +221,7 @@ export default defineNuxtConfig({
       // Критический CSS инлайн - убирает блокировку рендеринга
       style: [
         {
-          children: `::-webkit-scrollbar{height:6px;width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#ffffff4d;border-radius:10px}::-webkit-scrollbar-thumb:hover{background:#ffffff80}`,
+          innerHTML: `::-webkit-scrollbar{height:6px;width:6px}::-webkit-scrollbar-track{background:transparent}::-webkit-scrollbar-thumb{background:#ffffff4d;border-radius:10px}::-webkit-scrollbar-thumb:hover{background:#ffffff80}`,
           tagPosition: 'head',
         },
       ],
@@ -259,6 +236,7 @@ export default defineNuxtConfig({
 	  runtimeConfig: {
 	    public: {
 	      siteUrl: 'https://artemselifanov.ru',
+	      formEndpoint: process.env.NUXT_PUBLIC_FORM_ENDPOINT || 'https://functions.yandexcloud.net/d4eo1fhbapr2iujhmcjv',
 	      yandexMetrikaId: 107703484,
 	      firebaseApiKey: process.env.NUXT_FIREBASE_API_KEY,
 	      firebaseAuthDomain: process.env.NUXT_FIREBASE_AUTH_DOMAIN,
@@ -317,7 +295,6 @@ export default defineNuxtConfig({
       globPatterns: ['_nuxt/**/*.{js,css,woff,woff2}', 'favicon.ico'],
       // Исключаем дубли 404 из precache: /404 и /404.html нормализуются в один URL
       globIgnores: ['**/404.html', '**/404/index.html', '**/404', '**/images/blog/**'],
-      maximumFileSizeToCacheInBytes: 5 * 1024 * 1024,
       cleanupOutdatedCaches: true,
       runtimeCaching: [
         {
@@ -351,7 +328,7 @@ export default defineNuxtConfig({
     registerType: 'autoUpdate',
     strategies: 'generateSW',
     injectRegister: 'script',
-    includeAssets: ['favicon.ico', 'apple-touch-icon.png'],
+    includeAssets: ['favicon.ico', 'favicons/apple-touch-icon.png'],
     // offlinePage: '/offline',
     client: {
       installPrompt: true,

@@ -1,6 +1,7 @@
 <script setup>
 import SiteHeader from '~/components/SiteHeader.vue'
 import SiteFooter from '~/components/SiteFooter.vue'
+import ContactForm from '~/components/ui/ContactForm.vue'
 import Journey from './Journey.vue'
 import { ArrowDown, ArrowLeft, ArrowUpRight } from 'lucide-vue-next'
 import { trackClick } from '~/utils/analytics'
@@ -51,15 +52,7 @@ const track = to => trackClick('click_service_cta', { from_slug: route.path, to:
         <img v-else class="sv-photo" src="/main2/portrait-desk.webp" width="900" height="900" alt="Артём Селифанов" fetchpriority="high">
       </section>
       <slot />
-      <section id="contacts" class="sv-end">
-        <div>
-          <h2>{{ finalTitle || 'Обсудим вашу задачу' }}</h2>
-          <p>{{ finalText || 'Напишите, чем занимается ваша компания и что хотите изменить. Обсудим, с чего начать и какой объём работ потребуется.' }}</p>
-        </div>
-        <div class="sv-actions">
-          <a v-for="[name, url] in contacts" :key="name" :href="url" @click="track(name)">Написать в {{ name }} <ArrowUpRight :size="17" /></a>
-        </div>
-      </section>
+      <ContactForm id="contacts" :telegram-url="contacts[0][1]" :max-url="contacts[1][1]" />
     </main>
     <SiteFooter />
   </div>

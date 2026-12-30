@@ -29,11 +29,11 @@
   <!-- Заголовок (разбиваем на строки по 48 символов) -->
   
   <text x="600" y="320" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    Как выбрать хостинг для сайта: VPS, shared,
+    Как выбрать хостинг для сайта в 2027: VPS,
   </text>
   
   <text x="600" y="380" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    облако — полное руководство 2026
+    shared, облако
   </text>
   
   

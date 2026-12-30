@@ -1,7 +1,9 @@
 import fs from 'fs'
 import path from 'path'
 import { fileURLToPath, pathToFileURL } from 'url'
+import sharp from 'sharp'
 import { articles as fullArticles, clusterNames, clusterColors } from '../data/blog.js'
+import './gen-blog-reading-stats.mjs'
 
 const __filename = fileURLToPath(import.meta.url)
 const __dirname = path.dirname(__filename)
@@ -43,8 +45,14 @@ function resolveCoverImage(article) {
   return article.image?.endsWith('.webp') ? article.image : null
 }
 
-const articlesMeta = fullArticles.map((article) => {
+const articlesMeta = await Promise.all(fullArticles.map(async (article) => {
   const coverImage = resolveCoverImage(article)
+  const localCover = coverImage?.startsWith('/images/blog/')
+    ? path.join(projectRoot, 'public', coverImage)
+    : null
+  const dimensions = localCover && fs.existsSync(localCover)
+    ? await sharp(localCover).metadata()
+    : null
   return {
     slug: article.slug,
     title: article.title,
@@ -54,9 +62,11 @@ const articlesMeta = fullArticles.map((article) => {
     date: article.date,
     image: coverImage,
     coverImage,
-    imageAlt: article.imageAlt || null
+    imageAlt: article.imageAlt || null,
+    coverWidth: dimensions?.width || null,
+    coverHeight: dimensions?.height || null
   }
-})
+}))
 
 // Входящие контекстные ссылки из контента статей — приоритет перелинковки
 // «Читайте также» отдаётся статьям с наименьшим числом входящих ссылок.

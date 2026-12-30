@@ -1,9 +1,10 @@
 {
   "extends": "./.nuxt/tsconfig.json",
-  "compilerOptions": {
-    "baseUrl": ".",
-    "paths": {
-      "@/*": ["./*"]
-    }
-  }
+  "exclude": [
+    "node_modules",
+    "dist",
+    ".output",
+    "website1",
+    "functions"
+  ]
 }

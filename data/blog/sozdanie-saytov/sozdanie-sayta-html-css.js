@@ -7,7 +7,7 @@ export default {
   category: 'Создание сайтов',
   cluster: 'sozdanie-saytov',
   date: '2026-02-25',
-  updated: '2026-12-14',
+  updated: '2026-12-26',
   image: '/images/blog/sozdanie-saytov/sozdanie-sayta-html-css-og.svg',
   coverImage: '/images/blog/sozdanie-saytov/sozdanie-sayta-html-css.webp',
   content: `
@@ -499,6 +499,11 @@ nav {
 <a href="/yappie/" class="cta-button">Обсудить разработку</a>
 <p><small>Ответим в течение 2 часов. Консультация бесплатна.</small></p>
 </div>
+
+<h2>Пример проверки статической страницы</h2>
+<p>Для страницы мастерской начните с заголовка, описания услуги и ссылки на контакт. HTML задаёт структуру, CSS отвечает за оформление. Если заявка должна сохраняться на сервере, предусмотрите отдельный обработчик или подходящий сервис.</p>
+<ol><li>Откройте страницу на узком экране и проверьте, что текст и контакт доступны без горизонтальной прокрутки.</li><li>Пройдите по ссылкам с клавиатуры. Убедитесь, что назначение ссылок понятно из текста.</li><li>Проверьте заголовок вкладки и путь к изображениям после размещения на хостинге.</li></ol>
+<p>Роли HTML и CSS разобраны в <a href="https://developer.mozilla.org/en-US/docs/Learn_web_development/Getting_started/Web_standards/The_web_standards_model">справке MDN</a>. Для регулярного редактирования контента оцените необходимость CMS.</p>
 
 <h2>Итог</h2>
 

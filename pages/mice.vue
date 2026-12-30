@@ -761,10 +761,6 @@
 import { ref, onMounted } from 'vue'
 import { Menu, X } from 'lucide-vue-next'
 import BaseMobileMenu from '~/components/layout/BaseMobileMenu.vue'
-import { submitContactFormWithNotification } from '~/composables/useTelegramNotification'
-
-const formSubmitting = ref(false)
-const formError = ref('')
 
 useHead({
   title: 'Бизнес-миссии в Карелию | MICE Karelia — Артём Селифанов',
@@ -884,7 +880,7 @@ const pricingPlans = [
 const environments = [
   { category: 'Деловая часть', places: 'Космос Петрозаводск / Питер Инн', desc: 'Конференц-залы на 10–200 человек, переговорные комнаты, высокоскоростной Wi-Fi, трансфер из аэропорта', icon: 'fa-solid:briefcase', image: '/images/why%20Karelia/business-hotel.webp' },
   { category: 'Нетворкинг', places: 'Карьяла Парк / Ладожский Фьорд', desc: 'Выездные стратсессии, закрытые форматы для команд, командообразование на природе', icon: 'fa-solid:users', image: '/images/why%20Karelia/networking.webp' },
-  { category: 'Уникальный опыт', places: 'Глэмпинг 4 Стихии / Рускеала', desc: 'Гастро-ужины с карельской кухней, неформальные встречи у воды, премиальный глэмпинг', icon: 'fa-solid:mountain-sun', image: '/images/why%20Karelia/glamping.webp' },
+  { category: 'Уникальный опыт', places: 'Глэмпинг 4 Стихии / Рускеала', desc: 'Гастро-ужины с карельской кухней, неформальные встречи у воды, премиальный глэмпинг', icon: 'fa-solid:mountain', image: '/images/why%20Karelia/glamping.webp' },
 ]
 
 const grPartners = ['Минэкономразвития РК', 'Корпорация развития РК', 'Центр «Мой бизнес»']
@@ -1078,47 +1074,4 @@ function toggleFaq(i) {
   openFaq.value = openFaq.value === i ? null : i
 }
 
-// Form state
-const formName = ref('')
-const formPhone = ref('')
-const formEmail = ref('')
-const formTelegram = ref('')
-const formMax = ref('')
-const formTask = ref('')
-const formSubmitted = ref(false)
-
-async function submitForm() {
-  if (!formName.value || !formPhone.value || !formEmail.value) {
-    formError.value = 'Пожалуйста, заполните имя, телефон и email'
-    return
-  }
-
-  formSubmitting.value = true
-  formError.value = ''
-
-  try {
-    const result = await submitContactFormWithNotification({
-      name: formName.value,
-      phone: formPhone.value,
-      email: formEmail.value || '',
-      telegram: formTelegram.value || '',
-      max: formMax.value || '',
-      service: 'MICE',
-      source: 'mice-page',
-      task: formTask.value,
-      industry: '',
-      dates: '',
-    })
-
-    if (result.success) {
-      formSubmitted.value = true
-    } else {
-      formError.value = 'Произошла ошибка. Напишите мне напрямую в Telegram'
-    }
-  } catch (error) {
-    formError.value = 'Произошла ошибка. Напишите мне напрямую в Telegram'
-  } finally {
-    formSubmitting.value = false
-  }
-}
 </script>

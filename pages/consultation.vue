@@ -459,7 +459,7 @@
           <div
             class="inline-flex items-center gap-2 px-4 py-2 bg-white border border-gray-200 rounded-2xl shadow-sm"
           >
-            <span class="iconify i-fa-solid:envelope w-4 h-4 text-violet-600"></span>
+            <Icon name="fa-solid:envelope" class="w-4 h-4 text-violet-600" />
             <span class="text-xs font-bold text-gray-700 uppercase tracking-wider"
               >Связаться со мной</span
             >
@@ -482,7 +482,7 @@
               <div
                 class="flex-shrink-0 w-12 h-12 bg-violet-100 rounded-xl flex items-center justify-center shadow-sm"
               >
-                <span class="iconify i-fa-solid:clock w-5 h-5 text-violet-600"></span>
+                <Icon name="fa-solid:clock" class="w-5 h-5 text-violet-600" />
               </div>
               <div>
                 <h3 class="font-semibold text-gray-900 mb-1">Быстрый ответ</h3>
@@ -494,7 +494,7 @@
               <div
                 class="flex-shrink-0 w-12 h-12 bg-violet-100 rounded-xl flex items-center justify-center shadow-sm"
               >
-                <span class="iconify i-fa-solid:shield-alt w-5 h-5 text-violet-600"></span>
+                <Icon name="fa-solid:shield-alt" class="w-5 h-5 text-violet-600" />
               </div>
               <div>
                 <h3 class="font-semibold text-gray-900 mb-1">Конфиденциально</h3>
@@ -508,7 +508,7 @@
               <div
                 class="flex-shrink-0 w-12 h-12 bg-violet-100 rounded-xl flex items-center justify-center shadow-sm"
               >
-                <span class="iconify i-fa-solid:lightbulb w-5 h-5 text-violet-600"></span>
+                <Icon name="fa-solid:lightbulb" class="w-5 h-5 text-violet-600" />
               </div>
               <div>
                 <h3 class="font-semibold text-gray-900 mb-1">Бесплатная консультация</h3>
@@ -527,14 +527,14 @@
                 rel="noopener"
                 class="inline-flex items-center gap-2 px-4 py-2.5 bg-blue-500 hover:bg-blue-600 text-white rounded-lg text-sm font-medium transition-all shadow-md hover:shadow-lg"
               >
-                <span class="iconify i-fa-brands:telegram w-4 h-4"></span>
+                <Icon name="fa-brands:telegram" class="w-4 h-4" />
                 Telegram
               </a>
               <a
                 href="mailto:a9535487323@yandex.ru"
                 class="inline-flex items-center gap-2 px-4 py-2.5 bg-gray-100 hover:bg-gray-200 text-gray-900 rounded-lg text-sm font-medium transition-all shadow-md hover:shadow-lg"
               >
-                <span class="iconify i-fa-solid:at w-4 h-4"></span>
+                <Icon name="fa-solid:at" class="w-4 h-4" />
                 Email
               </a>
             </div>

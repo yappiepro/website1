@@ -4,6 +4,7 @@ import { jsonLd, siteUrl } from '~/utils/seo'
 import SiteHeader from '~/components/SiteHeader.vue'
 import SiteFooter from '~/components/SiteFooter.vue'
 import ServiceEditorialPage from '~/components/ServiceEditorialPage.vue'
+import ContactForm from '~/components/ui/ContactForm.vue'
 import { editorialServicePages, extraServiceMeta } from '~/data/editorial-service-pages'
 const tg = 'https://t.me/artemselifanov'
 const max = 'https://max.ru/u/f9LHodD0cOLO_FSLoMnfL87zUzWaeDrIUVzSccI1rSSfL24Xr81W37H7wmk'
@@ -221,15 +222,7 @@ useHead({
         </div>
       </section>
 
-      <section class="screen cta-section">
-        <div class="cta-num">06 /</div>
-        <h2>Обсудим развитие вашего бизнеса?</h2>
-        <p class="cta-lead">Напишите в Telegram или MAX — разберём задачу, сроки и стоимость.</p>
-        <div class="actions">
-          <a class="black-btn" :href="tg" @click="trackClick('click_service_cta', { from_slug: `/services/${slug}/`, to: 'telegram' })">Обсудить проект →</a>
-          <a class="line-btn" :href="max" @click="trackClick('click_max', { from_slug: `/services/${slug}/` })">Написать в MAX →</a>
-        </div>
-      </section>
+      <ContactForm id="contacts" :telegram-url="tg" :max-url="max" />
     </main>
     <SiteFooter />
   </div>

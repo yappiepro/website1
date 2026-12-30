@@ -29,11 +29,11 @@
   <!-- Заголовок (разбиваем на строки по 48 символов) -->
   
   <text x="600" y="320" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    Продвижение сайта в Яндексе: пошаговое
+    Продвижение сайта в Яндексе: SEO-руководство для
   </text>
   
   <text x="600" y="380" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    руководство по SEO для российского рынка
+    бизнеса
   </text>
   
   

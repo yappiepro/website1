@@ -1472,12 +1472,12 @@ import ContactForm from '~/components/ui/ContactForm.vue'
 import { jsonLd, siteUrl } from '~/utils/seo'
 
 // SEO для главной страницы
+useHead({ meta: [{ name: 'keywords', content: 'личный бренд, продвижение эксперта, контент-маркетинг, нетворкинг, позиционирование эксперта, Артём Селифанов, Telegram-канал, упаковка профиля, стратегия продвижения, личный бренд телеграм, продвижение в telegram, личный бренд для предпринимателя, упаковка эксперта, контент стратегия, личный маркетинг, продвижение услуг, эксперт телеграм, личный бренд с нуля, монетизация блога, личный бренд 2026, нетворкинг для бизнеса, личный бренд психолог, личный бренд юрист, личный бренд маркетолог, продвижение консультанта, личный бренд коуч, telegram продвижение, личный бренд цена, упаковка соцсетей, позиционирование бренда, личный бренд стратегия, контент план телеграм, личный бренд стоимость' }] })
+
 useSeoMeta({
   title: 'Продвижение через блог и личный бренд в Telegram | Артём Селифанов',
   description:
     'Создам систему привлечения клиентов через личный бренд. Позиционирование, упаковка экспертности и продвижение в Telegram для экспертов и предпринимателей.',
-  keywords:
-    'личный бренд, продвижение эксперта, контент-маркетинг, нетворкинг, позиционирование эксперта, Артём Селифанов, Telegram-канал, упаковка профиля, стратегия продвижения, личный бренд телеграм, продвижение в telegram, личный бренд для предпринимателя, упаковка эксперта, контент стратегия, личный маркетинг, продвижение услуг, эксперт телеграм, личный бренд с нуля, монетизация блога, личный бренд 2026, нетворкинг для бизнеса, личный бренд психолог, личный бренд юрист, личный бренд маркетолог, продвижение консультанта, личный бренд коуч, telegram продвижение, личный бренд цена, упаковка соцсетей, позиционирование бренда, личный бренд стратегия, контент план телеграм, личный бренд стоимость',
   author: 'Артём Селифанов',
   robots: 'index, follow',
   ogTitle: 'Продвижение через блог и личный бренд в Telegram | Артём Селифанов',
@@ -1491,11 +1491,11 @@ useSeoMeta({
   twitterTitle: 'Продвижение через блог и личный бренд в Telegram | Артём Селифанов',
   twitterDescription:
     'Создам систему привлечения клиентов через личный бренд. Позиционирование, упаковка экспертности и продвижение в Telegram для экспертов и предпринимателей.',
-  twitterUrl: 'https://artemselifanov.ru/blog-telegram/',
   twitterImage: 'https://artemselifanov.ru/reference/openGraph/opengraph_index.webp',
 })
 
 useHead({
+  meta: [{ name: 'twitter:url', content: 'https://artemselifanov.ru/blog-telegram/' }],
   link: [{ rel: 'canonical', href: 'https://artemselifanov.ru/blog-telegram/' }],
   script: [
     {
@@ -1518,7 +1518,7 @@ useHead({
   // Критический CSS для hero-секции - ускоряет FCP и LCP
   style: [
     {
-      children: `
+      innerHTML: `
         .hero-critical{min-height:100vh;display:flex;align-items:center}
         @media(max-width:1024px){.lg\\:grid-cols-12{display:grid;grid-template-columns:repeat(12,minmax(0,1fr));gap:2rem}}
         @media(min-width:1024px){.lg\\:col-span-8{grid-column:span 8/span 8}}
@@ -1530,10 +1530,10 @@ useHead({
 })
 
 const scrolled = ref(false)
-const openFaqIndex = ref(null)
+const openFaqIndex = ref<number | null>(null)
 
 // Функция для переключения FAQ
-function toggleFaq(index) {
+function toggleFaq(index: number) {
   openFaqIndex.value = openFaqIndex.value === index ? null : index
 }
 
@@ -1622,7 +1622,7 @@ const socialNetworks = [
 ]
 
 // Intersection Observer для анимаций
-const animatedElements = ref([])
+const animatedElements = ref<Element[]>([])
 
 function initScrollAnimations() {
   const observer = new IntersectionObserver(
@@ -1862,9 +1862,10 @@ onMounted(() => {
 
   // Добавляем обработчик клика на все ссылки с #contact
   document.querySelectorAll('a[href^="#contact"]').forEach((anchor) => {
-    anchor.addEventListener('click', function (e) {
+    anchor.addEventListener('click', (e) => {
       e.preventDefault()
-      const href = this.getAttribute('href')
+      const href = anchor.getAttribute('href')
+      if (!href) return
 
       // Извлекаем услугу из query параметра
       const urlParams = new URLSearchParams(href.split('?')[1] || '')
@@ -1876,7 +1877,7 @@ onMounted(() => {
 
       // Прокрутка к секции
       const hashPath = href.split('?')[0]
-      const element = document.querySelector(hashPath)
+      const element = hashPath ? document.querySelector(hashPath) : null
       if (element) {
         element.scrollIntoView({ behavior: 'smooth', block: 'start' })
       }

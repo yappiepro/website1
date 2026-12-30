@@ -121,7 +121,7 @@
             <div
               class="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-50 border border-blue-100 rounded-xl mb-4"
             >
-              <Icon name="fa-solid:map-location-dot" class="w-4 h-4 text-blue-600" />
+              <Icon name="fa-solid:map-marked-alt" class="w-4 h-4 text-blue-600" />
               <span class="text-xs font-bold text-blue-700 uppercase tracking-wider"
                 >Регион России</span
               >
@@ -218,13 +218,13 @@ useSeoMeta({
 const isMobileMenuOpen = ref(false)
 const hoveredRegion = ref('')
 const selectedRegion = ref('')
-const tooltipPosition = ref({ left: '50%', top: '50%' })
+const tooltipPosition = ref({ left: 0, top: 0 })
 
 // Данные регионов с SVG путями
 const regions = regionsData
 
 // Функции
-function selectRegion(regionId) {
+function selectRegion(regionId: string) {
   selectedRegion.value = regionId
 }
 
@@ -232,14 +232,14 @@ function closePopup() {
   selectedRegion.value = ''
 }
 
-function getRegionClass(regionId) {
+function getRegionClass(regionId: string) {
   if (selectedRegion.value === regionId) {
     return regionId === 'RU-KR' ? 'fill-green-600' : 'fill-blue-600'
   }
   return regionId === 'RU-KR' ? 'fill-green-400' : 'fill-blue-400'
 }
 
-function updateTooltipPosition(event) {
+function updateTooltipPosition(event: MouseEvent) {
   if (event) {
     tooltipPosition.value = {
       left: event.clientX,

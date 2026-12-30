@@ -1,4 +1,5 @@
 <script setup>
+import ContactForm from '~/components/ui/ContactForm.vue'
 import { MessagesSquare, Search, Sparkles, LayoutPanelTop, Send, Handshake, ArrowRight, ArrowUpRight, ArrowDown, Check, ChevronRight, Play, Pause } from 'lucide-vue-next'
 import BreakEven from '~/components/main3/BreakEven.vue'
 import OfferExamples from '~/components/main3/OfferExamples.vue'
@@ -606,13 +607,7 @@ function track(event) {
         <ol><li v-for="([title, description],i) in steps" :key="title"><span aria-hidden="true">0{{ i+1 }}</span><h3>{{ title }}</h3>{{ description }}</li></ol>
         <div id="faq"><h3>Частые вопросы</h3><details v-for="[q, a] in questions" :key="q"><summary>{{ q }}</summary><p>{{ a }}</p></details></div>
       </section>
-      <section id="contacts" class="block">
-        <div>
-          <h2>Обсудим ваш проект?</h2>
-          <p>Пришлите ссылку на сайт или сообщество и расскажите, что хотите изменить. Обсудим, с чего начать и какой бюджет понадобится.</p>
-        </div>
-        <div class="buttons"><a class="primary" :href="telegram('контакты')">Обсудить в Telegram ↗</a><a :href="maxUrl">Написать в MAX ↗</a></div>
-      </section>
+      <ContactForm id="contacts" telegram-url="https://t.me/artemselifanov" :max-url="maxUrl" />
     </main>
     <SiteFooter />
   </div>

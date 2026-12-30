@@ -80,7 +80,7 @@ onMounted(collectPageSections)
     <header class="site-header">
       <a class="site-name" :href="home ? '#top' : '/'">АРТЁМ СЕЛИФАНОВ</a>
       <nav class="site-nav" aria-label="Основная навигация">
-        <NuxtLink v-for="item in pageLinks" :key="item.href" :to="item.href">{{ item.label }}</NuxtLink>
+        <NuxtLink v-for="item in pageLinks" :key="item.href" :to="item.href" :prefetch-on="item.href === '/business/' ? 'interaction' : 'visibility'">{{ item.label }}</NuxtLink>
       </nav>
       <div class="site-header-contact">
         <button class="site-header-cta" type="button" aria-haspopup="true">Обсудить развитие бизнеса <span aria-hidden="true">⌄</span></button>

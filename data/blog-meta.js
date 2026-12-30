@@ -11,7 +11,9 @@ export const articles = [
     "date": "2026-02-20",
     "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-pod-klyuch.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-sayta-pod-klyuch.webp",
-    "imageAlt": null
+    "imageAlt": "Готовый сайт в оранжевой подарочной ленте",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "skolko-stoit-razrabotka-sayta",
@@ -22,7 +24,9 @@ export const articles = [
     "date": "2025-02-20",
     "image": "/images/blog/razrabotka-saytov/skolko-stoit-razrabotka-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/skolko-stoit-razrabotka-sayta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1536,
+    "coverHeight": 1024
   },
   {
     "slug": "kak-zakazat-razrabotku-sayta",
@@ -33,7 +37,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/kak-zakazat-razrabotku-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/kak-zakazat-razrabotku-sayta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "razrabotka-sayta-dlya-biznesa",
@@ -44,7 +50,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-dlya-biznesa.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-sayta-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "tehnicheskoe-zadanie-na-razrabotku-sayta",
@@ -55,7 +63,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/tehnicheskoe-zadanie-na-razrabotku-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/tehnicheskoe-zadanie-na-razrabotku-sayta.webp",
-    "imageAlt": null
+    "imageAlt": "Рука отмечает оранжевым карандашом техническое задание и схему сайта",
+    "coverWidth": 1536,
+    "coverHeight": 1024
   },
   {
     "slug": "razrabotka-internet-magazina",
@@ -66,7 +76,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/razrabotka-saytov/razrabotka-internet-magazina.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-internet-magazina.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "kak-vybrat-domen-i-hosting",
@@ -77,7 +89,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp",
     "coverImage": "/images/blog/razrabotka-saytov/kak-vybrat-domen-i-hosting.webp",
-    "imageAlt": null
+    "imageAlt": "Ключ открывает серверную стойку, рядом ярлык домена",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sait-vizitka",
@@ -88,7 +102,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sait-vizitka.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sait-vizitka.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "odnostranichnyy-sayt",
@@ -99,7 +115,9 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/odnostranichnyy-sayt.webp",
     "coverImage": "/images/blog/razrabotka-saytov/odnostranichnyy-sayt.webp",
-    "imageAlt": "Одна страница сайта рядом с набором многостраничных макетов"
+    "imageAlt": "Одна страница сайта рядом с набором многостраничных макетов",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "razrabotka-sayta-na-bitrikse",
@@ -110,7 +128,9 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse.webp",
     "coverImage": "/images/blog/razrabotka-saytov/razrabotka-sayta-na-bitrikse.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sayt-dlya-usluug",
@@ -121,7 +141,9 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/sayt-dlya-usluug.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sayt-dlya-usluug.webp",
-    "imageAlt": null
+    "imageAlt": "Мастер устанавливает модуль сайта для услуг",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sayt-katalog",
@@ -132,7 +154,9 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/sayt-katalog.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sayt-katalog.webp",
-    "imageAlt": null
+    "imageAlt": "Лупа над каталогом товаров",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "etapy-razrabotki-sayta",
@@ -143,7 +167,9 @@ export const articles = [
     "date": "2026-04-06",
     "image": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp",
     "coverImage": "/images/blog/razrabotka-saytov/etapy-razrabotki-sayta.webp",
-    "imageAlt": null
+    "imageAlt": "Бумажные макеты сайта на последовательных этапах разработки",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sayt-na-zakaz-ili-shablone",
@@ -154,7 +180,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sayt-na-zakaz-ili-shablone.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sayt-na-zakaz-ili-shablone.webp",
-    "imageAlt": null
+    "imageAlt": "Выбор между индивидуальным макетом и готовыми шаблонами",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sozdanie-lendinga",
@@ -165,7 +193,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sozdanie-lendinga.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sozdanie-lendinga.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sozdanie-sayta-na-tilde",
@@ -176,7 +206,9 @@ export const articles = [
     "date": "2026-12-11",
     "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp",
-    "imageAlt": "Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки"
+    "imageAlt": "Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "sozdanie-sayta-wordpress",
@@ -187,7 +219,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/sozdanie-sayta-wordpress.webp",
     "coverImage": "/images/blog/razrabotka-saytov/sozdanie-sayta-wordpress.webp",
-    "imageAlt": null
+    "imageAlt": "Редакторское перо и стопка страниц в окне системы управления сайтом",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "kak-nazvat-sayt",
@@ -198,7 +232,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/sozdanie-saytov/kak-nazvat-sayt.webp",
     "coverImage": "/images/blog/sozdanie-saytov/kak-nazvat-sayt.webp",
-    "imageAlt": "Выбор доменного имени для сайта: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки"
+    "imageAlt": "Выбор доменного имени для сайта: ноутбук с поиском свободных доменов в зонах .ru, .com, .рф, .net, .io и .me рядом с чек-листом проверки",
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "besplatnyy-sayt",
@@ -209,7 +245,9 @@ export const articles = [
     "date": "2026-12-09",
     "image": "/images/blog/sozdanie-saytov/besplatnyy-sayt.webp",
     "coverImage": "/images/blog/sozdanie-saytov/besplatnyy-sayt.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "sayt-za-1-den",
@@ -220,7 +258,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/sozdanie-saytov/sayt-za-1-den.webp",
     "coverImage": "/images/blog/sozdanie-saytov/sayt-za-1-den.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "sayt-dlya-ip",
@@ -231,7 +271,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/sozdanie-saytov/sayt-dlya-ip.webp",
     "coverImage": "/images/blog/sozdanie-saytov/sayt-dlya-ip.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "kak-pereiti-na-novyy-sayt",
@@ -242,7 +284,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp",
     "coverImage": "/images/blog/razrabotka-saytov/kak-pereiti-na-novyy-sayt.webp",
-    "imageAlt": "Перенос сайта на новый хостинг: два ноутбука с одинаковым сайтом, серверы и файлы сайта между ними, чек-лист миграции"
+    "imageAlt": "Два сервера соединены оранжевым мостом для переноса файлов",
+    "coverWidth": 768,
+    "coverHeight": 512
   },
   {
     "slug": "flutter-razrabotka",
@@ -253,7 +297,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/flutter-razrabotka.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/flutter-razrabotka.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "react-native",
@@ -264,7 +310,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/react-native.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/react-native.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "mvp-mobilnogo-prilozheniya",
@@ -275,7 +323,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/mvp-mobilnogo-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/mvp-mobilnogo-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "stoimost-razrabotki-prilozheniya",
@@ -286,7 +336,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/stoimost-razrabotki-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/stoimost-razrabotki-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prilozhenie-dlya-malogo-biznesa",
@@ -297,7 +349,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/prilozhenie-dlya-malogo-biznesa.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/prilozhenie-dlya-malogo-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "testirovaniye-mobilnogo-prilozheniya",
@@ -308,7 +362,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/testirovaniye-mobilnogo-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/testirovaniye-mobilnogo-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "pwa-prilozhenie",
@@ -319,7 +375,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/pwa-prilozhenie.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/pwa-prilozhenie.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "publikatsiya-v-app-store",
@@ -330,7 +388,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/publikatsiya-v-app-store.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/publikatsiya-v-app-store.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "monetizatsiya-mobilnogo-prilozheniya",
@@ -341,7 +401,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/mobilnye-prilozheniya/monetizatsiya-mobilnogo-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/monetizatsiya-mobilnogo-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-react",
@@ -352,7 +414,9 @@ export const articles = [
     "date": "2026-12-09",
     "image": "/images/blog/veb-razrabotka/chto-takoe-react.webp",
     "coverImage": "/images/blog/veb-razrabotka/chto-takoe-react.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "bazy-dannyh",
@@ -363,7 +427,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/veb-razrabotka/bazy-dannyh.webp",
     "coverImage": "/images/blog/veb-razrabotka/bazy-dannyh.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "docker-i-devops",
@@ -374,7 +440,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/veb-razrabotka/docker-i-devops.webp",
     "coverImage": "/images/blog/veb-razrabotka/docker-i-devops.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "bezopasnost-sayta",
@@ -385,7 +453,9 @@ export const articles = [
     "date": "2026-04-09",
     "image": "/images/blog/veb-razrabotka/bezopasnost-sayta.webp",
     "coverImage": "/images/blog/veb-razrabotka/bezopasnost-sayta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "sozdanie-sayta-s-nulya",
@@ -396,7 +466,9 @@ export const articles = [
     "date": "2026-12-08",
     "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-s-nulya.webp",
     "coverImage": "/images/blog/sozdanie-saytov/sozdanie-sayta-s-nulya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "skolko-stoit-sozdat-sayt",
@@ -407,7 +479,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sayt.webp",
     "coverImage": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sayt.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "sozdanie-sayta-dlya-biznesa",
@@ -418,7 +492,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-dlya-biznesa.webp",
     "coverImage": "/images/blog/sozdanie-saytov/sozdanie-sayta-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "platformy-dlya-sozdaniya-saytov",
@@ -429,7 +505,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov.webp",
     "coverImage": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "sozdanie-sayta-html-css",
@@ -440,7 +518,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/sozdanie-saytov/sozdanie-sayta-html-css.webp",
     "coverImage": "/images/blog/sozdanie-saytov/sozdanie-sayta-html-css.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "ii-dlya-sozdaniya-sayta",
@@ -451,7 +531,9 @@ export const articles = [
     "date": "2026-02-25",
     "image": "/images/blog/sozdanie-saytov/ii-dlya-sozdaniya-sayta.webp",
     "coverImage": "/images/blog/sozdanie-saytov/ii-dlya-sozdaniya-sayta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "kak-sozdat-mobilnoe-prilozhenie",
@@ -462,7 +544,9 @@ export const articles = [
     "date": "2026-02-26",
     "image": "/images/blog/mobilnye-prilozheniya/kak-sozdat-mobilnoe-prilozhenie.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/kak-sozdat-mobilnoe-prilozhenie.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "yazyki-programmirovaniya-mobilnykh-prilozheniy",
@@ -473,7 +557,9 @@ export const articles = [
     "date": "2026-02-26",
     "image": "/images/blog/mobilnye-prilozheniya/yazyki-programmirovaniya-mobilnykh-prilozheniy.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/yazyki-programmirovaniya-mobilnykh-prilozheniy.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "dizayn-mobilnogo-prilozheniya",
@@ -484,7 +570,9 @@ export const articles = [
     "date": "2026-02-26",
     "image": "/images/blog/mobilnye-prilozheniya/dizayn-mobilnogo-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/dizayn-mobilnogo-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "razrabotka-mobilnogo-prilozheniya",
@@ -495,7 +583,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/mobilnye-prilozheniya/razrabotka-mobilnogo-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/razrabotka-mobilnogo-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "vidy-mobilnykh-prilozheniy",
@@ -506,7 +596,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/mobilnye-prilozheniya/vidy-mobilnykh-prilozheniy.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/vidy-mobilnykh-prilozheniy.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prodvizhenie-mobilnogo-prilozheniya",
@@ -517,7 +609,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/mobilnye-prilozheniya/prodvizhenie-mobilnogo-prilozheniya.webp",
     "coverImage": "/images/blog/mobilnye-prilozheniya/prodvizhenie-mobilnogo-prilozheniya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "razrabotka-veb-prilozheniy",
@@ -528,7 +622,9 @@ export const articles = [
     "date": "2026-02-26",
     "image": "/images/blog/veb-razrabotka/razrabotka-veb-prilozheniy.webp",
     "coverImage": "/images/blog/veb-razrabotka/razrabotka-veb-prilozheniy.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "frontend-razrabotka",
@@ -539,7 +635,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/veb-razrabotka/frontend-razrabotka.webp",
     "coverImage": "/images/blog/veb-razrabotka/frontend-razrabotka.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "backend-razrabotka",
@@ -550,7 +648,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/veb-razrabotka/backend-razrabotka.webp",
     "coverImage": "/images/blog/veb-razrabotka/backend-razrabotka.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "fullstack-razrabotka",
@@ -561,7 +661,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/veb-razrabotka/fullstack-razrabotka.webp",
     "coverImage": "/images/blog/veb-razrabotka/fullstack-razrabotka.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "api-razrabotka",
@@ -572,7 +674,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/veb-razrabotka/api-razrabotka.webp",
     "coverImage": "/images/blog/veb-razrabotka/api-razrabotka.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "rest-api-vs-graphql",
@@ -583,7 +687,9 @@ export const articles = [
     "date": "2026-04-13",
     "image": "/images/blog/veb-razrabotka/rest-api-vs-graphql.webp",
     "coverImage": "/images/blog/veb-razrabotka/rest-api-vs-graphql.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "veb-server",
@@ -594,7 +700,9 @@ export const articles = [
     "date": "2026-04-13",
     "image": "/images/blog/veb-razrabotka/veb-server.webp",
     "coverImage": "/images/blog/veb-razrabotka/veb-server.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "hosting-vybrat",
@@ -605,7 +713,9 @@ export const articles = [
     "date": "2026-04-13",
     "image": "/images/blog/veb-razrabotka/hosting-vybrat.webp",
     "coverImage": "/images/blog/veb-razrabotka/hosting-vybrat.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ci-cd",
@@ -616,7 +726,9 @@ export const articles = [
     "date": "2026-04-13",
     "image": "/images/blog/veb-razrabotka/ci-cd.webp",
     "coverImage": "/images/blog/veb-razrabotka/ci-cd.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-v-it",
@@ -627,7 +739,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-v-it.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-v-it.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-dlya-biznesa",
@@ -638,7 +752,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-dlya-biznesa.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chatgpt-dlya-biznesa",
@@ -649,7 +765,9 @@ export const articles = [
     "date": "2026-02-27",
     "image": "/images/blog/iskusstvennyy-intellekt/chatgpt-dlya-biznesa.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/chatgpt-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "neyroseti-dlya-generatsii-izobrazheniy",
@@ -660,7 +778,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/iskusstvennyy-intellekt/neyroseti-dlya-generatsii-izobrazheniy.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/neyroseti-dlya-generatsii-izobrazheniy.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-agenty-dlya-biznesa",
@@ -671,7 +791,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-agenty-dlya-biznesa.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-agenty-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prompt-inzhiniring",
@@ -682,7 +804,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/iskusstvennyy-intellekt/prompt-inzhiniring.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/prompt-inzhiniring.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "avtomatizatsiya-biznesa-ii",
@@ -693,7 +817,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/iskusstvennyy-intellekt/avtomatizatsiya-biznesa-ii.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/avtomatizatsiya-biznesa-ii.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "claude-dlya-biznesa",
@@ -704,7 +830,9 @@ export const articles = [
     "date": "2026-04-16",
     "image": "/images/blog/iskusstvennyy-intellekt/claude-dlya-biznesa.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/claude-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt",
@@ -715,7 +843,9 @@ export const articles = [
     "date": "2026-04-19",
     "image": "/images/blog/iskusstvennyy-intellekt/deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-dlya-kontenta-instrumenty",
@@ -726,7 +856,9 @@ export const articles = [
     "date": "2026-04-19",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-dlya-kontenta-instrumenty.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-dlya-kontenta-instrumenty.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "lokalnye-ii-modeli-ollama",
@@ -737,7 +869,9 @@ export const articles = [
     "date": "2026-04-23",
     "image": "/images/blog/iskusstvennyy-intellekt/lokalnye-ii-modeli-ollama.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/lokalnye-ii-modeli-ollama.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "gigachat-dlya-biznesa",
@@ -748,7 +882,9 @@ export const articles = [
     "date": "2026-04-23",
     "image": "/images/blog/iskusstvennyy-intellekt/gigachat-dlya-biznesa.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/gigachat-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-dlya-koda-copilot-cursor",
@@ -759,7 +895,9 @@ export const articles = [
     "date": "2026-04-23",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-dlya-koda-copilot-cursor.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-dlya-koda-copilot-cursor.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "gpt-5-vs-claude",
@@ -770,7 +908,9 @@ export const articles = [
     "date": "2026-04-23",
     "image": "/images/blog/iskusstvennyy-intellekt/gpt-5-vs-claude.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/gpt-5-vs-claude.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-i-avtorskoe-pravo",
@@ -781,7 +921,9 @@ export const articles = [
     "date": "2026-04-23",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-i-avtorskoe-pravo.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-i-avtorskoe-pravo.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ii-dlya-analitiki",
@@ -792,7 +934,9 @@ export const articles = [
     "date": "2026-04-24",
     "image": "/images/blog/iskusstvennyy-intellekt/ii-dlya-analitiki.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/ii-dlya-analitiki.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "etika-ii",
@@ -803,7 +947,9 @@ export const articles = [
     "date": "2026-04-24",
     "image": "/images/blog/iskusstvennyy-intellekt/etika-ii.webp",
     "coverImage": "/images/blog/iskusstvennyy-intellekt/etika-ii.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-lichnyy-brend",
@@ -814,7 +960,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/lichnyy-brend/chto-takoe-lichnyy-brend.webp",
     "coverImage": "/images/blog/lichnyy-brend/chto-takoe-lichnyy-brend.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-sozdat-lichnyy-brend",
@@ -825,7 +973,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/lichnyy-brend/kak-sozdat-lichnyy-brend.webp",
     "coverImage": "/images/blog/lichnyy-brend/kak-sozdat-lichnyy-brend.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "upakovka-lichnogo-brenda",
@@ -836,7 +986,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/lichnyy-brend/upakovka-lichnogo-brenda.webp",
     "coverImage": "/images/blog/lichnyy-brend/upakovka-lichnogo-brenda.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "pozitsionirovanie-eksperta",
@@ -847,7 +999,9 @@ export const articles = [
     "date": "2026-04-23",
     "image": "/images/blog/lichnyy-brend/pozitsionirovanie-eksperta.webp",
     "coverImage": "/images/blog/lichnyy-brend/pozitsionirovanie-eksperta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "lichnyy-brend-v-socsetyah",
@@ -858,7 +1012,9 @@ export const articles = [
     "date": "2026-12-09",
     "image": "/images/blog/lichnyy-brend/lichnyy-brend-v-socsetyah.webp",
     "coverImage": "/images/blog/lichnyy-brend/lichnyy-brend-v-socsetyah.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "lichnyy-sayt-eksperta",
@@ -869,7 +1025,9 @@ export const articles = [
     "date": "2026-05-02",
     "image": "/images/blog/lichnyy-brend/lichnyy-sayt-eksperta.webp",
     "coverImage": "/images/blog/lichnyy-brend/lichnyy-sayt-eksperta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ekspert-v-niche",
@@ -880,7 +1038,9 @@ export const articles = [
     "date": "2026-04-24",
     "image": "/images/blog/lichnyy-brend/ekspert-v-niche.webp",
     "coverImage": "/images/blog/lichnyy-brend/ekspert-v-niche.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "lichnyy-brend-dlya-naemnika",
@@ -891,7 +1051,9 @@ export const articles = [
     "date": "2026-04-24",
     "image": "/images/blog/lichnyy-brend/lichnyy-brend-dlya-naemnika.webp",
     "coverImage": "/images/blog/lichnyy-brend/lichnyy-brend-dlya-naemnika.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "tsena-eksperta",
@@ -902,7 +1064,9 @@ export const articles = [
     "date": "2026-04-24",
     "image": "/images/blog/lichnyy-brend/tsena-eksperta.webp",
     "coverImage": "/images/blog/lichnyy-brend/tsena-eksperta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "doveriye-auditorii",
@@ -913,7 +1077,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/lichnyy-brend/doveriye-auditorii.webp",
     "coverImage": "/images/blog/lichnyy-brend/doveriye-auditorii.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "lichnyy-brend-v-b2b",
@@ -924,7 +1090,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/lichnyy-brend/lichnyy-brend-v-b2b.webp",
     "coverImage": "/images/blog/lichnyy-brend/lichnyy-brend-v-b2b.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-kontent-marketing",
@@ -935,7 +1103,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/kontent-marketing/chto-takoe-kontent-marketing.webp",
     "coverImage": "/images/blog/kontent-marketing/chto-takoe-kontent-marketing.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "strategiya-kontent-marketinga",
@@ -946,7 +1116,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/kontent-marketing/strategiya-kontent-marketinga.webp",
     "coverImage": "/images/blog/kontent-marketing/strategiya-kontent-marketinga.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kontent-marketing-dlya-privlecheniya-klientov",
@@ -957,7 +1129,9 @@ export const articles = [
     "date": "2026-03-14",
     "image": "/images/blog/kontent-marketing/kontent-marketing-dlya-privlecheniya-klientov.webp",
     "coverImage": "/images/blog/kontent-marketing/kontent-marketing-dlya-privlecheniya-klientov.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-pisat-stati",
@@ -968,7 +1142,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/kak-pisat-stati.webp",
     "coverImage": "/images/blog/kontent-marketing/kak-pisat-stati.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "videomarketing",
@@ -979,7 +1155,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/videomarketing.webp",
     "coverImage": "/images/blog/kontent-marketing/videomarketing.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kopyrayting",
@@ -990,7 +1168,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/kopyrayting.webp",
     "coverImage": "/images/blog/kontent-marketing/kopyrayting.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kontent-dlya-b2b",
@@ -1001,7 +1181,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/kontent-dlya-b2b.webp",
     "coverImage": "/images/blog/kontent-marketing/kontent-dlya-b2b.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-vesti-blog",
@@ -1012,7 +1194,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/kak-vesti-blog.webp",
     "coverImage": "/images/blog/kontent-marketing/kak-vesti-blog.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "infografika",
@@ -1023,7 +1207,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/infografika.webp",
     "coverImage": "/images/blog/kontent-marketing/infografika.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "repurposing-kontenta",
@@ -1034,7 +1220,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/repurposing-kontenta.webp",
     "coverImage": "/images/blog/kontent-marketing/repurposing-kontenta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kontent-dlya-ekspertov",
@@ -1045,7 +1233,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/kontent-dlya-ekspertov.webp",
     "coverImage": "/images/blog/kontent-marketing/kontent-dlya-ekspertov.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "obnovlenie-staryh-statey",
@@ -1056,7 +1246,9 @@ export const articles = [
     "date": "2026-04-25",
     "image": "/images/blog/kontent-marketing/obnovlenie-staryh-statey.webp",
     "coverImage": "/images/blog/kontent-marketing/obnovlenie-staryh-statey.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-networking",
@@ -1067,7 +1259,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/networking/chto-takoe-networking.webp",
     "coverImage": "/images/blog/networking/chto-takoe-networking.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-razvit-set-kontaktov",
@@ -1078,7 +1272,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/networking/kak-razvit-set-kontaktov.webp",
     "coverImage": "/images/blog/networking/kak-razvit-set-kontaktov.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "networking-dlya-biznesa",
@@ -1089,7 +1285,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/networking/networking-dlya-biznesa.webp",
     "coverImage": "/images/blog/networking/networking-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "mastermaynd-gruppa-chto-eto-i-kak-sozdat",
@@ -1100,7 +1298,9 @@ export const articles = [
     "date": "2026-11-16",
     "image": "/images/blog/networking/mastermaynd-gruppa-chto-eto-i-kak-sozdat.webp",
     "coverImage": "/images/blog/networking/mastermaynd-gruppa-chto-eto-i-kak-sozdat.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum",
@@ -1111,7 +1311,9 @@ export const articles = [
     "date": "2026-11-16",
     "image": "/images/blog/networking/delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum.webp",
     "coverImage": "/images/blog/networking/delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-chat-bot",
@@ -1122,7 +1324,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/chat-boty/chto-takoe-chat-bot.webp",
     "coverImage": "/images/blog/chat-boty/chto-takoe-chat-bot.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chat-bot-dlya-biznesa",
@@ -1133,7 +1337,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/chat-boty/chat-bot-dlya-biznesa.webp",
     "coverImage": "/images/blog/chat-boty/chat-bot-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chat-bot-v-telegram",
@@ -1144,7 +1350,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/chat-boty/chat-bot-v-telegram.webp",
     "coverImage": "/images/blog/chat-boty/chat-bot-v-telegram.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chat-bot-vkontakte",
@@ -1155,7 +1363,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/chat-boty/chat-bot-vkontakte.webp",
     "coverImage": "/images/blog/chat-boty/chat-bot-vkontakte.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chat-bot-v-max",
@@ -1166,7 +1376,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/chat-boty/chat-bot-v-max.webp",
     "coverImage": "/images/blog/chat-boty/chat-bot-v-max.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-sozdat-sajt-samostoyatelno",
@@ -1177,7 +1389,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/sozdanie-saytov/kak-sozdat-sajt-samostoyatelno.webp",
     "coverImage": "/images/blog/sozdanie-saytov/kak-sozdat-sajt-samostoyatelno.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "skolko-stoit-sozdat-sajt",
@@ -1188,7 +1402,9 @@ export const articles = [
     "date": "2026-12-11",
     "image": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-2026.webp",
     "coverImage": "/images/blog/sozdanie-saytov/skolko-stoit-sozdat-sajt-2026.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "platformy-dlya-sozdaniya-saytov-sravnenie",
@@ -1199,7 +1415,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-sravnenie.webp",
     "coverImage": "/images/blog/sozdanie-saytov/platformy-dlya-sozdaniya-saytov-sravnenie.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "chto-takoe-cms",
@@ -1210,7 +1428,9 @@ export const articles = [
     "date": "2026-04-13",
     "image": "/images/blog/sozdanie-saytov/chto-takoe-cms.webp",
     "coverImage": "/images/blog/sozdanie-saytov/chto-takoe-cms.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 676
   },
   {
     "slug": "kak-vesti-telegram-kanal",
@@ -1221,7 +1441,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/telegram-marketing/kak-vesti-telegram-kanal.webp",
     "coverImage": "/images/blog/telegram-marketing/kak-vesti-telegram-kanal.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prodvizhenie-v-telegram",
@@ -1232,7 +1454,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/telegram-marketing/prodvizhenie-v-telegram.webp",
     "coverImage": "/images/blog/telegram-marketing/prodvizhenie-v-telegram.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "telegram-kanal-dlya-biznesa",
@@ -1243,7 +1467,9 @@ export const articles = [
     "date": "2026-03-15",
     "image": "/images/blog/telegram-marketing/telegram-kanal-dlya-biznesa.webp",
     "coverImage": "/images/blog/telegram-marketing/telegram-kanal-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-seo",
@@ -1254,7 +1480,9 @@ export const articles = [
     "date": "2026-03-16",
     "image": "/images/blog/seo/chto-takoe-seo.webp",
     "coverImage": "/images/blog/seo/chto-takoe-seo.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "seo-dlya-biznesa",
@@ -1265,7 +1493,9 @@ export const articles = [
     "date": "2026-03-16",
     "image": "/images/blog/seo/seo-dlya-biznesa.webp",
     "coverImage": "/images/blog/seo/seo-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prodvizhenie-sayta-v-yandex",
@@ -1276,7 +1506,9 @@ export const articles = [
     "date": "2026-03-16",
     "image": "/images/blog/seo/prodvizhenie-sayta-v-yandex.webp",
     "coverImage": "/images/blog/seo/prodvizhenie-sayta-v-yandex.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-prodat-svoi-uslugi",
@@ -1287,7 +1519,9 @@ export const articles = [
     "date": "2026-03-16",
     "image": "/images/blog/monetizatsiya-ekspertnosti/kak-prodat-svoi-uslugi.webp",
     "coverImage": "/images/blog/monetizatsiya-ekspertnosti/kak-prodat-svoi-uslugi.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-sozdat-onlayn-kurs",
@@ -1298,7 +1532,9 @@ export const articles = [
     "date": "2026-03-16",
     "image": "/images/blog/monetizatsiya-ekspertnosti/kak-sozdat-onlayn-kurs.webp",
     "coverImage": "/images/blog/monetizatsiya-ekspertnosti/kak-sozdat-onlayn-kurs.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "konsalting-s-nulya",
@@ -1309,7 +1545,9 @@ export const articles = [
     "date": "2026-03-16",
     "image": "/images/blog/monetizatsiya-ekspertnosti/konsalting-s-nulya.webp",
     "coverImage": "/images/blog/monetizatsiya-ekspertnosti/konsalting-s-nulya.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "smm-dlya-biznesa",
@@ -1320,7 +1558,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/smm/smm-dlya-biznesa.webp",
     "coverImage": "/images/blog/smm/smm-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prodvizhenie-v-vk",
@@ -1331,7 +1571,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/smm/prodvizhenie-v-vk.webp",
     "coverImage": "/images/blog/smm/prodvizhenie-v-vk.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kontent-dlya-socsetey",
@@ -1342,7 +1584,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/smm/kontent-dlya-socsetey.webp",
     "coverImage": "/images/blog/smm/kontent-dlya-socsetey.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-nocode",
@@ -1353,7 +1597,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/nocode/chto-takoe-nocode.webp",
     "coverImage": "/images/blog/nocode/chto-takoe-nocode.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "tilda-dlya-biznesa",
@@ -1364,7 +1610,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/nocode/tilda-dlya-biznesa.webp",
     "coverImage": "/images/blog/nocode/tilda-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "nocode-instrumenty",
@@ -1375,7 +1623,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/nocode/nocode-instrumenty.webp",
     "coverImage": "/images/blog/nocode/nocode-instrumenty.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-email-marketing",
@@ -1386,7 +1636,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/email-marketing/chto-takoe-email-marketing.webp",
     "coverImage": "/images/blog/email-marketing/chto-takoe-email-marketing.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-sobrat-bazu-podpischikov",
@@ -1397,7 +1649,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/email-marketing/kak-sobrat-bazu-podpischikov.webp",
     "coverImage": "/images/blog/email-marketing/kak-sobrat-bazu-podpischikov.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-napisat-pismo-dlya-rassylki",
@@ -1408,7 +1662,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/email-marketing/kak-napisat-pismo-dlya-rassylki.webp",
     "coverImage": "/images/blog/email-marketing/kak-napisat-pismo-dlya-rassylki.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-ux-ui",
@@ -1419,7 +1675,9 @@ export const articles = [
     "date": "2026-12-09",
     "image": "/images/blog/ux-ui/chto-takoe-ux-ui.webp",
     "coverImage": "/images/blog/ux-ui/chto-takoe-ux-ui.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "ux-dizayn-dlya-sayta",
@@ -1430,7 +1688,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/ux-ui/ux-dizayn-dlya-sayta.webp",
     "coverImage": "/images/blog/ux-ui/ux-dizayn-dlya-sayta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "prototip-sayta",
@@ -1441,7 +1701,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/ux-ui/prototip-sayta.webp",
     "coverImage": "/images/blog/ux-ui/prototip-sayta.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-agile-i-scrum",
@@ -1452,7 +1714,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/upravlenie-proektami/chto-takoe-agile-i-scrum.webp",
     "coverImage": "/images/blog/upravlenie-proektami/chto-takoe-agile-i-scrum.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "upravlenie-proektami",
@@ -1463,7 +1727,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/upravlenie-proektami/upravlenie-proektami.webp",
     "coverImage": "/images/blog/upravlenie-proektami/upravlenie-proektami.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "sistema-zadach",
@@ -1474,7 +1740,9 @@ export const articles = [
     "date": "2026-03-28",
     "image": "/images/blog/upravlenie-proektami/sistema-zadach.webp",
     "coverImage": "/images/blog/upravlenie-proektami/sistema-zadach.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "veb-analitika",
@@ -1485,7 +1753,9 @@ export const articles = [
     "date": "2026-03-30",
     "image": "/images/blog/analitika/veb-analitika.webp",
     "coverImage": "/images/blog/analitika/veb-analitika.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "klyuchevye-metriki-biznesa",
@@ -1496,7 +1766,9 @@ export const articles = [
     "date": "2026-03-30",
     "image": "/images/blog/analitika/klyuchevye-metriki-biznesa.webp",
     "coverImage": "/images/blog/analitika/klyuchevye-metriki-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "produktovaya-analitika",
@@ -1507,7 +1779,9 @@ export const articles = [
     "date": "2026-03-30",
     "image": "/images/blog/analitika/produktovaya-analitika.webp",
     "coverImage": "/images/blog/analitika/produktovaya-analitika.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "chto-takoe-kontekstnaya-reklama",
@@ -1518,7 +1792,9 @@ export const articles = [
     "date": "2026-03-31",
     "image": "/images/blog/kontekstnaya-reklama/chto-takoe-kontekstnaya-reklama.webp",
     "coverImage": "/images/blog/kontekstnaya-reklama/chto-takoe-kontekstnaya-reklama.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "yandex-direct-dlya-biznesa",
@@ -1529,7 +1805,9 @@ export const articles = [
     "date": "2026-03-31",
     "image": "/images/blog/kontekstnaya-reklama/yandex-direct-dlya-biznesa.webp",
     "coverImage": "/images/blog/kontekstnaya-reklama/yandex-direct-dlya-biznesa.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   },
   {
     "slug": "kak-zapustit-reklamu-samostoyatelno",
@@ -1540,7 +1818,9 @@ export const articles = [
     "date": "2026-03-31",
     "image": "/images/blog/kontekstnaya-reklama/kak-zapustit-reklamu-samostoyatelno.webp",
     "coverImage": "/images/blog/kontekstnaya-reklama/kak-zapustit-reklamu-samostoyatelno.webp",
-    "imageAlt": null
+    "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
   }
 ]
 
@@ -1588,7 +1868,7 @@ export const clusterColors = {
   "kontekstnaya-reklama": "red"
 }
 
-export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":5,"skolko-stoit-sozdat-sajt":3,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":4,"tehnicheskoe-zadanie-na-razrabotku-sayta":6,"razrabotka-internet-magazina":3,"razrabotka-sayta-dlya-biznesa":2,"sozdanie-sayta-s-nulya":3,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-ip":3,"sozdanie-sayta-na-tilde":5,"platformy-dlya-sozdaniya-saytov":4,"sozdanie-sayta-wordpress":2,"chto-takoe-cms":2,"razrabotka-sayta-na-bitrikse":1,"sayt-dlya-usluug":1,"sayt-katalog":1,"chto-takoe-agile-i-scrum":6,"kak-vybrat-domen-i-hosting":3,"sozdanie-lendinga":1,"chto-takoe-nocode":6,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":3,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"skolko-stoit-sozdat-sayt":1,"platformy-dlya-sozdaniya-saytov-sravnenie":1,"kak-sozdat-sajt-samostoyatelno":2,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":3,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":2,"api-razrabotka":3,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":7,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"lichnyy-brend-v-b2b":3,"avtomatizatsiya-biznesa-ii":1,"upakovka-lichnogo-brenda":3,"chto-takoe-lichnyy-brend":2,"kak-sozdat-lichnyy-brend":2,"kak-prodat-svoi-uslugi":9,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":2,"chto-takoe-kontent-marketing":2,"strategiya-kontent-marketinga":2,"kontent-dlya-ekspertov":2,"kontent-dlya-b2b":1,"kopyrayting":1,"kak-razvit-set-kontaktov":4,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":3,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-v-telegram":2,"chat-bot-vkontakte":3,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":3,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"obnovlenie-staryh-statey":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"lichnyy-brend-v-socsetyah":1,"veb-analitika":1,"smm-dlya-biznesa":1,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1,"klyuchevye-metriki-biznesa":1,"produktovaya-analitika":1,"yandex-direct-dlya-biznesa":1}
+export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":5,"skolko-stoit-sozdat-sajt":4,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":4,"tehnicheskoe-zadanie-na-razrabotku-sayta":6,"razrabotka-internet-magazina":3,"razrabotka-sayta-dlya-biznesa":2,"sozdanie-sayta-s-nulya":3,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-ip":3,"sozdanie-sayta-na-tilde":5,"platformy-dlya-sozdaniya-saytov":4,"sozdanie-sayta-wordpress":3,"chto-takoe-cms":2,"razrabotka-sayta-na-bitrikse":1,"sayt-dlya-usluug":1,"sayt-katalog":1,"chto-takoe-agile-i-scrum":6,"kak-vybrat-domen-i-hosting":3,"sozdanie-lendinga":1,"chto-takoe-nocode":6,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":3,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"skolko-stoit-sozdat-sayt":1,"platformy-dlya-sozdaniya-saytov-sravnenie":1,"kak-sozdat-sajt-samostoyatelno":2,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":3,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":2,"api-razrabotka":3,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":7,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"lichnyy-brend-v-b2b":3,"avtomatizatsiya-biznesa-ii":1,"upakovka-lichnogo-brenda":3,"chto-takoe-lichnyy-brend":2,"kak-sozdat-lichnyy-brend":2,"kak-prodat-svoi-uslugi":9,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":2,"chto-takoe-kontent-marketing":2,"strategiya-kontent-marketinga":2,"kontent-dlya-ekspertov":2,"kontent-dlya-b2b":1,"kopyrayting":1,"kak-razvit-set-kontaktov":4,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":3,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-v-telegram":2,"chat-bot-vkontakte":3,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":4,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"obnovlenie-staryh-statey":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"lichnyy-brend-v-socsetyah":1,"veb-analitika":1,"smm-dlya-biznesa":1,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1,"klyuchevye-metriki-biznesa":1,"produktovaya-analitika":1,"yandex-direct-dlya-biznesa":1,"kak-zapustit-reklamu-samostoyatelno":1}
 
 export function getArticleBySlug(slug) {
   return articles.find(a => a.slug === slug)

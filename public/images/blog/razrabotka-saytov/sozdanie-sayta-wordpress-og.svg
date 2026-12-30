@@ -29,11 +29,11 @@
   <!-- Заголовок (разбиваем на строки по 48 символов) -->
   
   <text x="600" y="320" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    Создание сайта на WordPress: от установки до
+    Создание сайта на WordPress с нуля в 2027:
   </text>
   
   <text x="600" y="380" font-family="Arial, Helvetica, sans-serif" font-size="44" font-weight="bold" fill="white" text-anchor="middle" filter="url(#shadow)">
-    запуска
+    пошаговая инструкция
   </text>
   
   

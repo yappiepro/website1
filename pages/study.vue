@@ -638,7 +638,7 @@ const faqs = ref([
 ])
 
 // Открытый элемент FAQ
-const openFaqIndex = ref(null)
+const openFaqIndex = ref<number | null>(null)
 
 function toggleFaq(index: number) {
   openFaqIndex.value = openFaqIndex.value === index ? null : index
@@ -926,6 +926,7 @@ function typeSystemTitle() {
   }
 
   const phrase = systemTitlePhrases[systemTitleIndex]
+  if (!phrase) return
 
   if (systemTitleCharIndex < phrase.text.length) {
     systemTitleText.value += phrase.text[systemTitleCharIndex]
@@ -986,6 +987,7 @@ function typeWriter() {
   }
 
   const phrase = typingPhrases.value[currentPhraseIndex.value]
+  if (!phrase) return
 
   if (phrase.isDelete) {
     if (currentText.value.length > 0) {
@@ -1032,7 +1034,7 @@ onMounted(() => {
   const observer = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting) {
-        const delay = parseInt(entry.target.style.getPropertyValue('--delay')) || 0
+        const delay = entry.target instanceof HTMLElement ? parseInt(entry.target.style.getPropertyValue('--delay')) || 0 : 0
         setTimeout(() => {
           entry.target.classList.add('visible')
         }, delay * 100)
@@ -1067,13 +1069,13 @@ onMounted(() => {
   }
 
   // Intersection Observer для запуска анимации слова "блог"
-  const blogWordObserver = new IntersectionObserver((entries) => {
+  blogWordObserver = new IntersectionObserver((entries) => {
     entries.forEach(entry => {
       if (entry.isIntersecting && !blogWordAnimated && systemTitleFinished.value) {
         blogWordAnimated = true
         // Запускаем анимацию слова "блог"
         startBlogWordAnimation()
-        blogWordObserver.disconnect()
+        blogWordObserver?.disconnect()
       }
     })
   }, { threshold: 0.5 })
@@ -1140,10 +1142,11 @@ useHead({
   ],
 })
 
+useHead({ meta: [{ name: 'keywords', content: 'тест позиционирования, личный бренд тест, позиционирование эксперта, аудит личного бренда, бесплатная диагностика' }] })
+
 useSeoMeta({
   title: 'Фокус — Тест на позиционирование личного бренда | Артём Селифанов',
   description: 'Пройдите бесплатный тест на позиционирование личного бренда. Узнайте свои сильные стороны и получите персональные рекомендации.',
-  keywords: 'тест позиционирования, личный бренд тест, позиционирование эксперта, аудит личного бренда, бесплатная диагностика',
   robots: 'index, follow',
   ogTitle: 'Фокус — Тест на позиционирование личного бренда',
   ogDescription: 'Пройдите бесплатный тест на позиционирование личного бренда и получите персональные рекомендации',

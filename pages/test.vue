@@ -1,6 +1,8 @@
 <script setup lang="ts">
 import { ref, computed, onMounted, onUnmounted } from 'vue'
+import { Menu, X } from 'lucide-vue-next'
 
+const isMobileMenuOpen = ref(false)
 const currentSlide = ref(0)
 const isAnimating = ref(false)
 const isLocked = ref(false) // Блокировка скролла для интерактивных карточек
@@ -34,18 +36,22 @@ onMounted(() => {
   let touchStartX = 0
   let touchStartY = 0
 
-  const container = document.querySelector('.slides-container')
+  const container = document.querySelector<HTMLElement>('.slides-container')
 
   const handleTouchStart = (e: TouchEvent) => {
-    touchStartX = e.touches[0].clientX
-    touchStartY = e.touches[0].clientY
+    const touch = e.touches[0]
+    if (!touch) return
+    touchStartX = touch.clientX
+    touchStartY = touch.clientY
   }
 
   const handleTouchMove = (e: TouchEvent) => {
     if (e.touches.length > 1) return
 
-    const touchEndX = e.touches[0].clientX
-    const touchEndY = e.touches[0].clientY
+    const touch = e.touches[0]
+    if (!touch) return
+    const touchEndX = touch.clientX
+    const touchEndY = touch.clientY
 
     const diffX = Math.abs(touchEndX - touchStartX)
     const diffY = Math.abs(touchEndY - touchStartY)
@@ -150,12 +156,12 @@ const quizQuestions = [
 ]
 
 const handleQuizAnswer = (answer: boolean) => {
-  if (quizAnswered.value) return
+  if (quizAnswered.value || !quizQuestions[currentQuestion.value]) return
 
   selectedAnswer.value = answer
   quizAnswered.value = true
 
-  const isCorrect = answer === quizQuestions[currentQuestion.value].correct
+  const isCorrect = answer === quizQuestions[currentQuestion.value]?.correct
   if (isCorrect) {
     quizScore.value++
   }
@@ -236,12 +242,12 @@ const temperatureClients = [
 ]
 
 const handleTempAnswer = (temp: 'cold' | 'warm' | 'hot') => {
-  if (game2Answered.value) return
+  if (game2Answered.value || !temperatureClients[game2Current.value]) return
   
   selectedTemp.value = temp
   game2Answered.value = true
   
-  const isCorrect = temp === temperatureClients[game2Current.value].correct
+  const isCorrect = temp === temperatureClients[game2Current.value]?.correct
   if (isCorrect) {
     game2Score.value++
   }
@@ -331,14 +337,14 @@ const submitChecklist = () => {
   checklistState.value = 'result' // Переключаем на результаты
   // Не разблокируем скролл — пользователь должен нажать кнопку «Дальше»
   // Подсчёт баллов: 1 балл за каждый правильный выбор (макс. 3)
-  const goodChoices = selectedChannels.value.filter(i => channels[i].isGood).length
+  const goodChoices = selectedChannels.value.filter(i => channels[i]?.isGood).length
   checklistScore.value = Math.min(goodChoices, 3) // Максимум 3 балла
 }
 
 const nextAfterChecklistResult = () => {
   checklistCompleted.value = true // Помечаем что чеклист завершён
   isLocked.value = false // Разблокируем скролл
-  const container = document.querySelector('.slides-container')
+  const container = document.querySelector<HTMLElement>('.slides-container')
   if (container) {
     container.scrollTo({
       top: container.clientHeight * 9, // Переход к карточке 10 (Ошибки + Квиз)
@@ -396,12 +402,12 @@ const mistakes = [
 ]
 
 const handleQuiz7Answer = (optionIndex: number) => {
-  if (quiz7Answered.value) return
+  if (quiz7Answered.value || !mistakes[quiz7Current.value]?.options[optionIndex]) return
   
   selectedQuiz7Answer.value = optionIndex
   quiz7Answered.value = true
   
-  const isCorrect = mistakes[quiz7Current.value].options[optionIndex].correct
+  const isCorrect = mistakes[quiz7Current.value]?.options[optionIndex]?.correct
   if (isCorrect) {
     quiz7Score.value++
   }
@@ -431,7 +437,7 @@ const startQuiz7 = () => {
 const nextAfterQuiz7 = () => {
   quiz7Completed.value = true // Помечаем что квиз завершён
   isLocked.value = false // Разблокируем скролл
-  const container = document.querySelector('.slides-container')
+  const container = document.querySelector<HTMLElement>('.slides-container')
   if (container) {
     container.scrollTo({
       top: container.clientHeight * 10, // Переход к карточке 11 (Финал)
@@ -519,7 +525,7 @@ const goToSlide = (index: number) => {
 const nextAfterQuiz = () => {
   quizCompleted.value = true // Помечаем что тест завершён
   isLocked.value = false // Разблокируем скролл
-  const container = document.querySelector('.slides-container')
+  const container = document.querySelector<HTMLElement>('.slides-container')
   if (container) {
     container.scrollTo({
       top: container.clientHeight * 5, // Переход к карточке 6 (3 типа аудитории)
@@ -531,7 +537,7 @@ const nextAfterQuiz = () => {
 const nextAfterGame = () => {
   game2Completed.value = true // Помечаем что игра завершена
   isLocked.value = false // Разблокируем скролл
-  const container = document.querySelector('.slides-container')
+  const container = document.querySelector<HTMLElement>('.slides-container')
   if (container) {
     container.scrollTo({
       top: container.clientHeight * 7, // Переход к карточке 8 (Где искать ЦА - аккордеон)
@@ -670,7 +676,7 @@ useSeoMeta({
             <div class="quiz-progress">Вопрос {{ currentQuestion + 1 }}/5</div>
             
             <div class="question-card">
-              <p class="question-text">"{{ quizQuestions[currentQuestion].text }}"</p>
+              <p class="question-text">"{{ quizQuestions[currentQuestion]?.text }}"</p>
             </div>
 
             <div class="answer-buttons">
@@ -678,8 +684,8 @@ useSeoMeta({
                 class="btn-answer btn-true" 
                 :class="{ 
                   selected: selectedAnswer === true,
-                  correct: quizAnswered && quizQuestions[currentQuestion].correct === true,
-                  wrong: quizAnswered && selectedAnswer === true && quizQuestions[currentQuestion].correct === false
+                  correct: quizAnswered && quizQuestions[currentQuestion]?.correct === true,
+                  wrong: quizAnswered && selectedAnswer === true && quizQuestions[currentQuestion]?.correct === false
                 }"
                 @click="handleQuizAnswer(true)"
                 :disabled="quizAnswered"
@@ -690,8 +696,8 @@ useSeoMeta({
                 class="btn-answer btn-false"
                 :class="{ 
                   selected: selectedAnswer === false,
-                  correct: quizAnswered && quizQuestions[currentQuestion].correct === false,
-                  wrong: quizAnswered && selectedAnswer === false && quizQuestions[currentQuestion].correct === true
+                  correct: quizAnswered && quizQuestions[currentQuestion]?.correct === false,
+                  wrong: quizAnswered && selectedAnswer === false && quizQuestions[currentQuestion]?.correct === true
                 }"
                 @click="handleQuizAnswer(false)"
                 :disabled="quizAnswered"
@@ -700,8 +706,8 @@ useSeoMeta({
               </button>
             </div>
 
-            <div v-if="quizAnswered" class="explanation-box" :class="selectedAnswer === quizQuestions[currentQuestion].correct ? 'correct' : 'wrong'">
-              {{ quizQuestions[currentQuestion].explanation }}
+            <div v-if="quizAnswered" class="explanation-box" :class="selectedAnswer === quizQuestions[currentQuestion]?.correct ? 'correct' : 'wrong'">
+              {{ quizQuestions[currentQuestion]?.explanation }}
             </div>
 
             <div class="quiz-score">Счёт: {{ quizScore }}/{{ currentQuestion + (quizAnswered ? 1 : 0) }} 🎯</div>
@@ -807,7 +813,7 @@ useSeoMeta({
             <div class="game-progress">Клиент {{ game2Current + 1 }}/6</div>
 
             <div class="client-card">
-              <p class="client-text">"{{ temperatureClients[game2Current].text }}"</p>
+              <p class="client-text">"{{ temperatureClients[game2Current]?.text }}"</p>
             </div>
 
             <div class="temp-buttons">
@@ -815,8 +821,8 @@ useSeoMeta({
                 class="btn-temp btn-cold"
                 :class="{
                   selected: selectedTemp === 'cold',
-                  correct: game2Answered && temperatureClients[game2Current].correct === 'cold',
-                  wrong: game2Answered && selectedTemp === 'cold' && temperatureClients[game2Current].correct !== 'cold'
+                  correct: game2Answered && temperatureClients[game2Current]?.correct === 'cold',
+                  wrong: game2Answered && selectedTemp === 'cold' && temperatureClients[game2Current]?.correct !== 'cold'
                 }"
                 @click="handleTempAnswer('cold')"
                 :disabled="game2Answered"
@@ -828,8 +834,8 @@ useSeoMeta({
                 class="btn-temp btn-warm"
                 :class="{
                   selected: selectedTemp === 'warm',
-                  correct: game2Answered && temperatureClients[game2Current].correct === 'warm',
-                  wrong: game2Answered && selectedTemp === 'warm' && temperatureClients[game2Current].correct !== 'warm'
+                  correct: game2Answered && temperatureClients[game2Current]?.correct === 'warm',
+                  wrong: game2Answered && selectedTemp === 'warm' && temperatureClients[game2Current]?.correct !== 'warm'
                 }"
                 @click="handleTempAnswer('warm')"
                 :disabled="game2Answered"
@@ -841,8 +847,8 @@ useSeoMeta({
                 class="btn-temp btn-hot"
                 :class="{
                   selected: selectedTemp === 'hot',
-                  correct: game2Answered && temperatureClients[game2Current].correct === 'hot',
-                  wrong: game2Answered && selectedTemp === 'hot' && temperatureClients[game2Current].correct !== 'hot'
+                  correct: game2Answered && temperatureClients[game2Current]?.correct === 'hot',
+                  wrong: game2Answered && selectedTemp === 'hot' && temperatureClients[game2Current]?.correct !== 'hot'
                 }"
                 @click="handleTempAnswer('hot')"
                 :disabled="game2Answered"
@@ -852,8 +858,8 @@ useSeoMeta({
               </button>
             </div>
 
-            <div v-if="game2Answered" class="game-explanation" :class="selectedTemp === temperatureClients[game2Current].correct ? 'correct' : 'wrong'">
-              {{ temperatureClients[game2Current].explanation }}
+            <div v-if="game2Answered" class="game-explanation" :class="selectedTemp === temperatureClients[game2Current]?.correct ? 'correct' : 'wrong'">
+              {{ temperatureClients[game2Current]?.explanation }}
             </div>
 
             <div class="game-score">Правильно: {{ game2Score }}/{{ game2Current + (game2Answered ? 1 : 0) }} 🎯</div>
@@ -992,7 +998,7 @@ useSeoMeta({
             </div>
 
             <div class="checklist-verdict">
-              {{ selectedChannels.filter(i => channels[i].isGood).length >= 3
+              {{ selectedChannels.filter(i => channels[i]?.isGood).length >= 3
                 ? '🔥 Отличный выбор! Ты знаешь, где живёт ЦА'
                 : '💡 Подумай: где люди пишут свои реальные проблемы?' }}
             </div>
@@ -1070,11 +1076,11 @@ useSeoMeta({
             <div class="quiz7-progress">Вопрос {{ quiz7Current + 1 }}/3</div>
 
             <div class="quiz7-description">
-              {{ mistakes[quiz7Current].description }}
+              {{ mistakes[quiz7Current]?.description }}
             </div>
 
             <div class="quiz7-options">
-              <button v-for="(option, idx) in mistakes[quiz7Current].options" :key="idx"
+              <button v-for="(option, idx) in mistakes[quiz7Current]?.options" :key="idx"
                       class="quiz7-option"
                       :class="{
                         selected: selectedQuiz7Answer === idx,
@@ -1087,8 +1093,8 @@ useSeoMeta({
               </button>
             </div>
 
-            <div v-if="quiz7Answered" class="quiz7-explanation" :class="selectedQuiz7Answer === mistakes[quiz7Current].options.find(o => o.correct)?.index ? 'correct' : 'wrong'">
-              {{ mistakes[quiz7Current].explanation }}
+            <div v-if="quiz7Answered" class="quiz7-explanation" :class="selectedQuiz7Answer !== null && mistakes[quiz7Current]?.options[selectedQuiz7Answer]?.correct ? 'correct' : 'wrong'">
+              {{ mistakes[quiz7Current]?.explanation }}
             </div>
 
             <div class="quiz7-score">Правильно: {{ quiz7Score }}/{{ quiz7Current + (quiz7Answered ? 1 : 0) }}</div>

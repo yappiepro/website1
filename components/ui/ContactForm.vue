@@ -1,382 +1,245 @@
-<template>
-  <div v-if="false" class="w-full">
-    <h3 class="text-base font-bold text-gray-900 mb-2 text-center">{{ sectionTitle }}</h3>
-    <p class="text-xs text-gray-600 mb-4 text-center">
-      {{ sectionDescription }}
-    </p>
+<script setup lang="ts">
+import { computed, reactive, ref } from 'vue'
+import { ArrowRight, ArrowUpRight, Check, CircleCheck, Mail, MessageCircle, Send } from 'lucide-vue-next'
 
-    <!-- Выбор услуги (облако тегов) -->
-    <div v-if="showServiceSelector" class="mb-4">
-      <label class="block text-xs font-medium text-gray-700 mb-2">Выберите услугу:</label>
-      <div class="flex flex-wrap gap-2">
-        <button
-          v-for="service in services"
-          :key="service.value"
-          type="button"
-          :class="[
-            'px-3 py-1.5 text-xs rounded-lg border transition-all',
-            form.service === service.value
-              ? 'bg-purple-600 text-white border-purple-600'
-              : 'bg-gray-50 text-gray-700 border-gray-200 hover:border-purple-300 hover:bg-purple-50',
-          ]"
-          @click="selectService(service.value)"
-        >
-          {{ service.label }}
-        </button>
-      </div>
-    </div>
+defineProps<{ telegramUrl: string; maxUrl: string }>()
 
-    <form class="space-y-3" @submit.prevent="handleSubmit">
-      <!-- Имя -->
-      <div class="space-y-1">
-        <label for="name" class="block text-xs font-medium text-gray-700"> Имя * </label>
-        <input
-          id="name"
-          v-model="form.name"
-          type="text"
-          required
-          class="w-full px-2.5 py-2 text-sm rounded-lg border border-gray-300 bg-white text-gray-900 focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
-          placeholder="Иван Иванов"
-        />
-      </div>
-
-      <!-- Телефон с маской -->
-      <div class="space-y-1">
-        <label for="phone" class="block text-xs font-medium text-gray-700"> Телефон * </label>
-        <input
-          id="phone"
-          v-model="form.phone"
-          type="tel"
-          required
-          class="w-full px-2.5 py-2 text-sm rounded-lg border border-gray-300 bg-white text-gray-900 focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
-          placeholder="+7 (999) 000-00-00"
-          maxlength="18"
-          @input="formatPhone"
-        />
-      </div>
-
-      <!-- Email -->
-      <div class="space-y-1">
-        <label for="email" class="block text-xs font-medium text-gray-700"> Email </label>
-        <input
-          id="email"
-          v-model="form.email"
-          type="email"
-          class="w-full px-2.5 py-2 text-sm rounded-lg border border-gray-300 bg-white text-gray-900 focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
-          placeholder="email@example.com"
-        />
-      </div>
-
-      <!-- Telegram -->
-      <div class="space-y-1">
-        <label for="telegram" class="block text-xs font-medium text-gray-700"> Telegram </label>
-        <input
-          id="telegram"
-          v-model="form.telegram"
-          type="text"
-          class="w-full px-2.5 py-2 text-sm rounded-lg border border-gray-300 bg-white text-gray-900 focus:ring-2 focus:ring-purple-600 focus:border-transparent transition-all"
-          placeholder="@username"
-        />
-      </div>
-
-      <!-- Чекбоксы согласия -->
-      <div class="space-y-2 pt-3 border-t border-gray-200">
-        <div class="flex items-start gap-2">
-          <input
-            id="consent-policy"
-            v-model="form.consentPolicy"
-            type="checkbox"
-            class="shrink-0 w-4 h-4 text-purple-600 border-gray-300 rounded focus:ring-purple-600 mt-0.5"
-          />
-          <label for="consent-policy" class="text-xs text-gray-600 leading-tight">
-            Я ознакомился(-лась) и принимаю условия
-            <a href="/privacy/" target="_blank" class="text-purple-600 hover:underline"
-              >Политики конфиденциальности</a
-            >
-          </label>
-        </div>
-
-        <div class="flex items-start gap-2">
-          <input
-            id="consent-processing"
-            v-model="form.consentProcessing"
-            type="checkbox"
-            class="shrink-0 w-4 h-4 text-purple-600 border-gray-300 rounded focus:ring-purple-600 mt-0.5"
-          />
-          <label for="consent-processing" class="text-xs text-gray-600 leading-tight">
-            Даю согласие ИП Селифанову А. на обработку моих персональных данных (имя, email,
-            телефон) в целях обратной связи и оказания услуг
-          </label>
-        </div>
-      </div>
-
-      <!-- Кнопка -->
-      <button
-        type="submit"
-        :disabled="!isFormValid || isSubmitting"
-        class="w-full px-4 py-2.5 text-sm font-semibold text-white bg-gradient-to-r from-purple-600 to-violet-600 hover:from-purple-700 hover:to-violet-700 rounded-lg transition-all disabled:opacity-50 disabled:cursor-not-allowed disabled:transform-none transform hover:-translate-y-0.5 shadow-lg hover:shadow-xl mt-3"
-      >
-        {{ isSubmitting ? 'Отправка...' : 'Отправить' }}
-      </button>
-
-      <!-- Сообщение об успехе/ошибке -->
-      <div
-        v-if="status.message"
-        class="mt-2 p-2 rounded-lg text-xs"
-        :class="
-          status.type === 'success' ? 'bg-green-100 text-green-800' : 'bg-red-100 text-red-800'
-        "
-      >
-        {{ status.message }}
-      </div>
-    </form>
-  </div>
-</template>
-
-<script setup>
-import { ref, computed, onMounted, onUnmounted, watch } from 'vue'
-import { useRoute } from 'vue-router'
-import { submitContactFormWithNotification } from '~/composables/useTelegramNotification'
-
-const props = defineProps({
-  defaultSource: {
-    type: String,
-    default: '', // Можно передать источник из родителя
-  },
-  sectionTitle: {
-    type: String,
-    default: 'Онлайн запись',
-  },
-  sectionDescription: {
-    type: String,
-    default: 'Заполните форму и я свяжусь с вами в течение 24 часов',
-  },
-  showServiceSelector: {
-    type: Boolean,
-    default: true, // Показывать выбор услуги по умолчанию
-  },
-  selectedService: {
-    type: String,
-    default: '', // Можно передать выбранную услугу из родителя
-  },
-})
-
-const route = useRoute()
-
-// Услуги для выбора (из блока услуг на главной)
-const services = [
-  { label: 'Диагностика', value: 'Диагностика' },
-  { label: 'Консультация', value: 'Консультация' },
-  { label: 'Менторство', value: 'Менторство' },
+const channels = [
+  { label: 'Telegram', icon: Send },
+  { label: 'MAX', icon: MessageCircle },
+  { label: 'Email', icon: Mail },
 ]
-
-const form = ref({
-  name: '',
-  phone: '',
-  email: '',
-  telegram: '',
-  service: '', // Выбранная услуга
-  source: props.defaultSource || '', // Скрытое поле - источник заявки
-  consentPolicy: false,
-  consentProcessing: false,
+const services = [
+  'Комплексный маркетинг', 'Создание сайта', 'SEO', 'Яндекс Директ',
+  'Реклама ВКонтакте', 'Контент и соцсети', 'Чат-боты и автоматизация',
+]
+const form = reactive({
+  name: '', phone: '', channel: 'Telegram', email: '', services: [] as string[], website: '', consent: false,
 })
+const byEmail = computed(() => form.channel === 'Email')
+const { status, errorMessage, isLoading, markInteraction, submit } = useFormSubmit()
+const validation = ref('')
+const reply = ref('')
 
-const isSubmitting = ref(false)
-const status = ref({ message: '', type: '' })
-
-// Функция выбора услуги
-function selectService(serviceValue) {
-  form.value.service = serviceValue
-}
-
-// Функция для выбора услуги из hash URL
-function selectServiceFromHash() {
-  if (typeof window !== 'undefined') {
-    const hash = window.location.hash
-    const urlParams = new URLSearchParams(hash.substring(1))
-    const serviceFromHash = urlParams.get('service')
-
-    if (serviceFromHash && services.some((s) => s.value === serviceFromHash)) {
-      form.value.service = serviceFromHash
-      // Плавная прокрутка к форме
-      setTimeout(() => {
-        const formElement = document.getElementById('contact')
-        if (formElement) {
-          formElement.scrollIntoView({ behavior: 'smooth', block: 'start' })
-        }
-      }, 100)
-    }
-  }
-}
-
-// Валидация формы - имя, телефон и согласие обязательны
-const isFormValid = computed(() => {
-  return (
-    form.value.name.trim() !== '' &&
-    form.value.phone.trim() !== '' &&
-    form.value.consentPolicy &&
-    form.value.consentProcessing
-  )
-})
-
-// Определяем источник заявки и услугу при загрузке
-onMounted(() => {
-  // Если источник передан из родителя - используем его
-  if (props.defaultSource) {
-    form.value.source = props.defaultSource
-  } else {
-    // Иначе определяем по маршруту
-    const path = route.path
-    const pageNames = {
-      '/': 'Главная страница',
-      '/consultation/': 'Консультация',
-      '/mentorship/': 'Менторство',
-      '/yappie/': 'Веб-разработка',
-      '/networking/': 'Нетворкинг',
-      '/business/': 'Бизнес-сетка',
-      '/study/': 'Обучение',
-      '/blog/': 'Блог',
-    }
-
-    form.value.source = pageNames[path] || `Страница: ${path}`
-  }
-
-  // Проверяем hash URL для выбора услуги
-  selectServiceFromHash()
-
-  // Слушаем изменения hash
-  window.addEventListener('hashchange', selectServiceFromHash)
-})
-
-// Очищаем слушатель при размонтировании
-onUnmounted(() => {
-  window.removeEventListener('hashchange', selectServiceFromHash)
-})
-
-// Следим за изменением selectedService prop
-watch(
-  () => props.selectedService,
-  (newService) => {
-    if (newService && services.some((s) => s.value === newService)) {
-      form.value.service = newService
-    }
-  },
-  { immediate: true }
-)
-
-// Форматирование телефона по маске +7 (XXX) XXX-XX-XX или 8 (XXX) XXX-XX-XX
-function formatPhone(event) {
-  let value = event.target.value.replace(/\D/g, '')
-
-  if (value.length === 0) {
-    form.value.phone = ''
-    return
-  }
-
-  // Если начинается с 8, оставляем 8
-  // Если начинается с 7, оставляем 7
-  // Если с другого, добавляем 7
-
-  // Ограничиваем длину (11 цифр для полного номера)
-  if (value.length > 11) {
-    value = value.slice(0, 11)
-  }
-
-  // Определяем префикс
-  let prefix = ''
-  let startIndex = 0
-
-  if (value[0] === '8') {
-    prefix = '8'
-    startIndex = 1
-  } else if (value[0] === '7') {
-    prefix = '+7'
-    startIndex = 1
-  } else {
-    // Если ввели без префикса, считаем что это +7
-    prefix = '+7'
-    startIndex = 0
-  }
-
-  // Форматируем остальную часть
-  let formatted = prefix
-  const digits = value.slice(startIndex)
-
-  if (digits.length > 0) {
-    formatted += ' (' + digits.slice(0, 3)
-  }
-  if (digits.length > 3) {
-    formatted += ') ' + digits.slice(3, 6)
-  }
-  if (digits.length > 6) {
-    formatted += '-' + digits.slice(6, 8)
-  }
-  if (digits.length > 8) {
-    formatted += '-' + digits.slice(8, 10)
-  }
-
-  form.value.phone = formatted
+function clearError() {
+  validation.value = ''
+  if (status.value === 'error') status.value = 'idle'
 }
 
 async function handleSubmit() {
-  if (!isFormValid.value) {
-    status.value = {
-      message: 'Пожалуйста, заполните имя и телефон, а также примите согласие',
-      type: 'error',
-    }
-    console.error('Form validation failed:', {
-      name: form.value.name,
-      phone: form.value.phone,
-      consentPolicy: form.value.consentPolicy,
-      consentProcessing: form.value.consentProcessing,
-    })
+  if (isLoading.value) return
+  const phone = form.phone.trim()
+  const digits = phone.replace(/\D/g, '')
+  if (!form.name.trim() || !form.consent) {
+    validation.value = 'Укажите, как к вам обращаться, и подтвердите согласие.'
     return
   }
-
-  isSubmitting.value = true
-  status.value = { message: '', type: '' }
-
-  try {
-    // Используем новую функцию с уведомлением в Telegram
-    const result = await submitContactFormWithNotification({
-      name: form.value.name,
-      phone: form.value.phone,
-      email: form.value.email,
-      telegram: form.value.telegram,
-      service: form.value.service, // Добавляем услугу
-      source: form.value.source,
-    })
-
-    if (result.success) {
-      status.value = { message: '✅ Спасибо! Я свяжусь с вами в ближайшее время', type: 'success' }
-
-      // Очистить форму (кроме source)
-      form.value = {
-        name: '',
-        phone: '',
-        email: '',
-        telegram: '',
-        service: '', // Очищаем услугу
-        source: form.value.source, // Сохраняем источник
-        consentPolicy: false,
-        consentProcessing: false,
-      }
-
-      // Скрыть сообщение через 5 секунд
-      setTimeout(() => {
-        status.value = { message: '', type: '' }
-      }, 5000)
-    } else {
-      throw new Error(result.error)
-    }
-  } catch (error) {
-    console.error('Ошибка отправки формы:', error)
-    status.value = {
-      message: '❌ Произошла ошибка. Попробуйте позже или напишите напрямую в Telegram',
-      type: 'error',
-    }
-  } finally {
-    isSubmitting.value = false
+  if (!/^\+?[\d\s()–-]+$/.test(phone) || digits.length < 7 || digits.length > 15) {
+    validation.value = 'Проверьте номер телефона и укажите его с кодом страны.'
+    return
   }
+  if (byEmail.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
+    validation.value = 'Проверьте адрес электронной почты.'
+    return
+  }
+  if (!form.services.length) {
+    validation.value = 'Выберите хотя бы одну услугу.'
+    return
+  }
+  validation.value = ''
+  reply.value = byEmail.value ? 'Я напишу вам на почту.' : `Я напишу вам в ${form.channel}.`
+  await submit({
+    name: form.name.trim(),
+    contact: phone,
+    message: [
+      `Связаться через: ${form.channel}`,
+      ...(byEmail.value ? [`Email: ${form.email.trim()}`] : []),
+      `Услуги: ${form.services.join(', ')}`,
+    ].join('\n'),
+    website: form.website,
+  })
 }
 </script>
+
+<template>
+  <section class="enquiry">
+    <div class="intro-copy">
+      <h2>Обсудим ваш проект?</h2>
+      <p>Выберите, что вас интересует. Я свяжусь с вами, чтобы обсудить задачу, сроки и бюджет.</p>
+      <svg class="sketch" viewBox="0 0 220 84" fill="none" aria-hidden="true">
+        <path d="M5 9C33 62 107 75 119 35C128 3 63 18 98 50C119 70 170 66 212 32M180 31Q201 30 214 29Q208 43 201 59" stroke="currentColor" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round" />
+      </svg>
+    </div>
+    <div class="sheet">
+      <div v-if="status === 'success'" class="confirmation" role="status">
+        <CircleCheck :size="44" aria-hidden="true" />
+        <h3>Спасибо за заявку!</h3>
+        <p>{{ reply }}</p>
+      </div>
+      <form v-else aria-label="Заявка на услуги" :aria-busy="isLoading"
+        @submit.prevent="handleSubmit" @focusin="markInteraction" @keydown="markInteraction"
+        @pointerdown="markInteraction" @input="clearError">
+        <fieldset :disabled="isLoading" class="fields">
+          <div class="pair">
+            <label class="field">Как к вам обращаться?
+              <input v-model="form.name" name="name" autocomplete="name" placeholder="Имя и фамилия" required maxlength="150" />
+            </label>
+            <label class="field">Номер телефона
+              <input v-model="form.phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" required maxlength="26" />
+            </label>
+          </div>
+          <fieldset>
+            <legend>Как удобнее связаться?</legend>
+            <div class="channels">
+              <label v-for="channel in channels" :key="channel.label" class="option">
+                <input v-model="form.channel" name="channel" type="radio" :value="channel.label" />
+                <span><component :is="channel.icon" :size="17" aria-hidden="true" />{{ channel.label }}</span>
+              </label>
+            </div>
+          </fieldset>
+          <label v-if="byEmail" class="field">Электронная почта
+            <input v-model="form.email" type="email" name="email" autocomplete="email" placeholder="name@example.ru" maxlength="254" required />
+          </label>
+          <fieldset>
+            <legend>Что вас интересует? <small>Можно выбрать несколько</small></legend>
+            <div class="interests">
+              <label v-for="service in services" :key="service" class="option">
+                <input v-model="form.services" type="checkbox" name="services" :value="service" />
+                <span><Check v-if="form.services.includes(service)" :size="15" aria-hidden="true" />{{ service }}</span>
+              </label>
+            </div>
+          </fieldset>
+          <input v-model="form.website" class="trap" aria-hidden="true" name="website" tabindex="-1" autocomplete="off" />
+          <label class="consent">
+            <input v-model="form.consent" type="checkbox" required />
+            <span>Даю согласие на обработку персональных данных в соответствии с
+              <a href="/privacy/" target="_blank" rel="noopener noreferrer">политикой конфиденциальности</a></span>
+          </label>
+          <p v-if="validation || status === 'error'" class="error" role="alert">{{ validation || errorMessage }}</p>
+          <button type="submit" :disabled="isLoading">
+            {{ isLoading ? 'Отправляю…' : 'Отправить заявку' }} <ArrowRight :size="20" aria-hidden="true" />
+          </button>
+        </fieldset>
+      </form>
+    </div>
+    <div class="direct">
+      <p>Или напишите мне напрямую</p>
+      <div>
+        <a :href="telegramUrl">Telegram <ArrowUpRight :size="17" aria-hidden="true" /></a>
+        <a :href="maxUrl">MAX <ArrowUpRight :size="17" aria-hidden="true" /></a>
+      </div>
+    </div>
+  </section>
+</template>
+
+<style scoped>
+.enquiry {
+  --orange: #d44100;
+  --black: #171715;
+  display: grid;
+  grid-template-columns: minmax(0, 0.78fr) minmax(0, 1.22fr);
+  grid-template-rows: 1fr auto;
+  gap: 30px clamp(24px, 4vw, 58px);
+  width: min(1180px, 100%);
+  margin: 0 auto 60px;
+  padding: clamp(24px, 3.4vw, 44px);
+  border-radius: 24px;
+  background: var(--orange);
+  color: #fff;
+  text-align: left;
+  font: 16px/1.45 Manrope, Arial, sans-serif;
+  scroll-margin-top: 90px;
+}
+.intro-copy h2 {
+  margin: 6px 0 20px;
+  font-size: clamp(42px, 4.65vw, 66px);
+  letter-spacing: -.055em;
+  line-height: 1.03;
+  font-weight: 800;
+  text-wrap: balance;
+}
+.enquiry p { margin: 0 }
+:global(.service-guide) .enquiry .intro-copy h2 { margin: 6px 0 20px; font-size: clamp(42px, 4.65vw, 66px); line-height: 1.03 }
+:global(.service-guide) .enquiry .intro-copy p { font-size: clamp(16px, 1.35vw, 19px); line-height: 1.55 }
+.intro-copy p { max-width: 35ch; font-size: clamp(16px, 1.35vw, 19px); line-height: 1.55; text-wrap: pretty }
+.sketch { display: block; width: 48%; margin: 8% 2% 0 auto; transform: rotate(7deg) }
+.direct p { font-size: 15px; font-weight: 600 }
+.direct div { display: flex; gap: 10px; margin-top: 13px }
+.direct a, .fields button {
+  display: inline-flex; align-items: center; justify-content: center; gap: 9px;
+  border-radius: 30px; padding: 12px 20px; font-size: 15px; font-weight: 700;
+}
+.direct a { color: white; text-decoration: none; border: 1px solid #ffffffab }
+.direct a:hover { background: white; color: var(--black) }
+.sheet {
+  grid-area: 1 / 2 / 3 / 3; min-width: 0; align-self: stretch; background: white;
+  color: var(--black); border-radius: 18px; padding: clamp(22px, 2.4vw, 34px);
+}
+fieldset { min-width: 0; padding: 0; margin: 0; border: 0 }
+.fields { display: grid; gap: 21px }
+.field, legend { font-size: 15px; font-weight: 750; letter-spacing: -.02em }
+legend { margin-bottom: 9px; padding: 0 }
+legend small { display: inline-block; font-size: 12px; color: #696964; font-weight: 500; margin-left: 6px; letter-spacing: 0 }
+.pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px }
+.field { display: grid; gap: 8px; min-width: 0 }
+.field input {
+  background: #fff; padding: 12px 14px; width: 100%; min-width: 0; border: 1px solid #c9c9c4;
+  border-radius: 10px; font: 500 16px/1.4 Manrope, Arial, sans-serif; letter-spacing: normal;
+}
+.field input::placeholder { color: #777771 }
+.channels { display: grid; grid-template-columns: 1.2fr 1fr 1fr; gap: 4px; background: #f2f2ef; padding: 4px; border-radius: 13px }
+.option { position: relative; cursor: pointer }
+.option input { position: absolute; inset: 0; opacity: 0; width: 100%; height: 100%; cursor: inherit; margin: 0 }
+.option span { display: flex; align-items: center; justify-content: center; gap: 7px; font-weight: 650; font-size: 14px; letter-spacing: -.015em }
+.channels span { min-height: 42px; border-radius: 10px }
+.channels input:checked + span { background: var(--black); color: white }
+.interests { display: flex; flex-wrap: wrap; gap: 8px }
+.interests span { padding: 8px 14px; min-height: 40px; border-radius: 24px; border: 1px solid #d6d6d0; font-size: 13px }
+.interests input:checked + span { padding-inline: 5px; gap: 3px; border-color: var(--orange); background: #fff3ec; color: #aa3500 }
+.option input:focus-visible + span, .field input:focus, .sheet :is(button,a,.consent input):focus-visible {
+  outline: 2px solid var(--orange); outline-offset: 2px
+}
+.direct a:focus-visible { outline: 2px solid white; outline-offset: 3px }
+.consent { display: flex; align-items: flex-start; gap: 10px; color: #555550; font-size: 13px; cursor: pointer }
+.consent input { margin-top: 2px; width: 18px; height: 18px; accent-color: var(--orange); flex: none }
+.consent a { color: var(--black); text-decoration: underline; text-underline-offset: 3px }
+.fields button { background: var(--black); color: white; min-height: 54px; cursor: pointer; font-size: 16px }
+.fields button:disabled { opacity: .65; cursor: wait }
+.trap { position: absolute; left: -9999px; opacity: 0; pointer-events: none }
+.error { color: #ac2400; font-size: 14px }
+.confirmation { display: grid; align-content: center; justify-items: center; gap: 12px; height: 100%; min-height: 240px; text-align: center }
+.confirmation svg { color: var(--orange) }
+.confirmation h3 { font-size: 26px; font-weight: 800; letter-spacing: -.035em }
+@media (hover: hover) {
+  .interests .option:hover span { border-color: var(--orange) }
+  .channels .option:hover input:not(:checked) + span { background: #e5e5e0 }
+  .fields button:enabled:hover { background: var(--orange) }
+}
+@media (max-width: 1000px) {
+  .pair { grid-template-columns: 1fr }
+  .fields { gap: 17px }
+}
+@media (max-width: 800px) {
+  .enquiry { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto; gap: 22px; padding: 24px; margin-bottom: 36px }
+  .sheet { grid-area: auto }
+  .sketch { display: none }
+  .intro-copy h2, :global(.service-guide) .enquiry .intro-copy h2 { font-size: clamp(30px, 6vw, 42px); margin: 0 0 12px }
+  .intro-copy p { max-width: 48ch; font-size: 15px }
+  .direct { text-align: center }
+  .direct div { justify-content: center }
+}
+@media (max-width: 540px) {
+  .enquiry { padding: 22px 10px; gap: 18px; border-radius: 20px }
+  .intro-copy { padding: 0 8px }
+  .sheet { padding: 20px 14px; border-radius: 14px }
+  .channels span { font-size: 13px; gap: 5px }
+  .interests { gap: 6px }
+  .interests span { padding-block: 8px }
+  legend small { display: block; margin: 2px 0 0 }
+  .direct a { padding-inline: 16px }
+}
+@media (max-width: 380px) {
+  .channels svg { display: none }
+  .direct a { padding-inline: 12px }
+}
+</style>

@@ -9,7 +9,7 @@ export default {
   category: 'Разработка сайтов',
   cluster: 'razrabotka-saytov',
   date: '2026-12-11',
-  updated: '2026-12-24',
+  updated: '2026-12-30',
   author: 'Артём Селифанов',
   image: '/images/blog/razrabotka-saytov/sozdanie-sayta-na-tilde.webp',
   imageAlt: 'Создание сайта на Tilda: ноутбук с редактором сайта, готовым лендингом и этапами от регистрации до первой заявки',
@@ -31,6 +31,8 @@ export default {
     },
   ],
   content: `
+<blockquote><p><strong>Короткий ответ:</strong> На Tilda можно собрать сайт из блоков, подключить домен и аналитику. Выбор тарифа и функций зависит от нужных интеграций и ограничений проекта.</p></blockquote>
+
 <p>Создание сайта на Tilda в 2027 году: пошаговая инструкция</p>
 
 <h2>Коротко: что такое Tilda и почему её выбирают</h2>

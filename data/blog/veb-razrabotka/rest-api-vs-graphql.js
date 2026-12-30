@@ -7,7 +7,7 @@ export default {
   keywords:
     'rest api vs graphql, разница rest graphql, выбрать api, rest api, graphql, архитектура api, rest или graphql, сравнение api 2027',
   date: '2026-04-13',
-  updated: '2026-12-27',
+  updated: '2026-12-30',
   category: 'Веб-разработка',
   cluster: 'veb-razrabotka',
   image: '/images/blog/veb-razrabotka/rest-api-vs-graphql-og.svg',
@@ -15,6 +15,8 @@ export default {
   schema_answer:
     'REST API использует фиксированные эндпоинты с готовой структурой ответа. GraphQL позволяет клиенту запрашивать только нужные поля через один эндпоинт. REST проще для кэширования, GraphQL гибче для сложных данных.',
   content: `
+<blockquote><p><strong>Короткий ответ:</strong> REST организует взаимодействие вокруг ресурсов и HTTP, а GraphQL позволяет клиенту запрашивать поля по схеме. Выбирайте подход по требованиям к данным, кешированию и сопровождению.</p></blockquote>
+
 <p>Вы проектируете API для своего приложения. Два основных варианта: REST и GraphQL. Оба работают, оба популярны, но решают задачи по-разному. Разберёмся, в чём разница и что выбрать.</p>
 
 <h2>Что такое REST API</h2>

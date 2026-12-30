@@ -39,8 +39,6 @@ jobs:
       - name: Build static site
         run: npm run generate
         env:
-          NUXT_PUBLIC_PUSH_FUNCTION_URL: ${{ secrets.NUXT_PUBLIC_PUSH_FUNCTION_URL }}
-          NUXT_PUBLIC_VAPID_PUBLIC_KEY: ${{ secrets.NUXT_PUBLIC_VAPID_PUBLIC_KEY }}
           NUXT_PUBLIC_FORM_ENDPOINT: ${{ secrets.NUXT_PUBLIC_FORM_ENDPOINT || 'https://functions.yandexcloud.net/d4eo1fhbapr2iujhmcjv' }}
           NUXT_PUBLIC_SUPABASE_URL: ${{ secrets.NUXT_PUBLIC_SUPABASE_URL }}
           NUXT_PUBLIC_SUPABASE_ANON_KEY: ${{ secrets.NUXT_PUBLIC_SUPABASE_ANON_KEY }}

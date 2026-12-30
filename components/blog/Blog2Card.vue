@@ -2,8 +2,11 @@
   <article class="story" :class="['variant-' + variant, 'tone-' + tone]">
     <NuxtLink :to="`/blog/${article.slug}/`" class="story-link" :prefetch="false">
       <div v-if="variant !== 'text'" class="story-image">
-        <img :src="imageSources.src" :srcset="imageSources.srcset" :sizes="imageSizes" :style="imageSources.style" alt="" decoding="async"
-          :loading="priority ? 'eager' : 'lazy'" :fetchpriority="priority ? 'high' : undefined" />
+        <picture>
+          <source v-if="imageSources.avifSrcset" type="image/avif" :srcset="imageSources.avifSrcset" :sizes="imageSizes" />
+          <img :src="imageSources.src" :srcset="imageSources.srcset" :sizes="imageSizes" :style="imageSources.style" alt="" decoding="async"
+            :loading="priority ? 'eager' : 'lazy'" :fetchpriority="priority ? 'high' : undefined" />
+        </picture>
       </div>
       <div class="story-copy">
         <h3>{{ article.title }}</h3>
@@ -28,10 +31,9 @@ const props = defineProps({
 const imageSources = computed(() => getBlog2ImageSources(props.article.slug, props.article.coverImage || props.article.image))
 const imageSizes = computed(() => {
   if (props.variant === 'row') return '(max-width: 700px) 38vw, 20vw'
-  if (props.variant === 'feature' || props.variant === 'side' || props.variant === 'wide') {
-    return '(max-width: 700px) calc(100vw - 28px), (max-width: 1000px) 90vw, 48vw'
-  }
-  return '(max-width: 355px) 90vw, (max-width: 850px) 48vw, 25vw'
+  if (props.variant === 'feature') return '(max-width: 850px) 285px, (max-width: 1000px) 90vw, 48vw'
+  if (props.variant === 'side' || props.variant === 'wide') return '(max-width: 700px) clamp(150px, 39vw, 248px), (max-width: 1000px) 90vw, 48vw'
+  return '(max-width: 760px) 90vw, (max-width: 850px) 48vw, 25vw'
 })
 </script>
 

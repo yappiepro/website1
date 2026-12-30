@@ -1,4 +1,5 @@
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import OfferArtwork from './OfferArtwork.vue'
 import { Pause, Play, ChevronLeft, ChevronRight } from 'lucide-vue-next'
 
@@ -95,11 +96,14 @@ onUnmounted(() => {
     <div class="comparison" :aria-live="playing ? 'off' : 'polite'" aria-atomic="true">
       <OfferArtwork :industry="selected" />
       <div class="rewrites">
-      <div v-for="(item,i) in examples" :key="item.industry" class="rewrite" :class="{ selected:selected === i }">
-        <p class="generic"><span class="sr-only">Общая фраза. </span><s>{{ item.generic }}</s></p>
-        <p class="offer"><span class="sr-only">Пример УТП. </span>{{ item.offer }} <strong>{{ item.benefit }}</strong></p>
-        <p class="proof">{{ item.proof }}</p>
-      </div>
+        <MobileRail v-model="selected" label="Примеры УТП" :count="examples.length">
+          <div v-for="(item,i) in examples" :key="item.industry" class="rewrite" :class="{ selected:selected === i }">
+            <div class="example-art"><OfferArtwork :industry="i" /><b>{{ item.industry }}</b></div>
+            <p class="generic"><span class="sr-only">Общая фраза. </span><s>{{ item.generic }}</s></p>
+            <p class="offer"><span class="sr-only">Пример УТП. </span>{{ item.offer }} <strong>{{ item.benefit }}</strong></p>
+            <p class="proof">{{ item.proof }}</p>
+          </div>
+        </MobileRail>
       </div>
     </div>
   </div>
@@ -131,7 +135,7 @@ strong { font-weight:inherit; color:var(--accent) }
 .proof { border-top:1px solid var(--line); padding-top:18px; max-width:56ch; text-wrap:pretty }
 @media(prefers-reduced-motion:no-preference) {
   button::after { transition:transform .2s ease-out }
-  .rewrite.selected { animation:replace .22s ease-out }
+  @media(min-width:761px) { .rewrite.selected { animation:replace .22s ease-out } }
   @keyframes replace { from { opacity:.4; transform:translateY(4px) } }
 }
 @media(min-width:801px) {
@@ -145,14 +149,17 @@ strong { font-weight:inherit; color:var(--accent) }
   .playing .offer-progress { animation-play-state:running }
 }
 @keyframes offer-time { from { transform:scaleX(0) } to { transform:scaleX(1) } }
+.example-art { display:none }
 @media(max-width:760px) {
-  .industry-controls { display:block; border:0; margin-bottom:20px }
-  .slider-controls { justify-content:flex-end; margin-top:-4px }
-  .industries { display:grid; grid-template-columns:1fr 1.3fr; gap:0 12px; border:0; margin-bottom:20px }
-  .rewrite:not(.selected) { display:none }
-  button { font-size:clamp(13px,3.7vw,16px); min-height:46px; text-align:left; border-bottom:1px solid var(--line); padding:10px 0 }
-  .comparison { grid-template-columns:1fr; gap:20px }
-  .offer { font-size:clamp(22px,5.8vw,27px); line-height:1.18; margin:12px 0 16px }
-  .proof { padding-top:12px; font-size:15px }
+  .industry-controls,.comparison > .artwork { display:none }
+  .comparison,.rewrites { display:block }
+  .rewrite,.rewrite:not(.selected) { visibility:visible; pointer-events:auto; background:var(--paper); border-radius:16px; overflow:hidden }
+  .example-art { display:block; position:relative }
+  .example-art .artwork { height:clamp(164px,45vw,220px); border-radius:0 }
+  .example-art :deep(svg) { height:82%; bottom:0 }
+  .example-art b { position:absolute; top:14px; left:18px; padding:5px 10px; background:white; border-radius:24px; font-size:13px }
+  .generic { padding:18px 18px 0; font-size:16px }
+  .offer { font-size:clamp(21px,5.6vw,27px); line-height:1.18; margin:10px 18px 16px }
+  .proof { padding-top:14px; margin:0 18px 20px; font-size:15px }
 }
 </style>

@@ -1,4 +1,5 @@
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import ContactForm from '~/components/ui/ContactForm.vue'
 import { MessagesSquare, Search, Sparkles, LayoutPanelTop, Send, Handshake, ArrowRight, ArrowUpRight, ArrowDown, Check, ChevronRight, Play, Pause } from 'lucide-vue-next'
 import BreakEven from '~/components/main3/BreakEven.vue'
@@ -44,6 +45,10 @@ const caseViews = [
 const selectedView = ref(0)
 const caseView = computed(() => caseViews[selectedView.value])
 const lightbox = ref(null)
+function showScreenshot(i) {
+  selectedView.value = i
+  nextTick(() => lightbox.value.showModal())
+}
 const sections = [
   ['diagnosis', 'Где теряются клиенты'],
   ['offer-examples', 'Примеры УТП'],
@@ -362,7 +367,7 @@ function track(event) {
           </div>
         </div>
         <a class="portrait" href="#about" aria-label="Об Артёме Селифанове">
-          <img src="/main2/portrait-desk.webp" alt="Артём Селифанов за рабочим столом" fetchpriority="high" width="900" height="900">
+          <img src="/main2/portrait-desk.webp" srcset="/main2/portrait-desk-768.webp 768w, /main2/portrait-desk.webp 1013w" sizes="(max-width: 700px) calc(100vw - 36px), 520px" alt="Артём Селифанов за рабочим столом" fetchpriority="high" width="1013" height="1024">
         </a>
       </section>
       <a class="strip" href="#case-detail">
@@ -432,7 +437,7 @@ function track(event) {
       <section id="offer-examples" class="block">
         <div class="section-head">
           <h2>УТП на примерах</h2>
-          <p>Уникальное торговое предложение объясняет, почему клиенту стоит выбрать вас. Выберите отрасль и сравните две формулировки.</p>
+          <p>Уникальное торговое предложение объясняет, почему клиенту стоит выбрать вас. Сравните две формулировки на примерах из разных отраслей.</p>
         </div>
         <OfferExamples />
       </section>
@@ -492,23 +497,26 @@ function track(event) {
           <p>За три месяца мы перестроили продвижение юридического центра в Карелии. До этого сообщество ВКонтакте получило около тысячи переходов и ни одной заявки. Ответа менеджера клиенты ждали от 12 до 48 часов.</p>
         </div>
         <div class="case-view">
-          <div>
-            <div class="channels" role="group" aria-label="Материалы кейса">
-              <button v-for="(view,i) in caseViews" :key="view.label" :aria-pressed="selectedView === i" @click="selectedView=i">{{ view.label }}</button>
-            </div>
-            <div aria-live="polite">
-              <h3>{{ caseView.title }}</h3>
-              <p>{{ caseView.description }}</p>
-            </div>
-            <button class="enlarge" @click="lightbox.showModal()"><Maximize2 :size="17" /> Увеличить скриншот</button>
+          <div class="channels" role="group" aria-label="Материалы кейса">
+            <button v-for="(view,i) in caseViews" :key="view.label" :aria-pressed="selectedView === i" @click="selectedView=i">{{ view.label }}</button>
           </div>
-          <button class="case-image" :aria-label="'Увеличить — ' + caseView.alt" @click="lightbox.showModal()">
-            <img :src="caseView.image" :alt="caseView.alt" loading="lazy" width="1200" :height="selectedView ? 590 : 894">
-          </button>
+          <MobileRail v-model="selectedView" label="Материалы кейса" :count="caseViews.length">
+            <div v-for="(view,i) in caseViews" :key="view.label" class="case-panel" :class="{ chosen: selectedView === i }">
+              <div class="case-copy">
+                <strong>{{ view.label }}</strong>
+                <h3>{{ view.title }}</h3>
+                <p>{{ view.description }}</p>
+                <button class="enlarge" @click="showScreenshot(i)"><Maximize2 :size="17" /> Увеличить скриншот</button>
+              </div>
+              <button class="case-image" :aria-label="'Увеличить — ' + view.alt" @click="showScreenshot(i)">
+                <img :src="view.image" :alt="view.alt" loading="lazy" width="1200" :height="i ? 590 : 894">
+              </button>
+            </div>
+          </MobileRail>
         </div>
         <dialog ref="lightbox" :aria-label="caseView.alt" @click.self="lightbox.close()">
           <button aria-label="Закрыть" autofocus @click="lightbox.close()"><X /></button>
-          <img :src="caseView.image" :alt="caseView.alt">
+          <img :src="caseView.image" :alt="caseView.alt" loading="lazy">
         </dialog>
         <h3>ВКонтакте за три месяца</h3>
         <div class="vk-flow">
@@ -554,11 +562,14 @@ function track(event) {
             <small>Неделя {{ i+1 }}</small>{{ name }}
           </button>
         </div>
-        <div class="week" aria-live="polite">
-          <div><b>Моя работа</b>{{ month[week][1] }}</div>
-          <div><b>С вашей стороны</b>{{ month[week][2] }}</div>
-          <div><b>Результат</b>{{ month[week][3] }}</div>
-        </div>
+        <MobileRail v-model="week" label="План по неделям" :count="month.length">
+          <div v-for="([title, work, client, outcome], i) in month" :key="title" class="week" :class="{ chosen: week === i }">
+            <h4><span>Неделя {{ i + 1 }}</span>{{ title }}</h4>
+            <div><b>Моя работа</b>{{ work }}</div>
+            <div><b>С вашей стороны</b>{{ client }}</div>
+            <div><b>Результат</b>{{ outcome }}</div>
+          </div>
+        </MobileRail>
         <details><summary>Как выглядит отчёт по проекту</summary>
         <div class="report">
           <h3>Отчёт за три месяца работы с юридическим центром</h3>
@@ -800,14 +811,6 @@ ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; ba
 #faq { display:grid; grid-template-columns:1fr 1.6fr; gap:0 6% }
 #faq h3 { font-size:clamp(30px,3vw,42px); }
 #faq details { grid-column:2 }
-#contacts { display:grid; grid-template-columns:1fr auto; align-items:center; gap:6% }
-#contacts .buttons { flex-direction:column; margin-top:0 }
-#contacts h2 { margin-bottom:18px }
-#contacts p { margin:0 }
-#contacts { padding:clamp(26px,4vw,52px); background:var(--accent); color:white; border-radius:20px; margin-bottom:60px; }
-#contacts .primary { background:white; color:var(--ink); border-color:white; }
-#contacts a:not(.primary) { border-color:white; }
-#contacts a:hover { background:var(--ink); color:white; border-color:var(--ink); }
 @media(prefers-reduced-motion:no-preference) {
   button,a,summary,.case-link { transition:color .18s,background-color .18s,border-color .18s,transform .15s ease-out; }
 }
@@ -827,12 +830,11 @@ ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; ba
 @media(max-width:800px) {
   .preview { --mobile-title:clamp(26px,6.8vw,36px) }
   main { width:calc(100% - 36px); }
-  .section-head,.sales,#contacts { grid-template-columns:1fr; gap:20px }
+  .section-head,.sales { grid-template-columns:1fr; gap:20px }
   .section-head { margin-bottom:18px }
   .conversion { justify-content:start; }
   .lead-chart { max-width:110px; gap:3px }
   #faq { display:block }
-  #contacts .buttons { flex-direction:row; }
   .intro,.bio,.plan,.week { grid-template-columns:1fr; gap:22px; }
   .intro { padding:24px 0; }
   .intro .portrait { width:min(100%,520px); margin-inline:auto; }
@@ -930,7 +932,7 @@ ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; ba
 }
 @media(max-width:520px) {
   .contact-actions { flex-direction:column; align-items:stretch }
-  .buttons,#contacts .buttons { flex-direction:column; align-items:stretch; }
+  .buttons { flex-direction:column; align-items:stretch; }
   ol { margin:20px 0 40px; }
   ol li { position:relative; padding:0 0 0 62px; font-size:15px }
   ol li span { position:absolute; top:0; left:0; font-size:32px }
@@ -970,7 +972,12 @@ ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; ba
 .diagram-head { justify-content:space-between; margin-bottom:22px; color:#ddd; font-size:14px }
 .diagram-head strong { color:#ff976b; font-weight:650 }
 .merge path.pulse { stroke:#ff9467; stroke-linecap:round; stroke-width:6; stroke-dasharray:1 320; stroke-dashoffset:5 }
-.case-view { display:grid; grid-template-columns: .8fr 1.2fr; gap:5%; align-items:center; background:var(--paper); padding:clamp(22px,3vw,42px); border-radius:20px; margin:30px 0 42px }
+.case-view { display:grid; grid-template-columns: .8fr 1.2fr; column-gap:5%; align-items:center; background:var(--paper); padding:clamp(22px,3vw,42px); border-radius:20px; margin:30px 0 42px }
+.case-panel,.case-copy > strong { display:none }
+.case-panel.chosen { display:contents }
+.case-view .channels { align-self:end }
+.case-copy { align-self:start }
+.case-image { grid-area:1 / 2 / 3 / 3 }
 .case-view h3 { margin-top:26px; font-size:clamp(24px,2.4vw,36px) }
 .channels { flex-wrap:wrap }
 .channels button { border:1px solid #ccc; padding:10px 16px; border-radius:30px; font-size:14px; font-weight:700 }
@@ -989,7 +996,7 @@ dialog button { position:fixed; right:14px; top:14px; border-radius:50%; backgro
 .profiles a:hover,.enlarge:hover { color:var(--accent); text-decoration:underline }
 @media(prefers-reduced-motion:no-preference) {
   .pulse { animation:trace 1.8s ease-out 2 }
-  .walk > div,.case-view [aria-live] h3,.diagnose h3 { animation:arrive .23s ease-out }
+  .walk > div,.case-copy h3,.diagnose h3 { animation:arrive .23s ease-out }
   .connector.lit svg { animation:pass .45s ease-out }
   .primary:active,.buttons a:active { transform:scale(.98) }
   .ink-mark svg { animation:underline .5s .1s ease-out backwards }
@@ -1000,17 +1007,36 @@ dialog button { position:fixed; right:14px; top:14px; border-radius:50%; backgro
 @keyframes pass { 50% { transform:translateX(4px) } }
 @media(max-width:800px){
   .case-view { grid-template-columns:1fr; gap:16px }
+  .case-image { grid-area:auto }
   .case-image { aspect-ratio:auto }
   .case-image img { max-height:320px }
   .bio img { aspect-ratio:1.6 }
   .diagram-head { display:none }
   main :is(button,a,summary) { scroll-margin-bottom:82px }
   .block { padding-block:40px }
-  #contacts { padding:24px 20px; margin-bottom:40px }
-  #contacts h2 { font-size:var(--mobile-title) }
   #faq h3 { font-size:var(--mobile-title); margin-bottom:20px }
 }
 @media(max-width:520px) {
   .channels button { padding:10px; font-size:13px }
+}
+.week h4,.week:not(.chosen) { display:none }
+@media(max-width:760px) {
+  .case-view { display:block; margin:20px 0 32px; padding:0; background:none }
+  .case-view .channels,.case-copy .enlarge { display:none }
+  .case-panel,.case-panel.chosen { display:flex; flex-direction:column; padding:18px; border-radius:16px; background:var(--paper) }
+  .case-copy > strong { display:block; font-size:14px; color:var(--accent) }
+  .case-copy h3 { margin:8px 0 12px; font-size:23px }
+  .case-copy p { margin:0 0 18px }
+  .case-panel .case-image { position:relative; margin-top:auto; align-items:end }
+  .case-image::after { content:'Увеличить ↗'; position:absolute; bottom:8px; right:8px; padding:7px 12px; border-radius:18px; background:#141412; color:white; font-size:14px; font-weight:700 }
+  .month { display:none }
+  .month-title { margin:32px 0 16px }
+  .week,.week:not(.chosen) { display:flex; flex-direction:column; gap:16px; border-radius:16px; padding:20px; margin:0; line-height:1.43 }
+  .week h4 { display:flex; flex-direction:column; font-size:26px; font-weight:800; letter-spacing:-.04em }
+  .week h4 span { font-size:14px; letter-spacing:0; color:var(--accent) }
+  .week b { margin-bottom:3px }
+  .week div:last-child { margin-top:auto; padding-top:14px; border-top:1px solid var(--line) }
+  .week div:last-child b { color:var(--accent) }
+  #services > details { margin-top:20px }
 }
 </style>

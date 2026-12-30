@@ -9,6 +9,8 @@
     "postbuild": "node scripts/postbuild.mjs",
     "favicons": "node scripts/gen-favicons.mjs",
     "images:blog2": "node scripts/optimize-blog2-images.mjs",
+    "images:editorial": "node scripts/optimize-editorial-delivery.mjs",
+    "images:blog-avif": "node scripts/generate-blog-avif.mjs",
     "preview": "nuxt preview",
     "postinstall": "nuxt prepare",
     "prepare": "husky",

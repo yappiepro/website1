@@ -1,4 +1,5 @@
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import ServiceArtwork from './ServiceArtwork.vue'
 import { ArrowLeft, ArrowRight } from 'lucide-vue-next'
 
@@ -11,9 +12,16 @@ const move = delta => { active.value = (active.value + delta + props.steps.lengt
 
 <template>
   <div class="journey" role="group" aria-label="Как это работает">
-    <div class="scene">
-      <div class="scene-head"><span>Как это работает</span><span>0{{ active + 1 }} / 0{{ steps.length }}</span></div>
-      <ServiceArtwork :key="current[0]" :kind="current[0]" />
+    <div class="stages">
+      <MobileRail v-model="active" label="Как это работает" :count="steps.length">
+        <div v-for="([kind, title, description], i) in steps" :key="title" class="stage" :class="{ chosen:active === i }">
+          <div class="scene">
+            <div class="scene-head"><span>Как это работает</span><span class="step-number">0{{ i + 1 }} / 0{{ steps.length }}</span></div>
+            <ServiceArtwork :kind="kind" />
+          </div>
+          <div class="caption"><strong>{{ title }}</strong><p>{{ description }}</p></div>
+        </div>
+      </MobileRail>
       <div class="scene-controls">
         <button type="button" aria-label="Предыдущий шаг" @click="move(-1)"><ArrowLeft /></button>
         <button type="button" aria-label="Следующий шаг" @click="move(1)"><ArrowRight /></button>
@@ -29,7 +37,8 @@ const move = delta => { active.value = (active.value + delta + props.steps.lengt
 </template>
 
 <style scoped>
-.journey { background:var(--soft); border-radius:16px; overflow:hidden; min-width:0 }
+.journey { position:relative; background:var(--soft); border-radius:16px; overflow:hidden; min-width:0 }
+.stages { position:relative }
 .scene { position:relative; background:#ff6827; padding:19px 22px 10px; color:var(--ink) }
 .scene-head,.scene-controls,.parts { display:flex; align-items:center; justify-content:space-between; gap:6px }
 .scene-head { font-size:14px; font-weight:800; font-variant-numeric:tabular-nums }
@@ -49,10 +58,16 @@ button { cursor:pointer; transition:background-color .18s,color .18s }
   .explanation { padding:4px 12px 16px }
   .explanation p { font-size:15px; margin:12px 4px 0 }
 }
-@media (max-width:500px) {
-  .scene>svg { height:178px }
-  .scene { padding-bottom:30px }
-  .parts button { font-size:clamp(11px,3.35vw,14px) }
+.caption,.stage:not(.chosen) { display:none }
+@media (max-width:760px) {
+  .journey { overflow:visible; background:transparent }
+  .stage,.stage:not(.chosen) { display:block; background:var(--soft); border-radius:16px; overflow:hidden }
+  .scene { padding:16px 18px 10px }
+  .scene>svg { height:clamp(146px,40vw,216px) }
+  .scene-controls,.explanation,.step-number { display:none }
+  .caption { display:block; padding:16px 18px 20px }
+  .caption strong { font-size:22px; font-weight:800; letter-spacing:-.04em }
+  .caption p { margin:6px 0 0; font-size:16px; line-height:1.45 }
 }
 @media (prefers-reduced-motion:no-preference) {
   .scene>svg { animation:draw-in .28s ease-out }

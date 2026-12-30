@@ -120,12 +120,19 @@ em { color:var(--accent); font-style:normal }
 @media(max-width:680px) {
   .catalog { padding:24px 0 36px }
   .catalog-head a { font-size:13px; gap:3px }
-  .filters { margin:16px 0 20px; gap:6px }
-  .filters button { padding:8px 12px; font-size:13px }
-  .shelf { grid-template-columns:1fr; gap:18px }
-  .info { padding:18px }
-  .info p { margin:8px 0 14px }
-  .buy { font-size:18px; padding-top:12px }
+  .filters { margin:16px -18px 20px; padding:0 18px; gap:8px; overflow-x:auto; flex-wrap:nowrap; overscroll-behavior-x:contain; scrollbar-width:none }
+  .filters button { padding:8px 15px; font-size:14px; flex:none }
+  .shelf { grid-template-columns:minmax(0,1fr); gap:0; border-top:1px solid var(--line) }
+  .product { position:relative; display:grid; grid-template-columns:clamp(74px,22vw,115px) 1fr; gap:14px; align-items:start; padding:19px 0; border-radius:0; border-bottom:1px solid var(--line); box-shadow:none }
+  .product:hover { box-shadow:none }
+  .product:active { background:var(--soft) }
+  .cover { height:auto; aspect-ratio:1; border-radius:12px }
+  .cover svg { padding:2px }
+  .info { display:contents }
+  .service-guide .product h2 { align-self:center; font-size:clamp(18px,5vw,23px); padding-right:21px }
+  .info p { grid-column:1/-1; margin:0; font-size:15px }
+  .buy { grid-column:1/-1; padding:0; border:0; font-size:17px }
+  .buy span { position:absolute; top:20px; right:0; width:20px; height:22px; background:none; color:var(--accent) }
 }
 .picker { display:grid; grid-template-columns:1fr 1.18fr; gap:5% }
 .options { display:flex; flex-direction:column; justify-content:space-between }
@@ -149,6 +156,8 @@ em { color:var(--accent); font-style:normal }
   .answer { padding:22px 18px; margin-top:20px }
   .answer a { font-size:17px }
   .answer a span { font-size:14px; padding-inline:12px }
-  .answer li { font-size:clamp(11px,3.15vw,14px) }
+  .answer ol { flex-direction:column; gap:0; margin:0 }
+  .answer li { width:100%; border:0; padding:6px 0 6px 22px; font-size:15px }
+  .answer li:before { top:13px; width:9px; height:9px }
  }
 </style>

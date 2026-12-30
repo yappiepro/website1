@@ -27,7 +27,7 @@
           </div>
           <figure v-if="heroImage" class="cover-figure">
             <div class="cover">
-              <img :src="heroSources.src" :srcset="heroSources.srcset" sizes="(max-width: 700px) calc(100vw - 36px), 800px"
+              <img :src="heroSources.src" :srcset="heroSources.srcset" sizes="(max-width: 700px) calc(81vw - 29px), 520px"
                 :style="heroSources.style" :alt="heroSources.alt || article.imageAlt || ''" fetchpriority="high" />
             </div>
           </figure>

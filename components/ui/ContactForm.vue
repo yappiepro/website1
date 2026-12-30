@@ -284,7 +284,8 @@ legend small { display: inline-block; font-size: 12px; color: #696964; font-weig
   .sheet { padding: 20px 14px; border-radius: 14px }
   .channels span { font-size: 13px; gap: 5px }
   .interests { gap: 6px }
-  .interests span { padding-block: 8px }
+  .option span { min-height: 44px }
+  .interests span { padding-block: 8px; font-size: 14px }
   legend small { display: block; margin: 2px 0 0 }
   .direct a { padding-inline: 16px }
 }

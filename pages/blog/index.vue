@@ -32,15 +32,20 @@
             <p>Сравниваем цены на лендинг, корпоративный сайт и интернет-магазин. Разбираем, за что вы платите и где можно сэкономить.</p>
             <strong>Читать разбор <ArrowUpRight :size="18" /></strong>
           </div>
-          <img :src="cover.src" :style="cover.style" :srcset="cover.srcset" sizes="(max-width: 700px) 96vw, 46vw" :alt="cover.alt" fetchpriority="high" />
+          <picture>
+            <source v-if="cover.avifSrcset" type="image/avif" :srcset="cover.avifSrcset" sizes="(max-width: 700px) 72vw, 40vw" />
+            <img :src="cover.src" :style="cover.style" :srcset="cover.srcset" sizes="(max-width: 700px) 72vw, 40vw" :alt="cover.alt" fetchpriority="high" />
+          </picture>
         </NuxtLink>
         <section id="fresh" class="fresh" aria-labelledby="fresh-title">
           <h2 id="fresh-title" class="sr-only">Избранные публикации</h2>
           <div class="fresh-grid">
-            <Blog2Card v-for="(article, index) in lead" :key="article.slug" :article="article"
-              :class="'slot-' + index" :variant="'tile'"
-              :tone="['white', 'purple', 'cream', 'white'][index]"
-              :priority="index < 2" />
+            <MobileRail label="Избранные публикации" :count="lead.length">
+              <Blog2Card v-for="(article, index) in lead" :key="article.slug" :article="article"
+                :class="'slot-' + index" :variant="'tile'"
+                :tone="['white', 'purple', 'cream', 'white'][index]"
+                :priority="index < 2" />
+            </MobileRail>
           </div>
           <aside class="reading-list" aria-label="Подборки статей">
             <div class="list-controls">
@@ -87,7 +92,10 @@
               <span>Создаём сайты для бизнеса</span>
             </div>
             <NuxtLink to="/services/sozdanie-sajtov/">Подробнее <ArrowUpRight :size="17" /></NuxtLink>
-            <img src="/images/blog/editorial-hq/web-project.webp" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="/images/blog/editorial-hq/responsive/web-project-480.avif 480w, /images/blog/editorial-hq/responsive/web-project-960.avif 960w, /images/blog/editorial-hq/responsive/web-project-1536.avif 1536w" sizes="(max-width: 650px) 28vw, 26vw" />
+              <img src="/images/blog/editorial-hq/web-project.webp" srcset="/images/blog/editorial-hq/responsive/web-project-480.webp 480w, /images/blog/editorial-hq/responsive/web-project-960.webp 960w" sizes="(max-width: 650px) 28vw, 26vw" alt="" loading="lazy" />
+            </picture>
           </aside>
           <aside v-if="index === 1" class="project-banner network-banner">
             <div>
@@ -96,7 +104,10 @@
               <span>Сообщество для предпринимателей</span>
             </div>
             <NuxtLink to="/networking/">Подробнее <ArrowUpRight :size="17" /></NuxtLink>
-            <img src="/images/blog/editorial-hq/community.webp" alt="" loading="lazy" />
+            <picture>
+              <source type="image/avif" srcset="/images/blog/editorial-hq/responsive/community-480.avif 480w, /images/blog/editorial-hq/responsive/community-960.avif 960w, /images/blog/editorial-hq/responsive/community-1536.avif 1536w" sizes="(max-width: 650px) 28vw, 26vw" />
+              <img src="/images/blog/editorial-hq/community.webp" srcset="/images/blog/editorial-hq/responsive/community-480.webp 480w, /images/blog/editorial-hq/responsive/community-960.webp 960w" sizes="(max-width: 650px) 28vw, 26vw" alt="" loading="lazy" />
+            </picture>
           </aside>
         </template>
 
@@ -141,6 +152,7 @@
 </template>
 
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import { computed, nextTick, onMounted, ref } from 'vue'
 import { ArrowUpRight, ChevronDown, LayoutGrid, Search, X } from 'lucide-vue-next'
 import { articles, getClusterName } from '~/data/blog-meta.js'
@@ -338,6 +350,7 @@ useSeoMeta({
 }
 .project-banner { display: grid; grid-template-columns: minmax(0, 1fr) auto minmax(150px, 26%); align-items: center; gap: 18px; padding-left: clamp(16px, 1.8vw, 26px); overflow: hidden; border-radius: 14px; margin-top: clamp(22px, 2.5vw, 36px); color: white; }
 .project-banner > div { padding: 14px 0; }
+.project-banner picture { display: block; min-width: 0; }
 .project-banner img { width: 100%; height: clamp(100px, 9vw, 135px); object-fit: contain; background: #f6eddb; display: block; }
 .web-banner { background: #d44100; }
 .network-banner { background: #141412; }
@@ -381,7 +394,7 @@ useSeoMeta({
 }
 @media (max-width: 850px) {
   .fresh-grid, .topic-grid { grid-template-areas: none; grid-template-columns: repeat(2, minmax(0, 1fr)); }
-  .fresh-grid > *, .topic-grid > * { grid-area: auto; }
+  .fresh-grid .story, .topic-grid > * { grid-area: auto; }
   .topic-grid > .slot-0, .topic-grid > .quick-links, .grid-personal > .slot-3 { grid-column: 1 / -1; }
   .topic-grid :deep(.variant-feature .story-image) { flex: none; height: 190px; }
   .grid-personal > .variant-row { grid-column: 1 / -1; }
@@ -408,7 +421,8 @@ useSeoMeta({
   .subtopics button { font-size: 12px; padding: 6px 9px; }
   .project-banner { grid-template-columns: minmax(0, 1fr) 28%; gap: 10px; padding-left: 14px; }
   .project-banner a { grid-column: 1; grid-row: 2; justify-self: start; margin-bottom: 12px; }
-  .project-banner img { grid-column: 2; grid-row: 1 / 3; height: 100%; min-height: 100px; }
+  .project-banner picture { grid-column: 2; grid-row: 1 / 3; align-self: stretch; }
+  .project-banner img { height: 100%; min-height: 100px; }
   .footer { grid-template-columns: 1fr 1fr; }
   .footer > div:first-child { grid-column: 1 / -1; }
 }
@@ -428,6 +442,7 @@ useSeoMeta({
   .fresh-grid > * :deep(.story-image) { height: auto; width: 31%; align-self: stretch; min-height: 84px; }
 }
 .headline { display:grid; grid-template-columns:1fr 1.08fr; gap:4%; align-items:center; padding:34px 0; border-bottom:1px solid #141412 }
+.headline picture { display:block; min-width:0 }
 .headline img { width:100%; aspect-ratio:1.75; object-fit:cover; border-radius:15px }
 .headline h1 { font-size:clamp(36px,4.35vw,62px); font-weight:800; letter-spacing:-.06em; line-height:1.06 }
 .headline h1 span { display:inline-block; position:relative }
@@ -441,7 +456,8 @@ useSeoMeta({
 .topic-menu .all-topics,.project-banner a { border-radius:30px }
 @media(max-width:700px) {
   .headline { grid-template-columns:1fr; gap:16px; padding:20px 0 }
-  .headline img { grid-row:1; aspect-ratio:2 }
+  .headline picture { grid-row:1 }
+  .headline img { aspect-ratio:2 }
   .headline h1 { font-size:clamp(30px,8.9vw,44px); text-wrap:balance }
   .headline p { margin:20px 0 12px }
   .fresh-grid :deep(.story-image) { height:clamp(92px,27vw,140px) }
@@ -450,5 +466,28 @@ useSeoMeta({
 }
 @media(max-width:355px) {
   .fresh-grid :deep(.story-image) { height:auto }
+}
+@media (max-width:760px) {
+  .fresh-grid { display:block; --rail-edge:14px }
+  .fresh-grid .story { border:1px solid #e8e8e4; border-radius:16px }
+  .fresh-grid .story :deep(.story-link) { flex-direction:column; align-items:stretch }
+  .fresh-grid .story :deep(.story-image) { width:100%; height:clamp(155px,46vw,250px); border-radius:0 }
+  .fresh-grid .story :deep(.story-copy) { padding:16px 18px 20px }
+  .fresh-grid .story :deep(h3) { font-size:clamp(20px,5.5vw,25px); line-height:1.17 }
+}
+@media (max-width:650px) {
+  .topic-menu,.subtopics { display:flex; flex-wrap:nowrap; overflow-x:auto; scrollbar-width:none; overscroll-behavior-x:contain; gap:8px }
+  .topic-menu a,.topic-menu button,.subtopics button { flex:none; display:flex; align-items:center; min-height:44px; font-size:14px; white-space:nowrap; padding-inline:12px }
+  .topic-menu a { padding-inline:6px }
+  .reading-list li a,.quick-links a { font-size:16px; padding-block:14px }
+  .section-link,.icon-button { min-height:44px; font-size:14px }
+  .section-heading { align-items:center; flex-wrap:wrap; gap:0 12px; margin-bottom:10px }
+  .section-heading h2 { font-size:24px }
+  .topic-grid { grid-template-columns:minmax(0,1fr) }
+  .topic-grid .story:not(.slot-0) :deep(.story-link) { flex-direction:row; align-items:stretch }
+  .topic-grid .story:not(.slot-0) :deep(.story-image) { width:31%; height:auto; min-height:92px }
+  .topic-grid .story:not(.slot-0) :deep(.story-copy) { align-self:center; padding:14px }
+  .topic-grid .story:not(.slot-0) :deep(h3) { font-size:17px }
+  .topic-grid .story.slot-0 :deep(.story-image) { height:clamp(155px,46vw,230px) }
 }
 </style>

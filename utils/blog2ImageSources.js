@@ -1,4 +1,6 @@
 import { articles } from '../data/blog-meta.js'
+import { editorial640Slugs } from '../data/blog2-640-variants.js'
+import { blogAvifSlugs } from '../data/blog-avif-variants.js'
 
 const editorialCovers = new Map([
   ['kak-pisat-stati', 'Пишущая машинка с оранжевым листом'],
@@ -23,8 +25,10 @@ export function getBlog2ImageSources(slug, original) {
     src: alt ? `/images/blog/editorial-hq/${slug}.webp` : original,
     style: { objectFit: 'contain', background: editorialCovers.has(slug) ? '#f3e8d6' : '#f6eddb' },
     alt,
+    avifSrcset: blogAvifSlugs.has(slug) ? [480, 640, 960, 1536].map(width => `/images/blog/editorial-hq/responsive/${slug}-${width}.avif ${width}w`).join(', ') : undefined,
     srcset: alt ? [
       `/images/blog/editorial-hq/responsive/${slug}-480.webp 480w`,
+      ...(editorial640Slugs.has(slug) ? [`/images/blog/editorial-hq/responsive/${slug}-640.webp 640w`] : []),
       `/images/blog/editorial-hq/responsive/${slug}-960.webp 960w`,
       `/images/blog/editorial-hq/${slug}.webp 1536w`
     ].join(', ') : undefined

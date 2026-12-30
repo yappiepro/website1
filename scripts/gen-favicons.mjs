@@ -29,7 +29,7 @@ const resizeToPngBuffer = async (size) => {
       fit: 'contain',
       background: { r: 0, g: 0, b: 0, alpha: 0 }
     })
-    .png()
+    .png(size === 180 ? { palette: true, quality: 95, effort: 10 } : {})
     .toBuffer()
 }
 

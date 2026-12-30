@@ -268,6 +268,12 @@ function injectPageMeta() {
 }
 
 copyPublicFiles(publicDir, distDir)
+// Current @vite-pwa/nuxt no longer exposes Workbox's importScripts option.
+// Add the push listeners to its generated classic worker without changing its caching rules.
+const serviceWorkerPath = join(distDir, 'sw.js')
+const pushImport = "importScripts('/push-sw.js');"
+const serviceWorker = readFileSync(serviceWorkerPath, 'utf8')
+if (!serviceWorker.includes(pushImport)) writeFileSync(serviceWorkerPath, `${pushImport}\n${serviceWorker}`)
 copySitemapFiles()
 optimizeServicePageStyles()
 // injectPageMeta() — отключено: SSR (ssr:true) корректно рендерит useHead/useSeoMeta

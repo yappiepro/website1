@@ -78,6 +78,7 @@
             <span class="sr-only" role="status" aria-live="polite">{{ copyStatus }}</span>
           </div>
           <a class="back-to-contents" href="#article-contents"><ArrowUp :size="16" aria-hidden="true" /> К содержанию</a>
+          <PushSubscribeButton />
         </div>
       </article>
 

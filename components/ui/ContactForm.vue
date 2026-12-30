@@ -1,6 +1,7 @@
 <script setup lang="ts">
 import { computed, reactive, ref } from 'vue'
 import { ArrowRight, ArrowUpRight, Check, CircleCheck, Mail, MessageCircle, Send } from 'lucide-vue-next'
+import { cleanContactName, formatContactPhone, phoneCaret, phoneDigitPositions, phoneDigits } from '~/utils/contactFormFields'
 
 defineProps<{ telegramUrl: string; maxUrl: string }>()
 
@@ -14,7 +15,7 @@ const services = [
   'Реклама ВКонтакте', 'Контент и соцсети', 'Чат-боты и автоматизация',
 ]
 const form = reactive({
-  name: '', phone: '', channel: 'Telegram', email: '', services: [] as string[], website: '', consent: false,
+  name: '', phone: '+7', channel: 'Telegram', email: '', services: [] as string[], website: '', consent: false,
 })
 const byEmail = computed(() => form.channel === 'Email')
 const { status, errorMessage, isLoading, markInteraction, submit } = useFormSubmit()
@@ -26,16 +27,62 @@ function clearError() {
   if (status.value === 'error') status.value = 'idle'
 }
 
+function updateName(event: Event) {
+  if (event instanceof InputEvent && event.isComposing) return
+  const input = event.target as HTMLInputElement
+  const caret = cleanContactName(input.value.slice(0, input.selectionStart ?? input.value.length)).length
+  const value = cleanContactName(input.value)
+  input.value = value
+  form.name = value
+  input.setSelectionRange(caret, caret)
+}
+
+function setPhone(input: HTMLInputElement, digits: string, caret: number) {
+  const value = formatContactPhone(digits)
+  input.value = value
+  form.phone = value
+  const position = phoneCaret(value, caret)
+  input.setSelectionRange(position, position)
+}
+
+function updatePhone(event: Event) {
+  const input = event.target as HTMLInputElement
+  const before = input.value.slice(0, input.selectionStart ?? input.value.length)
+  setPhone(input, phoneDigits(input.value), phoneDigits(before).length)
+}
+
+function deletePhoneDigit(event: InputEvent) {
+  if (event.inputType !== 'deleteContentBackward' && event.inputType !== 'deleteContentForward') return
+  const input = event.target as HTMLInputElement
+  const start = input.selectionStart ?? 0
+  if (start !== input.selectionEnd) return
+  event.preventDefault()
+  const positions = phoneDigitPositions(input.value)
+  const backward = event.inputType === 'deleteContentBackward'
+  const index = backward ? positions.findLastIndex((position) => position < start) : positions.findIndex((position) => position >= start)
+  if (index < 0) return
+  const digits = phoneDigits(input.value).split('')
+  digits.splice(index, 1)
+  setPhone(input, digits.join(''), index)
+}
+
+function pastePhone(event: ClipboardEvent) {
+  const text = event.clipboardData?.getData('text') || ''
+  const digits = text.replace(/\D/g, '')
+  if (digits.length !== 10 && !(digits.length === 11 && /^[78]/.test(digits))) return
+  event.preventDefault()
+  setPhone(event.target as HTMLInputElement, phoneDigits(text), 10)
+}
+
 async function handleSubmit() {
   if (isLoading.value) return
   const phone = form.phone.trim()
-  const digits = phone.replace(/\D/g, '')
-  if (!form.name.trim() || !form.consent) {
+  if (!/\p{L}/u.test(form.name) || !form.consent) {
     validation.value = 'Укажите, как к вам обращаться, и подтвердите согласие.'
     return
   }
-  if (!/^\+?[\d\s()–-]+$/.test(phone) || digits.length < 7 || digits.length > 15) {
-    validation.value = 'Проверьте номер телефона и укажите его с кодом страны.'
+  if (!/^\+7 \(\d{3}\) \d{3}-\d{2}-\d{2}$/.test(phone)) {
+    validation.value = 'Введите номер полностью в формате +7 (999) 123-45-67.'
     return
   }
   if (byEmail.value && !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(form.email.trim())) {
@@ -82,10 +129,13 @@ async function handleSubmit() {
         <fieldset :disabled="isLoading" class="fields">
           <div class="pair">
             <label class="field">Как к вам обращаться?
-              <input v-model="form.name" name="name" autocomplete="name" placeholder="Имя и фамилия" required maxlength="150" />
+              <input :value="form.name" name="name" type="text" autocomplete="name" placeholder="Имя и фамилия" required maxlength="150"
+                @input="updateName" @compositionend="updateName" />
             </label>
             <label class="field">Номер телефона
-              <input v-model="form.phone" name="phone" type="tel" autocomplete="tel" placeholder="+7 (999) 123-45-67" required maxlength="26" />
+              <input :value="form.phone" name="phone" type="tel" inputmode="tel" autocomplete="tel"
+                placeholder="+7 (999) 123-45-67" required maxlength="26"
+                @input="updatePhone" @beforeinput="deletePhoneDigit" @paste="pastePhone" />
             </label>
           </div>
           <fieldset>

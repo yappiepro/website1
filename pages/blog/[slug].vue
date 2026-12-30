@@ -42,8 +42,8 @@
             <div class="ad-rail">
               <ArticleServiceBanner :offer="servicePromo" compact />
             </div>
-            <details v-if="quickAnswer" class="quick-answer" open>
-              <summary>Короткий ответ <span>TL;DR</span></summary>
+            <details v-if="quickAnswer" class="quick-answer">
+              <summary>Короткий ответ</summary>
               <div class="quick-text" v-html="quickAnswer"></div>
             </details>
             <details v-if="takeaways.length" class="takeaways">

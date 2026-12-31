@@ -281,7 +281,7 @@ function toggleFaq(index) {
 <template>
   <div class="min-h-screen bg-white text-gray-900 antialiased">
     <!-- Прогресс-бар -->
-    <div class="fixed top-0 left-0 w-full h-1 z-[60] bg-gray-100">
+    <div class="hidden md:block fixed top-0 left-0 w-full h-1 z-[60] bg-gray-100">
       <div
         class="h-full bg-purple-600 transition-all duration-150 ease-out"
         :style="{ width: scrollProgress + '%' }"

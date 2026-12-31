@@ -1,11 +1,13 @@
 <template>
   <NuxtPage />
   <LoadingBar />
+  <BackToTop />
   <CookieBanner />
   <GoogleAnalytics />
 </template>
 
 <script setup>
+import BackToTop from '~/components/layout/BackToTop.vue'
 import LoadingBar from '~/components/layout/LoadingBar.vue'
 import CookieBanner from '~/components/layout/CookieBanner.vue'
 import GoogleAnalytics from '~/components/GoogleAnalytics.vue'

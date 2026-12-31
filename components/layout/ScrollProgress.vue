@@ -1,5 +1,5 @@
 <template>
-  <div v-if="isVisible" class="fixed top-0 left-0 w-full h-1 z-[60]" :class="bgClass">
+  <div v-if="isVisible" class="page-scroll-progress fixed top-0 left-0 w-full h-1 z-[60]" :class="bgClass">
     <div
       class="h-full transition-all duration-150 ease-out"
       :class="barClass"
@@ -68,3 +68,7 @@ onUnmounted(() => {
   window.removeEventListener('scroll', handleScroll)
 })
 </script>
+
+<style scoped>
+@media (max-width: 767px) { .page-scroll-progress { display: none; } }
+</style>

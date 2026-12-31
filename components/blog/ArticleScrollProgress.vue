@@ -33,4 +33,5 @@ onUnmounted(() => {
 <style scoped>
 .scroll-progress { position: fixed; inset: 0 0 auto; height: 3px; z-index: 40; pointer-events: none; }
 .scroll-progress div { width: 100%; height: 100%; background: var(--accent, #254bd8); transform-origin: left; }
+@media (max-width: 767px) { .scroll-progress { display: none; } }
 </style>

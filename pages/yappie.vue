@@ -1069,24 +1069,7 @@
     <!-- Footer -->
     <Footer :show-cta="false" bg-class="bg-[#030305]" border-class="border-white/[0.08]" />
 
-    <!-- Кнопка "Наверх" -->
-    <Transition
-      enter-active-class="transition ease-out duration-300"
-      enter-from-class="opacity-0 scale-75"
-      enter-to-class="opacity-100 scale-100"
-      leave-active-class="transition ease-in duration-200"
-      leave-from-class="opacity-100 scale-100"
-      leave-to-class="opacity-0 scale-75"
-    >
-      <button
-        v-show="showScrollTop"
-        class="hidden md:flex fixed bottom-6 right-6 z-50 w-12 h-12 bg-gradient-to-br from-violet-500 to-fuchsia-500 text-white rounded-full shadow-lg shadow-violet-500/30 hover:shadow-violet-500/50 hover:scale-110 transition-all duration-300 items-center justify-center"
-        aria-label="Наверх"
-        @click="scrollToTop"
-      >
-        <ChevronUp class="w-5 h-5 flex-shrink-0 align-middle" :stroke-width="3" />
-      </button>
-    </Transition>
+
 
     <!-- Нижняя навигация для мобильных -->
     <MobileBottomNav theme="dark" />

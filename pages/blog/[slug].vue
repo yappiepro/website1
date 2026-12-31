@@ -19,7 +19,8 @@
           <h1>{{ article.h1 || article.title }}</h1>
           <div class="meta">
             <NuxtLink class="category meta-item" :to="`/blog/?topic=${article.cluster}#archive`">{{ article.category }}</NuxtLink>
-            <time v-if="article.date" class="meta-item" :datetime="article.date">{{ formatDate(article.date) }}</time>
+            <time v-if="article.date" class="meta-item" :datetime="article.date">Опубликовано {{ formatDate(article.date) }}</time>
+            <time v-if="article.updated && article.updated !== article.date" class="meta-item" :datetime="article.updated">Обновлено {{ formatDate(article.updated) }}</time>
             <span class="meta-item">{{ minutes }} мин чтения</span>
             <span class="meta-item views" :title="viewsTitle" :aria-label="viewsTitle">
               <Eye :size="16" aria-hidden="true" /> {{ visits === undefined ? '' : '≈ ' }}{{ formatViewCount(visits ?? demoVisits) }}

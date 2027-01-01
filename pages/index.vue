@@ -1,4 +1,5 @@
 <script setup>
+import ServiceArtwork from '~/components/services/ServiceArtwork.vue'
 import MobileRail from '~/components/ui/MobileRail.vue'
 import ContactForm from '~/components/ui/ContactForm.vue'
 import { MessagesSquare, Search, Sparkles, LayoutPanelTop, Send, Handshake, ArrowRight, ArrowUpRight, ArrowDown, Check, ChevronRight, Play, Pause } from 'lucide-vue-next'
@@ -310,12 +311,12 @@ const month = [
   ['Разбор', 'Сопоставляю расходы и обращения с результатами продаж.', 'Сообщаете, какие заявки дошли до договора.', 'Решение о бюджете и план следующего месяца']
 ]
 const services = [
-  ['Создание сайтов', 'от 50 000 ₽', 'sozdanie-sajtov'],
-  ['Реклама в Яндекс Директе', 'от 40 000 ₽', 'internet-reklama'],
-  ['Таргетированная реклама ВКонтакте', 'от 40 000 ₽', 'vk-advertising'],
-  ['Контент-маркетинг и соцсети', 'от 60 000 ₽', 'kontent-marketing-i-socseti'],
-  ['SEO-продвижение', 'от 50 000 ₽', 'seo-prodvizhenie'],
-  ['Автоматизация и чат-боты', 'от 50 000 ₽', 'avtomatizaciya-i-chat-boty']
+  ['Создание сайтов', 'от 50 000 ₽', 'sozdanie-sajtov', 'site', 'Лендинг, корпоративный сайт или интернет-магазин.'],
+  ['Реклама в Яндекс Директе', 'от 40 000 ₽', 'internet-reklama', 'target', 'Реклама в поиске Яндекса и на сайтах рекламной сети.'],
+  ['Таргетированная реклама ВКонтакте', 'от 40 000 ₽', 'vk-advertising', 'vk', 'Привлекаем аудиторию в сообщество или на сайт.'],
+  ['Контент-маркетинг и соцсети', 'от 60 000 ₽', 'kontent-marketing-i-socseti', 'post', 'Контент-план, тексты и графика для ваших соцсетей.'],
+  ['SEO-продвижение', 'от 50 000 ₽', 'seo-prodvizhenie', 'search', 'Продвижение сайта по запросам покупателей.'],
+  ['Автоматизация и чат-боты', 'от 50 000 ₽', 'avtomatizaciya-i-chat-boty', 'chat', 'Консультации, запись и передача заявок менеджеру.']
 ]
 const steps = [
   ['Знакомство', 'Определяем, какие обращения вы считаете целевыми и какую задачу решаем первой.'],
@@ -587,9 +588,14 @@ function track(event) {
           <h2><NuxtLink to="/services/">Отдельные услуги</NuxtLink></h2>
           <NuxtLink class="catalog-link" to="/services/">Все услуги <ArrowUpRight :size="18" /></NuxtLink>
         </div>
-        <NuxtLink v-for="[name, cost, slug] in services" :key="slug" class="row-link service-link" :to="'/services/' + slug + '/'">
-          <strong>{{ name }}</strong><span>{{ cost }} <ArrowUpRight :size="19" aria-hidden="true" /></span>
-        </NuxtLink>
+        <MobileRail label="Отдельные услуги" :count="services.length">
+          <NuxtLink v-for="[name, cost, slug, art, summary] in services" :key="slug" class="row-link service-link" :to="'/services/' + slug + '/'">
+            <ServiceArtwork class="service-art" :kind="art" />
+            <strong>{{ name }}</strong>
+            <p>{{ summary }}</p>
+            <span>{{ cost }} <ArrowUpRight :size="19" aria-hidden="true" /></span>
+          </NuxtLink>
+        </MobileRail>
         <details class="budget"><summary>Рассчитать бюджет самостоятельно</summary>
           <a class="package" :href="telegram('пакет в калькуляторе')">Комплексный маркетинг · {{ price }}/мес ↗</a>
           <p>Одна площадка, реклама, доработка сайта или бота, аудит продаж и еженедельная аналитика. Рекламный бюджет отдельно.</p>
@@ -615,7 +621,14 @@ function track(event) {
       </section>
       <section id="process" class="block">
         <h2>Как начнём работу</h2>
-        <ol><li v-for="([title, description],i) in steps" :key="title"><span aria-hidden="true">0{{ i+1 }}</span><h3>{{ title }}</h3>{{ description }}</li></ol>
+        <div class="process-steps">
+          <MobileRail label="Как начнём работу" :count="steps.length">
+            <article v-for="([title, description],i) in steps" :key="title" class="process-step">
+              <span aria-hidden="true">0{{ i+1 }}</span>
+              <h3>{{ title }}</h3>{{ description }}
+            </article>
+          </MobileRail>
+        </div>
         <div id="faq"><h3>Частые вопросы</h3><details v-for="[q, a] in questions" :key="q"><summary>{{ q }}</summary><p>{{ a }}</p></details></div>
       </section>
       <ContactForm id="contacts" telegram-url="https://t.me/artemselifanov" :max-url="maxUrl" />
@@ -778,7 +791,7 @@ details p { margin:0 0 24px; }
 .plan li+li { border-top:1px solid var(--line); }
 .plan li svg { color:var(--accent); width:20px; }
 .month-title { margin:44px 0 22px; }
-.month,ol { display:grid; grid-template-columns:repeat(4,1fr); }
+.month,.process-steps { display:grid; grid-template-columns:repeat(4,1fr); }
 .month button { text-align:left; border-top:3px solid var(--line); padding:16px 0; font-size:20px; font-weight:750; letter-spacing:-.035em; }
 .month button[aria-pressed=true],.month button:hover { color:var(--accent); border-color:var(--accent); }
 .week { border-radius:12px; padding:22px; background:var(--paper); margin-bottom:24px; }
@@ -789,6 +802,7 @@ details p { margin:0 0 24px; }
 .services-heading h2 { margin:0 }
 .services-heading a:hover { color:var(--accent) }
 .catalog-link { display:inline-flex; align-items:center; gap:7px; font-size:15px; font-weight:700; color:var(--accent); min-height:44px }
+.service-link .service-art,.service-link p { display:none }
 .service-link { padding:20px 14px; border-radius:8px; min-height:64px }
 .service-link:last-of-type { border-bottom:1px solid var(--line) }
 .service-link span { display:inline-flex; align-items:center; gap:14px }
@@ -803,11 +817,11 @@ details p { margin:0 0 24px; }
 .budget .package { margin-bottom:14px; }
 .bio { grid-template-columns:1fr 1fr; align-items:center; gap:5%; }
 .bio img { width:100%; height:auto; aspect-ratio:1.15; object-fit:cover; object-position:95% center; border-radius:18px; }
-ol { margin:32px 0 60px; }
-ol li { padding-right:22px; text-wrap:pretty }
-ol li span { display:block; font-size:clamp(36px,4vw,60px); line-height:1; font-weight:800; color:var(--accent); letter-spacing:-.05em; margin-bottom:38px; position:relative }
-ol li span::before,ol li span::after { content:''; position:absolute; bottom:-20px; left:0; height:1px; width:calc(100% + 22px); background:var(--line) }
-ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; background:var(--accent) }
+.process-steps { margin:32px 0 60px; }
+.process-step { padding-right:22px; text-wrap:pretty }
+.process-step span { display:block; font-size:clamp(36px,4vw,60px); line-height:1; font-weight:800; color:var(--accent); letter-spacing:-.05em; margin-bottom:38px; position:relative }
+.process-step span::before,.process-step span::after { content:''; position:absolute; bottom:-20px; left:0; height:1px; width:calc(100% + 22px); background:var(--line) }
+.process-step span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; background:var(--accent) }
 #faq { display:grid; grid-template-columns:1fr 1.6fr; gap:0 6% }
 #faq h3 { font-size:clamp(30px,3vw,42px); }
 #faq details { grid-column:2 }
@@ -903,7 +917,6 @@ ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; ba
   .vk-flow div + div { border-left:0; border-top:1px solid var(--line); }
   .vk-flow b { margin:0; font-size:clamp(26px,7.6vw,40px); }
   .vk-flow span { font-size:clamp(13px,3.6vw,16px); line-height:1.35; text-wrap:pretty; }
-  ol { grid-template-columns:repeat(2,1fr); }
   .diagram { padding:clamp(16px,5vw,26px); margin:22px 0 }
   .route,.walk { display:none }
   .sources { gap:8px; grid-template-columns:repeat(2,minmax(0,1fr)) }
@@ -926,20 +939,12 @@ ol li span::after { width:10px; height:10px; bottom:-24px; border-radius:50%; ba
   .row-link,summary { font-size:16px; }
   summary { min-height:52px; line-height:1.4; padding-block:13px }
   .row-link span { font-size:13px; }
-  ol { gap:18px; }
-  ol h3 { font-size:19px; }
   .buttons { display:flex; }
 }
 @media(max-width:520px) {
   .contact-actions { flex-direction:column; align-items:stretch }
   .buttons { flex-direction:column; align-items:stretch; }
-  ol { margin:20px 0 40px; }
-  ol li { position:relative; padding:0 0 0 62px; font-size:15px }
-  ol li span { position:absolute; top:0; left:0; font-size:32px }
-  ol li span::before,ol li span::after { display:none }
-  ol h3 { margin-bottom:5px }
   .primary,.buttons a { font-size:14px; padding:13px 14px; }
-  ol { grid-template-columns:1fr; }
   .cost strong { margin-right:4px; }
 }
 
@@ -1037,6 +1042,20 @@ dialog button { position:fixed; right:14px; top:14px; border-radius:50%; backgro
   .week b { margin-bottom:3px }
   .week div:last-child { margin-top:auto; padding-top:14px; border-top:1px solid var(--line) }
   .week div:last-child b { color:var(--accent) }
-  #services > details { margin-top:20px }
+  #services > details,.budget { margin-top:20px }
+  .service-link,.service-link:last-of-type {
+    display:flex; flex-direction:column; align-items:stretch; justify-content:flex-start;
+    padding:18px; border:0; border-radius:16px; background:var(--paper); gap:10px;
+  }
+  .service-link .service-art { display:block; height:120px; width:100% }
+  .service-link strong { max-width:none; font-size:22px; line-height:1.16 }
+  .service-link p { display:block; font-size:15px; line-height:1.45; color:var(--muted); font-weight:500; margin:0 0 6px }
+  .service-link span { margin-top:auto; padding-top:12px; border-top:1px solid var(--line); font-size:17px; justify-content:space-between }
+  .service-link span svg { color:var(--accent); width:21px; height:21px }
+  .process-steps { display:block; margin:18px 0 36px }
+  .process-step { background:var(--paper); border-radius:16px; padding:20px; font-size:16px }
+  .process-step span { margin-bottom:18px; font-size:32px }
+  .process-step span::before,.process-step span::after { display:none }
+  .process-step h3 { margin-bottom:8px; font-size:22px }
 }
 </style>

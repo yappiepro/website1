@@ -63,7 +63,7 @@ onUnmounted(() => observer?.disconnect())
     padding-inline:var(--rail-edge, 18px); scroll-padding-inline:var(--rail-edge, 18px)
   }
   .rail-track::-webkit-scrollbar { display:none }
-  .rail-track > :slotted(*) { flex:0 0 calc(100% - 10px); min-width:0; scroll-snap-align:start; scroll-snap-stop:always }
+  .rail-track > :slotted(*) { flex:0 0 calc(100% - clamp(24px, 8vw, 48px)); min-width:0; scroll-snap-align:start; scroll-snap-stop:always }
   .rail-track:focus-visible { outline:2px solid #d44100; outline-offset:-2px }
   .rail-track > :slotted(:last-child) { scroll-snap-align:end }
   .rail-track > :slotted(:only-child) { flex-basis:100% }

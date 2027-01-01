@@ -1,4 +1,5 @@
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import Frame from './services/Frame.vue'
 import Estimate from './services/Estimate.vue'
 import { ArrowUpRight, Plus } from 'lucide-vue-next'
@@ -74,24 +75,28 @@ const track = to => trackClick('click_service_related', { from_slug: route.path,
             <p>{{ item.text }}</p>
           </details>
         </div>
-        <ol v-else-if="section.type === 'steps'" class="timeline" :style="{ '--count':section.items.length }">
-          <li v-for="(item,i) in section.items" :key="item.title">
-            <b>{{ num(i) }}</b><h3>{{ item.title }}</h3><p>{{ item.text }}</p>
-          </li>
-        </ol>
+        <div v-else-if="section.type === 'steps'" class="timeline" :style="{ '--count':section.items.length }">
+          <MobileRail ordered :label="section.title" :count="section.items.length">
+            <li v-for="(item,i) in section.items" :key="item.title">
+              <b>{{ num(i) }}</b><h3>{{ item.title }}</h3><p>{{ item.text }}</p>
+            </li>
+          </MobileRail>
+        </div>
         <div v-else-if="section.type === 'columns'" class="matrix">
           <div v-for="item in section.items" :key="item.title"><h3>{{ item.title }}</h3><p>{{ item.text }}</p></div>
         </div>
         <div v-else class="features" :class="{ odd:section.items.length % 2, thirds:section.items.length % 3 === 0 }">
-          <article v-for="(item,i) in section.items" :key="item.title">
-            <span>{{ item.number || num(i) }}</span>
-            <div>
-              <h3>{{ item.title }}</h3>
-              <p v-if="item.text">{{ item.text }}</p>
-              <ul v-if="item.items"><li v-for="text in item.items" :key="text">{{ text }}</li></ul>
-              <strong v-if="item.note">{{ item.note }}</strong>
-            </div>
-          </article>
+          <MobileRail :label="section.title" :count="section.items.length">
+            <article v-for="(item,i) in section.items" :key="item.title">
+              <span>{{ item.number || num(i) }}</span>
+              <div>
+                <h3>{{ item.title }}</h3>
+                <p v-if="item.text">{{ item.text }}</p>
+                <ul v-if="item.items"><li v-for="text in item.items" :key="text">{{ text }}</li></ul>
+                <strong v-if="item.note">{{ item.note }}</strong>
+              </div>
+            </article>
+          </MobileRail>
         </div>
         <p v-if="section.note" class="note">{{ section.note }}</p>
       </template>
@@ -185,5 +190,25 @@ aside p { font-size:17px; max-width:70ch }
   .matrix>div { border-top-width:1px }
   .accordion p { padding-right:0 }
   .terms,aside { padding:24px 20px }
+}
+@media(max-width:760px) {
+  .features,.features.thirds { display:block }
+  .sv-block .features article,
+  .kind-cards+.kind-cards .features article,
+  .features.odd:not(.thirds) article:first-child,
+  .kind-cards+.kind-cards .features.odd:not(.thirds) article:first-child,
+  .timeline li,.timeline li:last-child {
+    display:flex; flex-direction:column; justify-content:flex-start; gap:14px;
+    background:var(--soft); color:var(--ink); margin:0; border:0; border-radius:16px;
+    padding:20px; overflow-wrap:anywhere;
+  }
+  .features.odd:not(.thirds) article:first-child p { color:#52524e }
+  .features article span,.features.odd:not(.thirds) article:first-child span,.timeline b {
+    color:var(--accent); font-size:26px; line-height:1; margin:0; font-weight:800;
+  }
+  .timeline b::before,.timeline b::after { display:none }
+  .timeline p { margin:0 }
+  .features h3,.timeline li h3 { font-size:21px; line-height:1.2 }
+  .features p,.features li,.timeline p { font-size:16px; line-height:1.45 }
 }
 </style>

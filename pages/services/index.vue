@@ -1,4 +1,5 @@
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import { jsonLd, siteUrl } from '~/utils/seo'
 import { trackClick } from '~/utils/analytics'
 import ServiceArtwork from '~/components/services/ServiceArtwork.vue'
@@ -32,6 +33,14 @@ const filter = useState('services-category', () => categories[0])
 const visible = computed(() => filter.value === categories[0]
   ? services
   : services.filter(item => item.category === filter.value))
+const shelves = computed(() => {
+  const groups = []
+  const groupSize = visible.value.length === 4 ? 2 : 3
+  for (let i = 0; i < visible.value.length; i += groupSize) {
+    groups.push(visible.value.slice(i, i + groupSize))
+  }
+  return groups
+})
 const choices = services.filter(item => item.problem)
 const selected = useState('services-problem', () => 0)
 const choice = computed(() => choices[selected.value])
@@ -58,17 +67,21 @@ useHead({
         <button v-for="name in categories" :key="name" :aria-pressed="filter === name" @click="filter = name">{{ name }}</button>
       </div>
       <div class="shelf">
-        <NuxtLink v-for="item in visible" :key="item.href" class="product" :to="item.href"
-          @click="track(item.href)">
-          <div class="cover" :style="{ backgroundColor: item.color }">
-            <ServiceArtwork :kind="item.art" />
+        <MobileRail :key="filter" :count="shelves.length" label="Каталог услуг">
+          <div v-for="group in shelves" :key="group[0].href" class="product-group">
+            <NuxtLink v-for="item in group" :key="item.href" class="product" :to="item.href"
+              @click="track(item.href)">
+              <div class="cover" :style="{ backgroundColor: item.color }">
+                <ServiceArtwork :kind="item.art" />
+              </div>
+              <div class="info">
+                <h2>{{ item.title }}</h2>
+                <p>{{ item.summary }}</p>
+                <div class="buy"><strong>{{ item.price }}</strong><span><ArrowUpRight :size="21" /></span></div>
+              </div>
+            </NuxtLink>
           </div>
-          <div class="info">
-            <h2>{{ item.title }}</h2>
-            <p>{{ item.summary }}</p>
-            <div class="buy"><strong>{{ item.price }}</strong><span><ArrowUpRight :size="21" /></span></div>
-          </div>
-        </NuxtLink>
+        </MobileRail>
       </div>
     </section>
     <section class="sv-block" id="selection">
@@ -102,6 +115,7 @@ em { color:var(--accent); font-style:normal }
 .filters button { padding:10px 19px; border-radius:40px; background:var(--soft); font-size:15px; font-weight:700; min-height:44px }
 .filters button:hover { color:var(--accent) }
 .filters button[aria-pressed=true] { background:var(--ink); color:white }
+.product-group { display:contents }
 .shelf { display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:24px 20px }
 .product { display:flex; flex-direction:column; border-radius:18px; overflow:hidden; background:white; box-shadow:inset 0 0 0 1px var(--line) }
 .cover { display:grid; place-items:center; height:clamp(164px,15vw,204px) }
@@ -117,22 +131,23 @@ em { color:var(--accent); font-style:normal }
   .shelf { grid-template-columns:repeat(2,minmax(0,1fr)) }
   .filters button { font-size:14px; padding-inline:14px }
 }
-@media(max-width:680px) {
+@media(max-width:760px) {
   .catalog { padding:24px 0 36px }
   .catalog-head a { font-size:13px; gap:3px }
   .filters { margin:16px -18px 20px; padding:0 18px; gap:8px; overflow-x:auto; flex-wrap:nowrap; overscroll-behavior-x:contain; scrollbar-width:none }
   .filters button { padding:8px 15px; font-size:14px; flex:none }
-  .shelf { grid-template-columns:minmax(0,1fr); gap:0; border-top:1px solid var(--line) }
-  .product { position:relative; display:grid; grid-template-columns:clamp(74px,22vw,115px) 1fr; gap:14px; align-items:start; padding:19px 0; border-radius:0; border-bottom:1px solid var(--line); box-shadow:none }
+  .shelf { display:block }
+  .product-group { display:flex; flex-direction:column; gap:10px }
+  .product { position:relative; display:grid; grid-template-columns:clamp(62px,17vw,90px) minmax(0,1fr); gap:10px 12px; align-items:start; padding:14px; border-radius:16px; background:var(--soft); box-shadow:none }
   .product:hover { box-shadow:none }
-  .product:active { background:var(--soft) }
+  .product:active { background:#ffe5d9 }
   .cover { height:auto; aspect-ratio:1; border-radius:12px }
   .cover svg { padding:2px }
   .info { display:contents }
-  .service-guide .product h2 { align-self:center; font-size:clamp(18px,5vw,23px); padding-right:21px }
+  .service-guide .product h2 { align-self:center; font-size:clamp(18px,5vw,23px); padding-right:0; overflow-wrap:anywhere }
   .info p { grid-column:1/-1; margin:0; font-size:15px }
   .buy { grid-column:1/-1; padding:0; border:0; font-size:17px }
-  .buy span { position:absolute; top:20px; right:0; width:20px; height:22px; background:none; color:var(--accent) }
+  .buy span { width:20px; height:22px; background:none; color:var(--accent) }
 }
 .picker { display:grid; grid-template-columns:1fr 1.18fr; gap:5% }
 .options { display:flex; flex-direction:column; justify-content:space-between }

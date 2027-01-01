@@ -1,4 +1,5 @@
 <script setup>
+import MobileRail from '~/components/ui/MobileRail.vue'
 import ServiceEditorialPage from '~/components/ServiceEditorialPage.vue'
 import SiteMockup from '~/components/SiteMockup.vue'
 import { jsonLd, siteUrl } from '~/utils/seo'
@@ -62,6 +63,11 @@ useHead({
   }) }],
 })
 const selected = ref(0)
+const previews = ref(null)
+function chooseFormat(i) {
+  selected.value = i
+  previews.value.go(i, true)
+}
 const format = computed(() => formats[selected.value])
 const page = {
   finalTitle: 'Обсудим ваш сайт',
@@ -81,15 +87,17 @@ const page = {
     <template #formats>
       <h2>Какой сайт вам подойдёт?</h2>
       <div class="formats">
-        <div role="group" aria-label="Формат сайта">
-          <button v-for="(item, i) in formats" :key="item.type" :aria-pressed="selected === i" @click="selected = i">
+        <div class="format-options" role="group" aria-label="Формат сайта">
+          <button v-for="(item, i) in formats" :key="item.type" :aria-pressed="selected === i" @click="chooseFormat(i)">
             {{ item.title }} <strong>{{ item.price }}</strong>
           </button>
           <p aria-live="polite">{{ format.description }}</p>
         </div>
-        <div class="example">
-          <div class="mock"><SiteMockup :key="format.type" :type="format.type" :title="format.title" /></div>
-        </div>
+        <MobileRail ref="previews" v-model="selected" label="Примеры сайтов" :count="formats.length">
+          <div v-for="(item,i) in formats" :key="item.type" class="example" :class="{ chosen: i === selected }">
+            <div class="mock"><SiteMockup :type="item.type" :title="item.title" /></div>
+          </div>
+        </MobileRail>
       </div>
     </template>
   </ServiceEditorialPage>
@@ -97,19 +105,25 @@ const page = {
 
 <style scoped>
 .formats { display:grid; grid-template-columns:1fr 1fr; gap:5%; align-items:start }
-.formats button { width:100%; display:flex; text-align:left; justify-content:space-between; align-items:center; gap:8px; padding:20px 14px; border-bottom:1px solid var(--line); font-size:clamp(17px,1.5vw,21px); font-weight:800; letter-spacing:-.035em }
+.format-options button { width:100%; display:flex; text-align:left; justify-content:space-between; align-items:center; gap:8px; padding:20px 14px; border-bottom:1px solid var(--line); font-size:clamp(17px,1.5vw,21px); font-weight:800; letter-spacing:-.035em }
 .formats button strong { white-space:nowrap; font-size:.9em }
-.formats button:hover { color:var(--accent) }
-.formats button[aria-pressed=true] { border-radius:12px; background:var(--ink); color:white; border-color:transparent }
-.formats button[aria-pressed=true] strong { color:#ff9767 }
+.format-options button:hover { color:var(--accent) }
+.format-options button[aria-pressed=true] { border-radius:12px; background:var(--ink); color:white; border-color:transparent }
+.format-options button[aria-pressed=true] strong { color:#ff9767 }
 .formats p { padding:22px 14px 0; color:#454541; min-height:9em }
 .example { background:#ff6827; border-radius:16px; display:grid; place-items:center; padding:30px }
 .mock { width:100%; max-width:440px; height:300px }
 @media(max-width:800px) {
   .formats { grid-template-columns:1fr; gap:18px }
-  .formats button { padding:14px 10px; font-size:16px }
+  .format-options button { padding:14px 10px; font-size:16px }
   .formats p { min-height:0; padding:18px 0 0 }
   .example { padding:16px }
   .mock { height:228px }
+}
+@media(min-width:761px) {
+  .example:not(.chosen) { display:none }
+}
+@media(max-width:760px) {
+  .formats { grid-template-columns:minmax(0,1fr) }
 }
 </style>

@@ -2,6 +2,7 @@
 import { ArrowLeft, ArrowRight } from 'lucide-vue-next'
 
 const props = defineProps({
+  ordered: Boolean,
   label: { type: String, required: true },
   count: { type: Number, required: true },
 })
@@ -30,6 +31,8 @@ function go(i, instant = false) {
   track.value.scrollTo({ left: offset(i), behavior: instant ? 'instant' : 'auto' })
 }
 
+defineExpose({ go })
+
 onMounted(() => {
   observer = new ResizeObserver(() => go(index.value, true))
   observer.observe(track.value)
@@ -39,10 +42,10 @@ onUnmounted(() => observer?.disconnect())
 
 <template>
   <div class="rail">
-    <div ref="track" class="rail-track" tabindex="0" role="group" :aria-label="label"
+    <component :is="ordered ? 'ol' : 'div'" ref="track" class="rail-track" tabindex="0" :role="ordered ? undefined : 'group'" :aria-label="label"
       @scroll.passive="sync" @keydown.left.self.prevent="go(index - 1)" @keydown.right.self.prevent="go(index + 1)">
       <slot />
-    </div>
+    </component>
     <div v-if="count > 1" class="rail-nav" role="group" :aria-label="label">
       <span class="rail-meter" aria-hidden="true"><i v-for="n in count" :key="n" :class="{ current:n === index + 1 }" /></span>
       <span class="rail-count" aria-live="polite" aria-atomic="true">{{ index + 1 }} / {{ count }}</span>

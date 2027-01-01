@@ -117,6 +117,7 @@ export const articleLoaders = {
   'telegram-kanal-dlya-biznesa': () => import('./blog/telegram-marketing/telegram-kanal-dlya-biznesa.js').then(m => m.default),
   'chto-takoe-seo': () => import('./blog/seo/chto-takoe-seo.js').then(m => m.default),
   'seo-dlya-biznesa': () => import('./blog/seo/seo-dlya-biznesa.js').then(m => m.default),
+  'skolko-stoit-seo-prodvizhenie': () => import('./blog/seo/skolko-stoit-seo-prodvizhenie.js').then(m => m.default),
   'prodvizhenie-sayta-v-yandex': () => import('./blog/seo/prodvizhenie-sayta-v-yandex.js').then(m => m.default),
   'kak-prodat-svoi-uslugi': () => import('./blog/monetizatsiya-ekspertnosti/kak-prodat-svoi-uslugi.js').then(m => m.default),
   'kak-sozdat-onlayn-kurs': () => import('./blog/monetizatsiya-ekspertnosti/kak-sozdat-onlayn-kurs.js').then(m => m.default),

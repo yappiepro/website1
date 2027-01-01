@@ -17,8 +17,8 @@ export const articles = [
   },
   {
     "slug": "skolko-stoit-razrabotka-sayta",
-    "title": "Сколько стоит разработка сайта в 2027 году: честный разбор цен",
-    "description": "Разбираем, из чего складывается стоимость разработки сайта в 2027 году. Цены на сайт-визитку, лендинг, интернет-магазин и корпоративный сайт. Честный гид без воды.",
+    "title": "Сколько стоит разработка сайта: как проверить смету",
+    "description": "Разбираем смету на разработку сайта: какие работы входят в цену, что оплачивается отдельно и как сравнить предложения подрядчиков на одном задании.",
     "category": "Разработка сайтов",
     "cluster": "razrabotka-saytov",
     "date": "2025-02-20",
@@ -1395,8 +1395,8 @@ export const articles = [
   },
   {
     "slug": "skolko-stoit-sozdat-sajt",
-    "title": "Сколько стоит создать сайт в 2027: цены по типам и смета",
-    "description": "Сколько стоит создать сайт в 2027 году: лендинг, визитка, корпоративный сайт и интернет-магазин. Что входит в цену, от чего она зависит, какие расходы идут каждый год и как сравнить предложения, чтобы не переплатить.",
+    "title": "Сколько стоит создать сайт в 2027: самому или под заказ",
+    "description": "Сравниваем самостоятельное создание сайта и заказ разработки. Показываем действующие цены на лендинг, многостраничный сайт и магазин, а также расходы после запуска.",
     "category": "Создание сайтов",
     "cluster": "sozdanie-saytov",
     "date": "2026-12-11",
@@ -1494,6 +1494,19 @@ export const articles = [
     "image": "/images/blog/seo/seo-dlya-biznesa.webp",
     "coverImage": "/images/blog/seo/seo-dlya-biznesa.webp",
     "imageAlt": null,
+    "coverWidth": 1200,
+    "coverHeight": 675
+  },
+  {
+    "slug": "skolko-stoit-seo-prodvizhenie",
+    "title": "Сколько стоит SEO-продвижение сайта: состав работ",
+    "description": "Разбираем стоимость SEO-продвижения: что входит в работу, какие расходы обсуждают отдельно и как сравнить предложения по результатам и отчётности.",
+    "category": "SEO",
+    "cluster": "seo",
+    "date": "2027-01-01",
+    "image": "/images/blog/seo/skolko-stoit-seo-prodvizhenie.webp",
+    "coverImage": "/images/blog/seo/skolko-stoit-seo-prodvizhenie.webp",
+    "imageAlt": "Ноутбук с аналитикой сайта и листом задач по SEO-продвижению",
     "coverWidth": 1200,
     "coverHeight": 675
   },
@@ -1798,8 +1811,8 @@ export const articles = [
   },
   {
     "slug": "yandex-direct-dlya-biznesa",
-    "title": "Яндекс.Директ для бизнеса: настройка, запуск и бюджет рекламы",
-    "description": "Пошаговое руководство по запуску рекламы в Яндекс.Директ: подбор ключевых слов, написание объявлений, настройка ставок, аналитика и типичные ошибки новичков в 2027 году.",
+    "title": "Настройка Яндекс Директа: стоимость и бюджет запуска",
+    "description": "Как рассчитать бюджет Яндекс Директа: отдельно работа специалиста и расходы на рекламу. Показываем пример расчёта, состав настройки и контроль результатов.",
     "category": "Контекстная реклама",
     "cluster": "kontekstnaya-reklama",
     "date": "2026-03-31",
@@ -1868,7 +1881,7 @@ export const clusterColors = {
   "kontekstnaya-reklama": "red"
 }
 
-export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":5,"skolko-stoit-sozdat-sajt":4,"kak-zakazat-razrabotku-sayta":2,"razrabotka-sayta-pod-klyuch":4,"tehnicheskoe-zadanie-na-razrabotku-sayta":6,"sayt-katalog":2,"razrabotka-internet-magazina":4,"razrabotka-sayta-dlya-biznesa":2,"sozdanie-sayta-s-nulya":3,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-ip":3,"sozdanie-sayta-na-tilde":5,"platformy-dlya-sozdaniya-saytov":4,"sozdanie-sayta-wordpress":3,"chto-takoe-cms":2,"razrabotka-sayta-na-bitrikse":1,"sayt-dlya-usluug":1,"chto-takoe-agile-i-scrum":6,"kak-vybrat-domen-i-hosting":3,"sozdanie-lendinga":1,"chto-takoe-nocode":6,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":3,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"skolko-stoit-sozdat-sayt":1,"platformy-dlya-sozdaniya-saytov-sravnenie":1,"kak-sozdat-sajt-samostoyatelno":2,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":3,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":2,"api-razrabotka":3,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":7,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"lichnyy-brend-v-b2b":3,"lichnyy-brend-v-socsetyah":2,"avtomatizatsiya-biznesa-ii":1,"upakovka-lichnogo-brenda":3,"chto-takoe-lichnyy-brend":2,"kak-sozdat-lichnyy-brend":2,"kak-prodat-svoi-uslugi":9,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":2,"chto-takoe-kontent-marketing":2,"strategiya-kontent-marketinga":2,"obnovlenie-staryh-statey":2,"kontent-dlya-ekspertov":2,"kontent-dlya-b2b":1,"kopyrayting":1,"kak-razvit-set-kontaktov":4,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":3,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-v-telegram":2,"chat-bot-vkontakte":3,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"seo-dlya-biznesa":4,"prodvizhenie-sayta-v-yandex":1,"chto-takoe-seo":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"veb-analitika":1,"smm-dlya-biznesa":1,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1,"klyuchevye-metriki-biznesa":1,"produktovaya-analitika":1,"yandex-direct-dlya-biznesa":1,"kak-zapustit-reklamu-samostoyatelno":1}
+export const inboundCounts = {"etapy-razrabotki-sayta":1,"skolko-stoit-razrabotka-sayta":5,"skolko-stoit-sozdat-sajt":5,"seo-dlya-biznesa":7,"razrabotka-sayta-pod-klyuch":3,"tehnicheskoe-zadanie-na-razrabotku-sayta":6,"sayt-katalog":2,"kak-zakazat-razrabotku-sayta":1,"razrabotka-internet-magazina":4,"razrabotka-sayta-dlya-biznesa":2,"sozdanie-sayta-s-nulya":3,"sait-vizitka":1,"sayt-na-zakaz-ili-shablone":1,"sayt-dlya-ip":3,"sozdanie-sayta-na-tilde":5,"platformy-dlya-sozdaniya-saytov":4,"sozdanie-sayta-wordpress":3,"chto-takoe-cms":2,"razrabotka-sayta-na-bitrikse":1,"sayt-dlya-usluug":1,"chto-takoe-agile-i-scrum":6,"kak-vybrat-domen-i-hosting":3,"sozdanie-lendinga":1,"chto-takoe-nocode":6,"ii-dlya-sozdaniya-sayta":10,"besplatnyy-sayt":3,"kak-nazvat-sayt":1,"kak-pereiti-na-novyy-sayt":1,"sayt-za-1-den":2,"react-native":2,"prodvizhenie-mobilnogo-prilozheniya":2,"mvp-mobilnogo-prilozheniya":2,"flutter-razrabotka":2,"stoimost-razrabotki-prilozheniya":2,"prilozhenie-dlya-malogo-biznesa":2,"testirovaniye-mobilnogo-prilozheniya":2,"pwa-prilozhenie":2,"publikatsiya-v-app-store":2,"monetizatsiya-mobilnogo-prilozheniya":1,"docker-i-devops":2,"chto-takoe-react":2,"bezopasnost-sayta":1,"bazy-dannyh":1,"razrabotka-veb-prilozheniy":2,"sozdanie-sayta-dlya-biznesa":2,"skolko-stoit-sozdat-sayt":1,"platformy-dlya-sozdaniya-saytov-sravnenie":1,"kak-sozdat-sajt-samostoyatelno":2,"sozdanie-sayta-html-css":4,"kak-sozdat-mobilnoe-prilozhenie":3,"yazyki-programmirovaniya-mobilnykh-prilozheniy":3,"dizayn-mobilnogo-prilozheniya":2,"razrabotka-mobilnogo-prilozheniya":2,"ii-dlya-biznesa":3,"vidy-mobilnykh-prilozheniy":1,"frontend-razrabotka":2,"api-razrabotka":3,"backend-razrabotka":2,"ii-v-it":3,"fullstack-razrabotka":2,"veb-server":2,"hosting-vybrat":2,"rest-api-vs-graphql":1,"ci-cd":1,"ii-dlya-koda-copilot-cursor":1,"chatgpt-dlya-biznesa":2,"gigachat-dlya-biznesa":1,"ii-dlya-analitiki":1,"neyroseti-dlya-generatsii-izobrazheniy":1,"ii-agenty-dlya-biznesa":2,"prompt-inzhiniring":2,"lokalnye-ii-modeli-ollama":1,"claude-dlya-biznesa":1,"deepseek-chto-eto-i-chem-otlichaetsya-ot-chatgpt":1,"kak-vesti-blog":7,"etika-ii":1,"ii-dlya-kontenta-instrumenty":1,"gpt-5-vs-claude":1,"lichnyy-brend-v-b2b":3,"lichnyy-brend-v-socsetyah":2,"avtomatizatsiya-biznesa-ii":1,"upakovka-lichnogo-brenda":3,"chto-takoe-lichnyy-brend":2,"kak-sozdat-lichnyy-brend":2,"kak-prodat-svoi-uslugi":9,"lichnyy-sayt-eksperta":1,"kontent-marketing-dlya-privlecheniya-klientov":2,"chto-takoe-kontent-marketing":2,"strategiya-kontent-marketinga":2,"obnovlenie-staryh-statey":2,"kontent-dlya-ekspertov":2,"kontent-dlya-b2b":1,"kopyrayting":1,"kak-razvit-set-kontaktov":4,"networking-dlya-biznesa":1,"chto-takoe-networking":1,"lichnyy-brend-dlya-naemnika":1,"mastermaynd-gruppa-chto-eto-i-kak-sozdat":3,"delovye-meropriytiya-kak-vybrat-i-poluchat-maksimum":1,"chto-takoe-chat-bot":1,"chat-bot-v-telegram":2,"chat-bot-vkontakte":3,"chat-bot-dlya-biznesa":2,"chat-bot-v-max":1,"prodvizhenie-v-telegram":1,"telegram-kanal-dlya-biznesa":2,"kak-vesti-telegram-kanal":2,"skolko-stoit-seo-prodvizhenie":2,"prodvizhenie-sayta-v-yandex":2,"chto-takoe-seo":1,"kak-sozdat-onlayn-kurs":2,"konsalting-s-nulya":1,"prodvizhenie-v-vk":2,"kontent-dlya-socsetey":1,"veb-analitika":1,"smm-dlya-biznesa":1,"tilda-dlya-biznesa":2,"nocode-instrumenty":1,"kak-sobrat-bazu-podpischikov":2,"kak-napisat-pismo-dlya-rassylki":1,"chto-takoe-email-marketing":2,"prototip-sayta":1,"chto-takoe-ux-ui":2,"ux-dizayn-dlya-sayta":1,"upravlenie-proektami":2,"sistema-zadach":1,"klyuchevye-metriki-biznesa":1,"produktovaya-analitika":1,"yandex-direct-dlya-biznesa":1,"kak-zapustit-reklamu-samostoyatelno":1}
 
 export function getArticleBySlug(slug) {
   return articles.find(a => a.slug === slug)

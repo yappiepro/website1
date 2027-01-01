@@ -114,6 +114,7 @@ import prodvizhenieVTelegram from './blog/telegram-marketing/prodvizhenie-v-tele
 import telegramKanalDlyaBiznesa from './blog/telegram-marketing/telegram-kanal-dlya-biznesa.js'
 import chtoTakoeSeo from './blog/seo/chto-takoe-seo.js'
 import seoDlyaBiznesa from './blog/seo/seo-dlya-biznesa.js'
+import skolkoStoitSeoProdvizhenie from './blog/seo/skolko-stoit-seo-prodvizhenie.js'
 import prodvizhenieSaytaVYandex from './blog/seo/prodvizhenie-sayta-v-yandex.js'
 import kakProdatSvoiUslugi from './blog/monetizatsiya-ekspertnosti/kak-prodat-svoi-uslugi.js'
 import kakSozdatOnlaynKurs from './blog/monetizatsiya-ekspertnosti/kak-sozdat-onlayn-kurs.js'
@@ -260,6 +261,7 @@ export const articles = [
   telegramKanalDlyaBiznesa,
   chtoTakoeSeo,
   seoDlyaBiznesa,
+  skolkoStoitSeoProdvizhenie,
   prodvizhenieSaytaVYandex,
   kakProdatSvoiUslugi,
   kakSozdatOnlaynKurs,

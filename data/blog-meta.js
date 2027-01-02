@@ -1504,11 +1504,11 @@ export const articles = [
     "category": "SEO",
     "cluster": "seo",
     "date": "2027-01-01",
-    "image": "/images/blog/seo/skolko-stoit-seo-prodvizhenie.webp",
-    "coverImage": "/images/blog/seo/skolko-stoit-seo-prodvizhenie.webp",
-    "imageAlt": "Ноутбук с аналитикой сайта и листом задач по SEO-продвижению",
-    "coverWidth": 1200,
-    "coverHeight": 675
+    "image": "/images/blog/editorial-hq/skolko-stoit-seo-prodvizhenie.webp",
+    "coverImage": "/images/blog/editorial-hq/skolko-stoit-seo-prodvizhenie.webp",
+    "imageAlt": "Коллаж: поиск на ноутбуке, лупа, смета и график роста стоимости SEO-продвижения",
+    "coverWidth": 1536,
+    "coverHeight": 864
   },
   {
     "slug": "prodvizhenie-sayta-v-yandex",
